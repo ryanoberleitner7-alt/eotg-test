@@ -7,8 +7,6 @@
 <link rel="icon" href="data:," />
 <title>EOTG — Eyes on the Ground</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
 <style>
   :root{
     color-scheme: dark;
@@ -61,15 +59,6 @@
   .eotg-pin.yt{background:#e4572e}
   .eotg-pin.tw{background:#9147ff}
   .eotg-pin.med{opacity:.78}
-
-  /* Clusters */
-  .marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{
-    background:rgba(228,87,46,.28);
-  }
-  .marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{
-    background:rgba(228,87,46,.92);color:#fff;font-weight:750;font-family:inherit;
-  }
-  .marker-cluster{border-radius:50%}
 
   /* Popup */
   .leaflet-popup-content-wrapper{border-radius:12px;background:#0f1726;color:#eef2f7;border:1px solid #2a3c5c}
@@ -206,7 +195,6 @@
 <footer id="diagBar" aria-label="Embed diagnostics">origin: … · host: … · ancestors: …</footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 (function(){
   "use strict";
@@ -410,16 +398,57 @@
   // Keep labels above imagery but below markers/popups: move to overlay pane order via z-index on tile panes
   imagery.setZIndex(1); labels.setZIndex(2);
 
-  var cluster = L.markerClusterGroup({
-    showCoverageOnHover: false,
-    spiderfyOnMaxZoom: true,
-    maxClusterRadius: 55,
-    disableClusteringAtZoom: 9
-  });
-  map.addLayer(cluster);
+  // No clustering: every pin is its own marker in a plain layer group.
+  var pinLayer = L.layerGroup();
+  map.addLayer(pinLayer);
 
   var markerByKey = {};
   function pinKey(p){ return p.platform + '|' + (p.videoId || p.channel || '') + '|' + p.lat + '|' + p.lon; }
+
+  /* Pins placed in the same city share that city's exact coordinates, so
+     rendering them all at the point would stack them invisibly. Instead,
+     within each identical-coordinate group, pins are spread on a small
+     deterministic golden-angle spiral: the first pin sits at the exact
+     point, later pins step outward with sqrt(index) growth. The group's
+     maximum radius scales up with group size (sqrt-style, capped at
+     ~10 km), so a large city's pins scatter across its whole metro area
+     at state-level zoom and converge on the city point as you zoom in.
+     The spread depends only on the pin's index within its group and the
+     group size, so it is identical on every render — including the
+     5-minute pins.json refresh — with no random flicker. Zoomed out, a
+     city's pins read as one bunch; zooming in fans them apart into
+     individual, clickable markers. */
+  var GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5)); // ~137.508°
+  var SPREAD_MAX_M = 10000;  // cap for the largest groups (~10 km)
+  function spreadPositions(pins){
+    var groups = {}, order = [];
+    pins.forEach(function(p){
+      var gk = p.lat + '|' + p.lon;
+      if (!groups[gk]) { groups[gk] = []; order.push(gk); }
+      groups[gk].push(p);
+    });
+    var pos = {};
+    order.forEach(function(gk){
+      var group = groups[gk];
+      // Max radius grows with group size: ~3.2 km for a pair, ~9 km for
+      // 9 pins, capped at ~10 km for 11+ pins sharing one coordinate.
+      var groupMaxM = Math.min(SPREAD_MAX_M, 3200 * Math.sqrt(group.length - 1));
+      var stepM = group.length > 1 ? groupMaxM / Math.sqrt(group.length - 1) : 0;
+      group.forEach(function(p, i){
+        if (i === 0 || group.length === 1) {
+          pos[pinKey(p)] = [p.lat, p.lon];
+          return;
+        }
+        var r = Math.min(stepM * Math.sqrt(i), SPREAD_MAX_M);
+        var theta = i * GOLDEN_ANGLE;
+        var dLat = (r * Math.cos(theta)) / 111320;
+        var cosLat = Math.cos(p.lat * Math.PI / 180);
+        var dLon = (r * Math.sin(theta)) / (111320 * (Math.abs(cosLat) < 0.01 ? 0.01 : cosLat));
+        pos[pinKey(p)] = [p.lat + dLat, p.lon + dLon];
+      });
+    });
+    return pos;
+  }
 
   function iconFor(p){
     return L.divIcon({
@@ -478,13 +507,15 @@
   }
 
   function buildMarkers(){
-    cluster.clearLayers();
+    pinLayer.clearLayers();
     markerByKey = {};
-    visiblePins().forEach(function(p){
-      var m = L.marker([p.lat, p.lon], { icon: iconFor(p), title: p.title });
+    var pins = visiblePins();
+    var pos = spreadPositions(pins);
+    pins.forEach(function(p){
+      var m = L.marker(pos[pinKey(p)], { icon: iconFor(p), title: p.title });
       m.bindPopup(function(){ return popupHtml(p); }, { maxWidth: 340, closeButton: true });
       markerByKey[pinKey(p)] = m;
-      cluster.addLayer(m);
+      pinLayer.addLayer(m);
     });
   }
   buildMarkers();
@@ -575,8 +606,9 @@
     listToggle.setAttribute('aria-expanded','false');
     listToggle.textContent = 'List streams';
     if (!m) return;
-    map.setView([p.lat, p.lon], Math.max(map.getZoom(), 6), { animate: true });
-    cluster.zoomToShowLayer(m, function(){ m.openPopup(); });
+    var ll = m.getLatLng();
+    map.setView(ll, Math.max(map.getZoom(), 6), { animate: true });
+    m.openPopup();
   };
 
   // Leaflet sometimes measures the container before flex layout settles.
