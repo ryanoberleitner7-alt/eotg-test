@@ -70,6 +70,15 @@
     min-height:2.25rem;white-space:nowrap;line-height:1.2;
   }
   .freset:hover{border-color:#3a5578;color:var(--bar-fg)}
+  .frandom{
+    appearance:none;flex:0 0 auto;border:1px solid var(--accent);background:var(--accent);color:#fff;
+    border-radius:999px;padding:.35rem .85rem;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;
+    min-height:2.25rem;white-space:nowrap;line-height:1.2;
+  }
+  .frandom:hover{background:#f0643a;border-color:#f0643a}
+  .frandom.flash{animation:frandomflash .5s ease}
+  @keyframes frandomflash{0%,100%{opacity:1}30%{opacity:.35}60%{opacity:1}80%{opacity:.45}}
+  @media (prefers-reduced-motion: reduce){.frandom.flash{animation:none;opacity:.5}}
 
   #mapwrap{flex:1 1 auto;position:relative;min-height:0;background:#0a1526}
   #map{position:absolute;inset:0;width:100%;height:100%;background:#0a1526}
@@ -204,6 +213,7 @@
   <button class="fchip" type="button" data-category="FPV" aria-pressed="false">FPV</button>
   <span class="fsep" aria-hidden="true"></span>
   <button class="freset" type="button" id="resetFilters">Reset filters</button>
+  <button class="frandom" type="button" id="randomBtn">Random</button>
 </nav>
 
 <div id="mapwrap">
@@ -723,6 +733,40 @@
       map.closePopup();
     });
   });
+
+  /* ---- Random button ----
+     Picks uniformly at random from the currently visible pins (the same
+     visiblePins() set the map and drawer show, so platform/category/
+     High-confidence filters all apply, and it always samples the latest
+     data at click time). Flies to the pin's rendered (spread) marker
+     position at zoom 11 — or keeps the current zoom if already deeper —
+     and loads the real embed in the player dock with autoplay requested,
+     skipping the click-to-play facade. With zero visible pins it just
+     flashes and does nothing. */
+  var randomBtn = document.getElementById('randomBtn');
+  if (randomBtn) {
+    randomBtn.addEventListener('click', function(){
+      var pins = visiblePins();
+      if (!pins.length) {
+        randomBtn.classList.remove('flash');
+        void randomBtn.offsetWidth; // restart the animation if re-clicked mid-flash
+        randomBtn.classList.add('flash');
+        setTimeout(function(){ randomBtn.classList.remove('flash'); }, 550);
+        return;
+      }
+      var p = pins[Math.floor(Math.random() * pins.length)];
+      var m = markerByKey[pinKey(p)];
+      if (!m) return;
+      map.flyTo(m.getLatLng(), Math.max(map.getZoom(), 11), { animate: true });
+      if (isYouTube(p) && p.videoId) {
+        openPlayer('yt', p.videoId, p.title);
+      } else if (p.channel) {
+        openPlayer('tw', p.channel, p.title);
+      }
+      // Highlight: open the pin's popup once the flight lands.
+      map.once('moveend', function(){ m.openPopup(); });
+    });
+  }
 
   window.__eotgRefresh = buildMarkers;
   window.__eotgFocusPin = function(p){
