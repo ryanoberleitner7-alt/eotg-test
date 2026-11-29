@@ -46,6 +46,31 @@
   }
   .listbtn:hover{border-color:#3a5578}
 
+  /* Filter bar — directly under the header, above the map */
+  .filterbar{
+    flex:0 0 auto;background:var(--bar-bg);border-bottom:1px solid var(--bar-border);
+    padding:.5rem .9rem;display:flex;flex-wrap:nowrap;align-items:center;gap:.45rem;
+    overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;z-index:1200;position:relative;
+    scrollbar-width:thin;
+  }
+  .filterbar::-webkit-scrollbar{height:4px}
+  .filterbar::-webkit-scrollbar-thumb{background:#263a5c;border-radius:999px}
+  .fchip{
+    appearance:none;flex:0 0 auto;border:1px solid var(--bar-border);background:var(--chip-bg);color:var(--bar-fg);
+    border-radius:999px;padding:.35rem .8rem;font:inherit;font-size:.84rem;font-weight:650;cursor:pointer;
+    min-height:2.25rem;white-space:nowrap;line-height:1.2;
+  }
+  .fchip:hover{border-color:#3a5578}
+  .fchip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .fchip.active:hover{border-color:#ff7a52}
+  .fsep{flex:0 0 auto;width:1px;height:1.5rem;background:var(--bar-border);margin:0 .15rem}
+  .freset{
+    appearance:none;flex:0 0 auto;border:1px solid var(--bar-border);background:transparent;color:var(--bar-muted);
+    border-radius:999px;padding:.35rem .8rem;font:inherit;font-size:.84rem;font-weight:650;cursor:pointer;
+    min-height:2.25rem;white-space:nowrap;line-height:1.2;
+  }
+  .freset:hover{border-color:#3a5578;color:var(--bar-fg)}
+
   #mapwrap{flex:1 1 auto;position:relative;min-height:0;background:#0a1526}
   #map{position:absolute;inset:0;width:100%;height:100%;background:#0a1526}
   .leaflet-container{font-family:inherit}
@@ -167,6 +192,19 @@
     <button class="listbtn" id="listToggle" type="button" aria-expanded="false" aria-controls="drawer">List streams</button>
   </div>
 </header>
+
+<nav class="filterbar" aria-label="Filter streams">
+  <button class="fchip" type="button" data-platform="Twitch" aria-pressed="false">Twitch only</button>
+  <button class="fchip" type="button" data-platform="YouTube" aria-pressed="false">YouTube only</button>
+  <span class="fsep" aria-hidden="true"></span>
+  <button class="fchip" type="button" data-category="Cities" aria-pressed="false">Cities</button>
+  <button class="fchip" type="button" data-category="Nature" aria-pressed="false">Nature</button>
+  <button class="fchip" type="button" data-category="Ocean" aria-pressed="false">Ocean</button>
+  <button class="fchip" type="button" data-category="Animals" aria-pressed="false">Animals</button>
+  <button class="fchip" type="button" data-category="FPV" aria-pressed="false">FPV</button>
+  <span class="fsep" aria-hidden="true"></span>
+  <button class="freset" type="button" id="resetFilters">Reset filters</button>
+</nav>
 
 <div id="mapwrap">
   <div id="map" role="application" aria-label="Satellite world map with live stream pins"></div>
@@ -318,9 +356,96 @@
       .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
   }
   function isYouTube(p){ return p.platform === 'YouTube'; }
+  function pinPlatform(p){ return p.platform === 'YouTube' ? 'YouTube' : 'Twitch'; }
+
+  /* ---- Filter bar: keyword classification (tune lists here) ----
+     classifyPin() matches case-insensitively against pin.title + " " + pin.place,
+     on word boundaries where practical. A pin can belong to several categories
+     or none. Keyword lists live in this single object so they are easy to tune. */
+  var CATEGORY_KEYWORDS = {
+    Cities: ['city','downtown','street','streets','urban','skyline','plaza','square','market','subway','metro','neighbourhood','neighborhood','old town','citywalk','city walk','walking tour','town'],
+    Nature: ['nature','forest','mountain','mountains','hiking','hike','trail','waterfall','river','lake','valley','canyon','desert','volcano','garden','gardens','park','national park','camping','camp','snow','winter','jungle','rainforest','cliff','cave','glacier','aurora','northern lights'],
+    Ocean: ['ocean','beach','sea','seaside','coast','coastal','harbor','harbour','marina','pier','surf','surfing','waves','island','islands','boat','sailing','sail','ferry','lighthouse','bay','coral','underwater','diving','snorkel','aquarium','shark'],
+    Animals: ['animals','animal','wildlife','zoo','safari','cat','cats','kitten','dog','dogs','puppy','bird','birds','eagle','owl','penguin','deer','bear','fox','horse','horses','cow','cows','sheep','goat','duck','ducks','goose','farm','ranch','feeder','nest cam','nestcam','panda','monkey','elephant','lion','tiger','shark','aquarium'],
+    FPV: ['walk','walking','stroll','strolling','pov','selfie','handheld','roam','roaming','wander','wandering','explore','exploring','day in','bike','biking','cycling','scooter','drive','driving','tour']
+  };
+  function escapeRegExp(s){ return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  var CATEGORY_REGEXES = {};
+  (function buildCategoryRegexes(){
+    Object.keys(CATEGORY_KEYWORDS).forEach(function(cat){
+      var parts = CATEGORY_KEYWORDS[cat].slice().sort(function(a,b){ return b.length - a.length; }).map(function(kw){
+        return escapeRegExp(kw).replace(/ /g, '\\s+');
+      });
+      CATEGORY_REGEXES[cat] = new RegExp('\\b(?:' + parts.join('|') + ')\\b', 'i');
+    });
+  })();
+  function classifyPin(pin){
+    var text = String((pin && pin.title) || '') + ' ' + String((pin && pin.place) || '');
+    var result = new Set();
+    Object.keys(CATEGORY_REGEXES).forEach(function(cat){
+      if (CATEGORY_REGEXES[cat].test(text)) result.add(cat);
+    });
+    return result;
+  }
+
+  /* Filter state — lives outside the data-refresh path so it persists
+     across the 5-minute pins.json refresh. */
+  var platformFilter = null; // null | 'Twitch' | 'YouTube'
+  var activeCategories = new Set(); // subset of CATEGORY_KEYWORDS keys
+
   function visiblePins(){
     var highOnly = highOnlyEl && highOnlyEl.checked;
-    return activePins.filter(function(p){ return !highOnly || p.level === 'high'; });
+    return activePins.filter(function(p){
+      if (highOnly && p.level !== 'high') return false;
+      if (platformFilter && pinPlatform(p) !== platformFilter) return false;
+      if (activeCategories.size > 0) {
+        var cats = classifyPin(p);
+        var any = false;
+        activeCategories.forEach(function(c){ if (cats.has(c)) any = true; });
+        if (!any) return false;
+      }
+      return true;
+    });
+  }
+
+  function syncFilterChips(){
+    document.querySelectorAll('.fchip[data-platform]').forEach(function(btn){
+      var on = platformFilter === btn.getAttribute('data-platform');
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.fchip[data-category]').forEach(function(btn){
+      var on = activeCategories.has(btn.getAttribute('data-category'));
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  function refreshFilteredViews(){
+    updateCount(); renderDrawer();
+    if (window.__eotgRefresh) window.__eotgRefresh();
+  }
+  document.querySelectorAll('.fchip[data-platform]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var plat = btn.getAttribute('data-platform');
+      platformFilter = (platformFilter === plat) ? null : plat;
+      syncFilterChips(); refreshFilteredViews();
+    });
+  });
+  document.querySelectorAll('.fchip[data-category]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cat = btn.getAttribute('data-category');
+      if (activeCategories.has(cat)) activeCategories.delete(cat); else activeCategories.add(cat);
+      syncFilterChips(); refreshFilteredViews();
+    });
+  });
+  var resetFiltersBtn = document.getElementById('resetFilters');
+  if (resetFiltersBtn) {
+    resetFiltersBtn.addEventListener('click', function(){
+      platformFilter = null;
+      activeCategories.clear();
+      if (highOnlyEl) highOnlyEl.checked = false;
+      syncFilterChips(); refreshFilteredViews();
+    });
   }
   function updateCount(){
     var v = visiblePins();
