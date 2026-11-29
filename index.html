@@ -135,7 +135,21 @@
     box-shadow:0 18px 50px rgba(0,0,0,.62);display:none;
   }
   #playerDock.open{display:block}
-  .dock-head{display:flex;align-items:flex-start;gap:.6rem;padding:.6rem .7rem .55rem}
+  /* Resize grip — the dock is anchored bottom-right, so the grip sits on
+     its top-left corner: dragging up/left grows the player, down/right
+     shrinks it. The video area keeps 16:9 via aspect-ratio on
+     .dock-player, so width alone drives the size. */
+  .dock-grip{
+    position:absolute;top:0;left:0;width:28px;height:28px;z-index:20;
+    cursor:nwse-resize;touch-action:none;padding:5px;
+  }
+  .dock-grip svg{display:block;opacity:.65}
+  .dock-grip:hover svg,.dock-grip:active svg{opacity:1}
+  /* Transparent shield shown only while resizing: it sits above the dock
+     so the embed iframe cannot swallow pointer events mid-drag. */
+  #dockShield{position:absolute;inset:0;z-index:1300;display:none;cursor:nwse-resize;touch-action:none;background:transparent}
+  #dockShield.on{display:block}
+  .dock-head{display:flex;align-items:flex-start;gap:.6rem;padding:.6rem .7rem .55rem 1.8rem}
   .dock-head p{margin:0;font-size:.86rem;font-weight:650;line-height:1.35;flex:1 1 auto;overflow-wrap:anywhere}
   .dock-close{
     appearance:none;border:1px solid var(--bar-border);background:var(--chip-bg);color:var(--bar-fg);
@@ -226,6 +240,11 @@
     <ul id="drawerList"></ul>
   </section>
   <div id="playerDock" role="dialog" aria-label="Video player" aria-hidden="true">
+    <div class="dock-grip" id="dockGrip" title="Drag to resize player" aria-hidden="true">
+      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+        <path d="M1.5 13.5 L13.5 1.5 M5.5 13.5 L13.5 5.5 M9.5 13.5 L13.5 9.5" stroke="#9fb0c3" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
     <div class="dock-head">
       <p id="dockTitle"></p>
       <button class="dock-close" id="dockClose" type="button">Close</button>
@@ -238,6 +257,7 @@
       <span id="dockWatchNote" style="font-size:.76rem;color:#9fb0c3"> — opens in YouTube if the embed is blocked</span>
     </div>
   </div>
+  <div id="dockShield" aria-hidden="true"></div>
 </div>
 
 <footer id="diagBar" aria-label="Embed diagnostics">origin: … · host: … · ancestors: …</footer>
@@ -680,6 +700,76 @@
     if (e.key === 'Escape' && dock.classList.contains('open')) closePlayer();
   });
 
+  /* ---- Dock resizing — drag the top-left grip ----
+     The dock is anchored bottom-right, so dragging the grip up/left
+     enlarges it and down/right shrinks it. Only the width is tracked:
+     the video area is aspect-ratio 16/9, so its height follows the
+     width, and the dock's header/footer keep their natural height.
+     The chosen width lives in dockWidth for the session (closing and
+     reopening the player, or Random opening a new stream, keeps it)
+     and is mirrored to localStorage so it survives reloads where
+     storage is available. */
+  var dockPlayerEl = document.getElementById('dockPlayer');
+  var dockGrip = document.getElementById('dockGrip');
+  var dockShield = document.getElementById('dockShield');
+  var DOCK_MIN_W = 280;
+  var dockWidth = null;
+  try {
+    var savedDockW = parseInt(window.localStorage.getItem('eotgDockWidth'), 10);
+    if (!isNaN(savedDockW) && savedDockW > 0) dockWidth = savedDockW;
+  } catch (e) { /* storage unavailable in this embed — session-only size */ }
+
+  function dockMaxW(){
+    var byVw = Math.floor(window.innerWidth * 0.9);
+    var byVh = Infinity;
+    if (dock.classList.contains('open')) {
+      // Cap total dock height at 85vh: header + footer + video (w * 9/16).
+      var chromeH = dock.offsetHeight - dockPlayerEl.offsetHeight;
+      byVh = Math.floor((window.innerHeight * 0.85 - chromeH) * 16 / 9);
+    }
+    return Math.max(DOCK_MIN_W, Math.min(byVw, byVh));
+  }
+  function clampDockW(w){ return Math.min(Math.max(w, DOCK_MIN_W), dockMaxW()); }
+  function applyDockSize(){
+    if (dockWidth == null) return;
+    dockWidth = clampDockW(dockWidth);
+    dock.style.width = dockWidth + 'px';
+    dock.style.left = 'auto'; // keep the dock anchored to the right edge
+  }
+  applyDockSize();
+
+  if (dockGrip && dockShield) {
+    dockGrip.addEventListener('pointerdown', function(e){
+      e.preventDefault();
+      e.stopPropagation(); // never reach the map or other dock controls
+      var startX = e.clientX, startY = e.clientY;
+      var startW = dock.offsetWidth;
+      dockShield.classList.add('on'); // iframe can't swallow moves now
+      function onMove(ev){
+        // Dominant-axis signed delta: up/left grows, down/right shrinks,
+        // single-axis and diagonal alike. The vertical component is
+        // scaled by 16/9 so it feels proportional at the video's ratio.
+        var dx = startX - ev.clientX;
+        var dy = (startY - ev.clientY) * 16 / 9;
+        var grow = Math.abs(dx) >= Math.abs(dy) ? dx : dy;
+        dockWidth = clampDockW(startW + grow);
+        dock.style.width = dockWidth + 'px';
+        dock.style.left = 'auto';
+      }
+      function onUp(){
+        window.removeEventListener('pointermove', onMove);
+        window.removeEventListener('pointerup', onUp);
+        window.removeEventListener('pointercancel', onUp);
+        dockShield.classList.remove('on');
+        try { window.localStorage.setItem('eotgDockWidth', String(Math.round(dockWidth))); }
+        catch (err) { /* session variable already holds the size */ }
+      }
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp);
+      window.addEventListener('pointercancel', onUp);
+    });
+  }
+
   function openPlayer(kind, id, title){
     currentVid = id;
     dockTitle.textContent = title || 'Video';
@@ -714,6 +804,7 @@
     dockFrame.appendChild(iframe);
     dock.classList.add('open');
     dock.setAttribute('aria-hidden', 'false');
+    applyDockSize(); // restore the user's chosen size (re-clamped now that the dock is measurable)
   }
 
   // Wire the click-to-play facade each time a popup opens: the tap opens
