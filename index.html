@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" href="data:," />
+<title>EOTG — Eyes on the Ground</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+<style>
+  :root{
+    color-scheme: dark;
+    --bar-bg:#0b1220; --bar-fg:#eef2f7; --bar-muted:#9fb0c3; --bar-border:#1e2c44;
+    --accent:#e4572e; --twitch:#a970ff; --panel:#101a2e; --panel-border:#263a5c;
+    --chip-bg:#16233c; --focus:#7cc4ff;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;background:#060a12;color:var(--bar-fg);display:flex;flex-direction:column;overflow:hidden}
+  button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:2.25rem}
+  :focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+  header.topbar{
+    flex:0 0 auto;background:var(--bar-bg);border-bottom:1px solid var(--bar-border);
+    padding:.55rem .9rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem;z-index:1200;position:relative;
+  }
+  .brand{display:flex;flex-direction:column;gap:.1rem;min-width:0}
+  .brand h1{font-size:1.02rem;line-height:1.15;margin:0;font-weight:750;letter-spacing:.01em;white-space:nowrap}
+  .brand p{margin:0;font-size:.76rem;color:var(--bar-muted);line-height:1.3}
+  .controls{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;margin-left:auto}
+  .toggle{
+    display:inline-flex;align-items:center;gap:.5rem;min-height:2.25rem;padding:.35rem .6rem;
+    background:var(--chip-bg);border:1px solid var(--bar-border);border-radius:999px;cursor:pointer;
+    font-size:.84rem;font-weight:600;color:var(--bar-fg);user-select:none;
+  }
+  .toggle input{width:1.1rem;height:1.1rem;accent-color:var(--accent);cursor:pointer;margin:0}
+  .legend{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--bar-fg)}
+  .legend span{display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
+  .dot{width:.72rem;height:.72rem;border-radius:50%;display:inline-block;border:2px solid #fff;flex:0 0 auto}
+  .dot.yt{background:#e4572e}.dot.tw{background:#a970ff}
+  .count{font-size:.82rem;color:var(--bar-muted);white-space:nowrap}
+  .count strong{color:var(--bar-fg)}
+  .listbtn{
+    appearance:none;border:1px solid var(--bar-border);background:var(--chip-bg);color:var(--bar-fg);
+    border-radius:999px;padding:.35rem .8rem;font:inherit;font-size:.84rem;font-weight:650;cursor:pointer;min-height:2.25rem;
+  }
+  .listbtn:hover{border-color:#3a5578}
+
+  #mapwrap{flex:1 1 auto;position:relative;min-height:0;background:#0a1526}
+  #map{position:absolute;inset:0;width:100%;height:100%;background:#0a1526}
+  .leaflet-container{font-family:inherit}
+
+  /* Pins */
+  .eotg-pin{
+    width:22px;height:22px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);
+    border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.55);position:relative;
+  }
+  .eotg-pin::after{content:"";position:absolute;inset:5px;border-radius:50%;background:rgba(255,255,255,.92)}
+  .eotg-pin.yt{background:#e4572e}
+  .eotg-pin.tw{background:#9147ff}
+  .eotg-pin.med{opacity:.78}
+
+  /* Clusters */
+  .marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{
+    background:rgba(228,87,46,.28);
+  }
+  .marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{
+    background:rgba(228,87,46,.92);color:#fff;font-weight:750;font-family:inherit;
+  }
+  .marker-cluster{border-radius:50%}
+
+  /* Popup */
+  .leaflet-popup-content-wrapper{border-radius:12px;background:#0f1726;color:#eef2f7;border:1px solid #2a3c5c}
+  .leaflet-popup-tip{background:#0f1726;border:1px solid #2a3c5c}
+  .leaflet-popup-content{margin:12px 14px 14px;line-height:1.4;width:308px !important;max-width:82vw}
+  .leaflet-popup-close-button{color:#c9d6e6 !important;font-size:20px !important;padding:6px 8px 0 0 !important;z-index:5}
+  .pop-title{font-size:.95rem;font-weight:700;line-height:1.3;margin:0 1.1rem .35rem 0;overflow-wrap:anywhere}
+  .pop-meta{font-size:.78rem;color:#9fb0c3;margin:0 0 .6rem;line-height:1.45}
+  .pop-meta .badge{
+    display:inline-block;padding:.08rem .45rem;border-radius:999px;font-size:.7rem;font-weight:700;letter-spacing:.02em;vertical-align:1px;
+  }
+  .badge.high{background:#14532d;color:#bbf7d0}
+  .badge.medium{background:#713f12;color:#fde68a}
+  .badge.yt{background:#7f1d1d;color:#fecaca}
+  .badge.tw{background:#3b0764;color:#e9d5ff}
+  .player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;margin:.2rem 0 .55rem}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .yt-facade{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#000;cursor:pointer;display:block}
+  .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .yt-facade .playbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:10px;background:rgba(228,87,46,.94);box-shadow:0 4px 16px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
+  .yt-facade .playbtn::after{content:"";border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;margin-left:3px}
+  .yt-facade:hover .playbtn,.yt-facade:focus-visible .playbtn{background:#e4572e}
+  .yt-facade .taplabel{position:absolute;left:0;right:0;bottom:0;padding:1.1rem .6rem .45rem;font-size:.74rem;font-weight:650;color:#fff;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+  .yt-facade.tw-facade{background:linear-gradient(135deg,#2a1650,#4b1d8f)}
+  .yt-facade .playbtn.tw{background:rgba(145,71,255,.95)}
+  .yt-facade:hover .playbtn.tw,.yt-facade:focus-visible .playbtn.tw{background:#9147ff}
+  .pop-link{display:inline-flex;align-items:center;min-height:2rem;font-size:.85rem;font-weight:650;color:#7cc4ff;text-decoration:none}
+  .pop-link:hover{text-decoration:underline}
+  .pop-note{font-size:.82rem;color:#c9d6e6;background:#16233c;border:1px solid #263a5c;border-radius:8px;padding:.55rem .65rem;margin:.2rem 0 .1rem;line-height:1.45}
+  .pop-note{border-color:#263a5c}
+
+  /* Player dock — deliberately OUTSIDE the Leaflet popup. The popup's DOM
+     belongs to Leaflet: a tap there can reach the map (popups close on map
+     click) and Leaflet can tear the popup down, taking an in-popup player
+     with it. The dock is a sibling of #map, so nothing Leaflet does can
+     close it or discard its iframe. */
+  #playerDock{
+    position:absolute;right:14px;bottom:14px;width:min(540px,calc(100% - 28px));z-index:1250;
+    background:#0f1726;border:1px solid #2a3c5c;border-radius:14px;overflow:hidden;
+    box-shadow:0 18px 50px rgba(0,0,0,.62);display:none;
+  }
+  #playerDock.open{display:block}
+  .dock-head{display:flex;align-items:flex-start;gap:.6rem;padding:.6rem .7rem .55rem}
+  .dock-head p{margin:0;font-size:.86rem;font-weight:650;line-height:1.35;flex:1 1 auto;overflow-wrap:anywhere}
+  .dock-close{
+    appearance:none;border:1px solid var(--bar-border);background:var(--chip-bg);color:var(--bar-fg);
+    border-radius:999px;padding:.3rem .75rem;font:inherit;font-size:.8rem;font-weight:650;cursor:pointer;flex:0 0 auto;
+  }
+  .dock-close:hover{border-color:#3a5578}
+  .dock-player{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+  .dock-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .dock-frame{position:absolute;inset:0}
+  .dock-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .dock-foot{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem .5rem;padding:.4rem .7rem .55rem}
+  @media (max-width:640px){
+    #playerDock{right:8px;left:8px;bottom:8px;width:auto}
+  }
+
+  /* Fallback / list drawer */
+  #drawer{
+    position:absolute;left:0;right:0;bottom:0;max-height:46%;overflow:auto;z-index:1100;
+    background:rgba(9,15,27,.97);border-top:1px solid var(--bar-border);padding:.7rem .9rem 1rem;display:none;
+  }
+  #drawer.open{display:block}
+  #drawer h2{font-size:.95rem;margin:.1rem 0 .5rem}
+  #drawer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+  #drawer li{border:1px solid #22344f;border-radius:10px;padding:.55rem .65rem;background:#101a2e}
+  #drawer li button{
+    appearance:none;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer;width:100%;padding:0;min-height:2.25rem;
+  }
+  #drawer .t{font-weight:650;font-size:.88rem;line-height:1.35;overflow-wrap:anywhere}
+  #drawer .m{font-size:.76rem;color:var(--bar-muted);margin-top:.15rem}
+  #mapFallback{display:none;padding:1rem;color:#eef2f7;font-size:.9rem;line-height:1.5}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  #diagBar{
+    flex:0 0 auto;background:var(--bar-bg);border-top:1px solid var(--bar-border);
+    color:var(--bar-muted);font-size:.68rem;line-height:1.35;
+    padding:.28rem .9rem;overflow-wrap:anywhere;word-break:break-word;
+  }
+
+  @media (max-width:640px){
+    header.topbar{padding:.5rem .65rem;gap:.4rem .6rem}
+    .brand h1{font-size:.95rem}
+    .brand p{font-size:.7rem}
+    .controls{margin-left:0}
+    .leaflet-popup-content{width:272px !important}
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>EOTG — Eyes on the Ground</h1>
+    <p id="headerInfo">Live streams placed by title only · sampled Sat Nov 28, 2026 · streams were live at sampling time and may have ended</p>
+  </div>
+  <div class="controls">
+    <label class="toggle" for="highOnly">
+      <input type="checkbox" id="highOnly" />
+      High-confidence only
+    </label>
+    <div class="legend" aria-label="Legend">
+      <span><i class="dot yt" aria-hidden="true"></i>YouTube</span>
+      <span><i class="dot tw" aria-hidden="true"></i>Twitch IRL</span>
+    </div>
+    <span class="count" id="pinCount" aria-live="polite"></span>
+    <button class="listbtn" id="listToggle" type="button" aria-expanded="false" aria-controls="drawer">List streams</button>
+  </div>
+</header>
+
+<div id="mapwrap">
+  <div id="map" role="application" aria-label="Satellite world map with live stream pins"></div>
+  <div id="mapFallback">
+    <strong>The map library could not load.</strong> The stream list below still has every pin from the sample — use “List streams” above, or open a YouTube title’s Watch link from its entry.
+  </div>
+  <section id="drawer" aria-label="Stream list">
+    <h2 id="drawerTitle">Streams in this sample</h2>
+    <ul id="drawerList"></ul>
+  </section>
+  <div id="playerDock" role="dialog" aria-label="Video player" aria-hidden="true">
+    <div class="dock-head">
+      <p id="dockTitle"></p>
+      <button class="dock-close" id="dockClose" type="button">Close</button>
+    </div>
+    <div class="dock-player" id="dockPlayer">
+      <div class="dock-frame" id="dockFrame"></div>
+    </div>
+    <div class="dock-foot">
+      <a class="pop-link" id="dockWatch" href="#" target="_blank" rel="noopener">Watch on YouTube</a>
+      <span id="dockWatchNote" style="font-size:.76rem;color:#9fb0c3"> — opens in YouTube if the embed is blocked</span>
+    </div>
+  </div>
+</div>
+
+<footer id="diagBar" aria-label="Embed diagnostics">origin: … · host: … · ancestors: …</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script>
+(function(){
+  "use strict";
+  var PINS = [{"lat":40.71427,"lon":-74.00597,"place":"New York City, US","level":"high","platform":"YouTube","title":"New York LIVE: Macy's Thanksgiving Day Parade 2026 in New York City | NYC Macy's Parade LIVE | N18G","videoId":"O4NBPEMA_Cc"},{"lat":40.71427,"lon":-74.00597,"place":"New York City, US","level":"high","platform":"YouTube","title":"🔴LIVE: 100th Annual Macy's Thanksgiving Day Parade 2026 in New York City | NYC Parade LIVE | N18G","videoId":"xDXzMjTpHY4"},{"lat":40.7128,"lon":-74.006,"place":"New York","level":"medium","platform":"YouTube","title":"🔴Macy's Parade 2026 LIVE: 100th Annual Macy's Parade 2026 In New York LIVE | Thanksgiving Day | N18G","videoId":"4i8DT_m3MKc"},{"lat":28.4177,"lon":-81.5812,"place":"Magic Kingdom","level":"high","platform":"YouTube","title":"🔴 Live: Disney's Magic Kingdom Post Thanksgiving Saturday - Walt Disney World 11.28.2026","videoId":"PU7o2g-byzw"},{"lat":56.0021,"lon":-3.78535,"place":"Falkirk, GB","level":"medium","platform":"YouTube","title":"Rangers vs Falkirk Live Stream BBC Radio Commentary Scottish Premiership SPFL Football Match Today","videoId":"1E7pvXAznvw"},{"lat":32.84069,"lon":-83.6324,"place":"Macon, US","level":"medium","platform":"YouTube","title":"Beth Yeshua - Macon Live Stream","videoId":"h7b9I4HaszY"},{"lat":53.48095,"lon":-2.23743,"place":"Manchester, GB","level":"high","platform":"YouTube","title":"Manchester United vs Brentford Live Stream Radio Commentary Premier League EPL Football Match Today","videoId":"HHVFUPM1nkk"},{"lat":33.985,"lon":-118.4695,"place":"Venice Beach","level":"high","platform":"YouTube","title":"🔴 Los Angeles Live Cam · Venice Beach · Venice V Hotel · Live Camera Stream","videoId":"EO_1LWqsCNE"},{"lat":53.79648,"lon":-1.54785,"place":"Leeds, GB","level":"high","platform":"YouTube","title":"Leeds United vs Coventry City Live Stream Radio Commentary Premier League EPL Football Match Today","videoId":"BTIoI35URnE"},{"lat":12.93333,"lon":100.88333,"place":"Pattaya, TH","level":"medium","platform":"YouTube","title":"IRL🇹🇭PATTAYA !dad Fireworks Festival Day 2 !xmascard พ่อมาเยี่ยม 2 เดือน [eng/ไทย]","videoId":"BvyLphIwB10"},{"lat":34.05223,"lon":-118.24368,"place":"Los Angeles, US","level":"high","platform":"YouTube","title":"Skid Row Cam1 Los Angeles, CA.","videoId":"3aRsjJylNM8"},{"lat":36.17497,"lon":-115.13722,"place":"Las Vegas, US","level":"high","platform":"YouTube","title":"FREMONT STREET / Downtown Las VEGAS - Walking The Fremont Street Experience | 4K UHD (Replay)","videoId":"gDcfh-Wm0xE"},{"lat":13.75398,"lon":100.50144,"place":"Bangkok, TH","level":"high","platform":"YouTube","title":"Live Bangkok tour 🔴 Walking tour Bangkok Hot places ❤️‍🔥 Night walks in Thailand 방콕 태국 여행 TV タイライブ","videoId":"OkQ0utdxwBY"},{"lat":53.33306,"lon":-6.24889,"place":"Dublin, IE","level":"high","platform":"YouTube","title":"EarthCam Live: Dublin, Ireland","videoId":"3nyPER2kzqk"},{"lat":35.6595,"lon":139.7005,"place":"Shibuya","level":"high","platform":"YouTube","title":"🔴Tokyo Streets 24/7🐶Shinjuku, Shibuya, Ikebukuro, etc.💖","videoId":"L6wO1-U2RTY"},{"lat":35.6595,"lon":139.7005,"place":"Shibuya","level":"high","platform":"YouTube","title":"🔴Girl’s Tokyo Walk 24/7🐶Shibuya, Nakano, Ikebukuro, etc.💖","videoId":"vj50bgIkBFI"},{"lat":51.50853,"lon":-0.12574,"place":"London, GB","level":"high","platform":"YouTube","title":"London walk: London Street Walk 24/7 live stream | London Walking Tour","videoId":"WKGK_hYnlGE"},{"lat":39.95238,"lon":-75.16362,"place":"Philadelphia, US","level":"high","platform":"YouTube","title":"LIVE NEWS: FOX LOCAL Philadelphia 24/7 Live Stream","videoId":"Yo5G6C9Qex8"},{"lat":25.07725,"lon":55.30927,"place":"Dubai, AE","level":"high","platform":"YouTube","title":"Live | Dubai Capitals vs Gulf Giants | Match 10 | DP World ILT20 2026 | M9X1K","videoId":"wVB3lnpfx0c"},{"lat":53.48095,"lon":-2.23743,"place":"Manchester, GB","level":"high","platform":"YouTube","title":"Manchester United vs Brentford | Premier League 2026 | EPL Live Stream ✅ Match Simulation/Prediction","videoId":"DTROcFfrJPo"},{"lat":11.16099,"lon":-72.59238,"place":"Albania, CO","level":"medium","platform":"YouTube","title":"Malawi Women vs Albania Women LIVE | Women's International Friendly 2026 | Football Live Score","videoId":"OAuQDqrM_iM"},{"lat":53.48095,"lon":-2.23743,"place":"Manchester, GB","level":"high","platform":"YouTube","title":"Manchester United Vs Brentford | LIVE EPL Watchalong | Road To 10K","videoId":"rRfKyEUvA2E"},{"lat":40.78343,"lon":-73.96625,"place":"Manhattan, US","level":"high","platform":"YouTube","title":"New York LIVE Walking Tour 4K 🗽 Manhattan Streets | NYC, USA","videoId":"O-7V4T5n4rY"},{"lat":51.50853,"lon":-0.12574,"place":"London, GB","level":"high","platform":"YouTube","title":"ð´ð¬ð§ LIVE LONDON WALK ð Weekend Walk in London's Bustling City Centre ð Christmas Lights & Markets","videoId":"rL61uedL8wA"},{"lat":25.77427,"lon":-80.19366,"place":"Miami, US","level":"medium","platform":"YouTube","title":"🌴 Miami 4K Walking Tours | 24/7 Pre-Recorded Ambient Stream","videoId":"BLkLfKTedAA"},{"lat":23.13302,"lon":-82.38304,"place":"Havana, CU","level":"high","platform":"YouTube","title":"CUBA TODAY | Havana Cuba 🇨🇺 | San Rafael Boulevard 24/7 Walking Tour | REAL Cuban Street Life","videoId":"mi_QFG1oNxE"},{"lat":7.89059,"lon":98.3981,"place":"Phuket, TH","level":"medium","platform":"YouTube","title":"PATONGð¹ð­ IS HEATING UP! ð¥ Hot Season Walking Tour | Patong Beach & Bangla Road | Phuket","videoId":"uYo9A8-rVPY"},{"lat":40.6281,"lon":14.485,"place":"Positano, IT","level":"medium","platform":"YouTube","title":"LIVE 4K POSITANO, ITALY 🇮🇹 |  4K Walking Tour. Stunning Amalfi Coast Views","videoId":"-6Dyfdfg-qk"},{"lat":48.85341,"lon":2.3488,"place":"Paris, FR","level":"high","platform":"YouTube","title":"Paris Christmas Lights 🎄 LIVE Walking Tour | Festive Streets of Paris, France","videoId":"oY6nA3xxHJA"},{"lat":40.78343,"lon":-73.96625,"place":"Manhattan, US","level":"high","platform":"YouTube","title":"🔥🗽 Feels like SUMMER in NYC / Explore Manhattan","videoId":"9GMgeAnfj1U"},{"lat":20.98553,"lon":-77.42555,"place":"Colombia, CU","level":"high","platform":"YouTube","title":"Experience Colombia Today - Walking Tours Stream -  Colombia's most beautiful streets and cities","videoId":"SIjCWX7c7WQ"},{"lat":23.13302,"lon":-82.38304,"place":"Havana, CU","level":"high","platform":"YouTube","title":"CUBA HOY | Havana Cuba 🇨🇺 | 24/7 Walking Tours Through REAL Cuban Streets | Everyday Life in Cuba","videoId":"SDKAM6KU-48"},{"lat":37.566,"lon":126.9784,"place":"Seoul, KR","level":"high","platform":"YouTube","title":"SEOUL LIVE TV 🎃 ITAEWON Night Walks Memories 2026 ❤️  Korea Night Walking Tour 신나는 이태원 밤길을 함께 걸어요.","videoId":"EhVOnFGMBYA"},{"lat":38.53816,"lon":-0.13098,"place":"Benidorm, ES","level":"high","platform":"YouTube","title":"LIVE ☀️ Sunny Benidorm, Spain 🇪🇸 | Beautiful Seaside Walking Tour","videoId":"Ylhh2q2d3Kc"},{"lat":9.512,"lon":100.0134,"place":"Koh Samui, TH","level":"medium","platform":"YouTube","title":"[4K] Koh Samui, Thailand 🇹🇭 — Chaweng Beach Walking Tour | Life in a Tropical Paradise 🌴 Live 24/7","videoId":"vkohcLuDdRo"},{"lat":37.566,"lon":126.9784,"place":"Seoul, KR","level":"high","platform":"YouTube","title":"Live Seoul tour 🔴 Itaewon Night walks in South Korea ❤️‍🔥 Seoul Hot places Walking tour 한국 서울 여행 TV","videoId":"pvrjsRb4GLU"},{"lat":59.9139,"lon":10.7522,"place":"Oslo, NO","level":"medium","platform":"YouTube","title":"🔴 Snow Storm Walk in OSLO, Norway Winter 🔴 SLOW TV CITY SOUND PRE-RECORDED","videoId":"Gb4b8TT94XQ"},{"lat":40.758,"lon":-73.9855,"place":"Times Square","level":"high","platform":"YouTube","title":"EarthCam Live:  Times Square North 4K","videoId":"ZxCeWQ3Lcig"},{"lat":45.0275,"lon":-84.6748,"place":"Gaylord, US","level":"medium","platform":"YouTube","title":"EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)","videoId":"TPGY7UYzbKw"},{"lat":39.8283,"lon":-98.5795,"place":"Usa","level":"medium","platform":"YouTube","title":"🔴 USA Now (24/7 Live Cameras)","videoId":"uY29Vmpptn4"},{"lat":40.71427,"lon":-74.00597,"place":"New York City, US","level":"high","platform":"YouTube","title":"ð´ LIVE: Macy's Thanksgiving Day Parade in New York City 2026 ð¦ Giant Balloons & Marching Bands","videoId":"AUHa40HhXbk"},{"lat":29.95465,"lon":-90.07507,"place":"New Orleans, US","level":"medium","platform":"YouTube","title":"EarthCam Live: New Orleans Street View","videoId":"xqdukYhcGEU"},{"lat":51.50853,"lon":-0.12574,"place":"London, GB","level":"high","platform":"YouTube","title":"🌍🅻🅸🆅🅴🌍Worldwide Webcam Tour📸Watch 500 Random Cams From All Around the World🗺️London Paris Sydnei🌠","videoId":"xeQJBMx2abw"},{"lat":36.17497,"lon":-115.13722,"place":"Las Vegas, US","level":"high","platform":"YouTube","title":"EarthCam Live: Bellagio Conservatory & Botanical Gardens (Las Vegas, NV)","videoId":"KJuGU7v5oYw"},{"lat":50.85568,"lon":0.58009,"place":"Hastings, GB","level":"medium","platform":"YouTube","title":"Hastings Pier Webcam and English Channel LIVE HD","videoId":"c2fnk3VDEQ4"},{"lat":31.76904,"lon":35.21633,"place":"Jerusalem, IL","level":"high","platform":"YouTube","title":"EarthCam Live: Western Wall  (Jerusalem, Israel)","videoId":"77akujLn4k8"},{"lat":40.6501,"lon":-73.94958,"place":"Brooklyn, US","level":"high","platform":"YouTube","title":"EarthCam Live:  Brooklyn Bridge Cam","videoId":"tErYxn2UM5Y"},{"lat":37.61383,"lon":-122.48692,"place":"Pacifica, US","level":"medium","platform":"YouTube","title":"Pacifica Pier and Beach, Pacifica CA 4k Live","videoId":"3vqiXAw1Km4"},{"lat":40.71427,"lon":-74.00597,"place":"New York City, US","level":"high","platform":"YouTube","title":"EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)","videoId":"2_PDaUJbfuI"},{"lat":33.72148,"lon":73.04329,"place":"Pakistan","level":"medium","platform":"YouTube","title":"🔴Tayyab Gamerz Live! Free Fire Solo League Round 3 | Pakistan server","videoId":"in4OvC4jHlM"},{"platform":"Twitch IRL","title":"24h IKEA KÖLN STREAM! Hide & Seek, Werwolf und andere geile Sachen, boom|!ischgl !finanzguru","place":"Cologne, Germany","lat":50.9375,"lon":6.9603,"channel":"nicistemmler","viewers":2500,"level":"high"},{"platform":"Twitch IRL","title":"GTA Köln","place":"Cologne, Germany","lat":50.9375,"lon":6.9603,"channel":"unbegrenzt","viewers":1100,"level":"high"},{"platform":"Twitch IRL","title":"NIGHTLIFE AUF MALTA‼️✌🏼🆙|!tts !dc !snap !prime !24/7 !vamties","place":"Malta","lat":35.8989,"lon":14.5146,"channel":"konygebony","viewers":1100,"level":"high"},{"platform":"Twitch IRL","title":"Streetfood & Arcade in Saigon - 🇻🇳Neue Heimat erkunden - !yt","place":"Ho Chi Minh City (Saigon), Vietnam","lat":10.8231,"lon":106.6297,"channel":"benjamool","viewers":736,"level":"high"},{"platform":"Twitch IRL","title":"🇻🇳 Saigon Nachtleben 🌃|!plan !amazon !subgoal","place":"Ho Chi Minh City (Saigon), Vietnam","lat":10.8231,"lon":106.6297,"channel":"zarah","viewers":727,"level":"high"},{"platform":"Twitch IRL","title":"USA Derniers jours à NYC","place":"New York, United States","lat":40.7128,"lon":-74.006,"channel":"lefrenchie","viewers":701,"level":"high"},{"platform":"Twitch IRL","title":"IRL PARIS 🔴 Manifestation, marchons !discord !insta","place":"Paris, France","lat":48.8566,"lon":2.3522,"channel":"aroumanshow","viewers":490,"level":"high"},{"platform":"Twitch IRL","title":"Wir müssen Montag Abend in Portugal an der Küste sein. Von Deutschland nach Portugal u dann Marokko","place":"Portugal","lat":38.7223,"lon":-9.1393,"channel":"renekreher","viewers":2100,"level":"medium"},{"platform":"Twitch IRL","title":"IRL trucker girl 🚛🇧🇪 Nightshift BEETS - Advertisement !engine","place":"Belgium","lat":50.8503,"lon":4.3517,"channel":"chloe__irl","viewers":3000,"level":"medium"},{"platform":"Twitch IRL","title":"🇦🇷 Höhenkrankheit?|Day 48 !pme","place":"Argentina","lat":-34.6037,"lon":-58.3816,"channel":"autdany","viewers":633,"level":"medium"}];
+
+  /* ---- Embed diagnostics ----
+     The page reports its own origin facts so the Twitch parent= problem
+     can be diagnosed from a screenshot instead of a console. */
+  function ancestorOriginList(){
+    var list = [];
+    try {
+      var ao = window.location.ancestorOrigins;
+      if (ao) {
+        for (var i = 0; i < ao.length; i++) list.push(String(ao[i]));
+      }
+    } catch (e) { /* ancestorOrigins unavailable — treat as none */ }
+    return list;
+  }
+  function hostnameOf(origin){
+    if (!origin) return '';
+    try { return new URL(origin).hostname || ''; } catch (e) {
+      var m = String(origin).match(/^[a-zA-Z][a-zA-Z0-9+.-]*:\/\/([^/:?#]+)/);
+      return m ? m[1] : '';
+    }
+  }
+  // Every hostname Twitch must be told about via parent=: muse.ai, this
+  // page's own host, and the host of every ancestor frame — deduped.
+  function twitchParentHosts(){
+    var hosts = [], seen = {};
+    function add(h){
+      h = (h || '').trim();
+      if (h && !seen[h]) { seen[h] = true; hosts.push(h); }
+    }
+    add('muse.ai');
+    add(window.location.hostname);
+    ancestorOriginList().forEach(function(o){ add(hostnameOf(o)); });
+    return hosts;
+  }
+  (function renderDiag(){
+    var el = document.getElementById('diagBar');
+    if (!el) return;
+    var ancestors = ancestorOriginList();
+    el.textContent =
+      'origin: ' + window.location.origin +
+      ' · host: ' + window.location.hostname +
+      ' · ancestors: ' + (ancestors.length ? ancestors.join(' > ') : 'none');
+  })();
+
+  var countEl = document.getElementById('pinCount');
+  var highOnlyEl = document.getElementById('highOnly');
+  var drawer = document.getElementById('drawer');
+  var drawerList = document.getElementById('drawerList');
+  var listToggle = document.getElementById('listToggle');
+  var headerInfoEl = document.getElementById('headerInfo');
+  var baseHeaderText = headerInfoEl ? headerInfoEl.textContent : '';
+  var activePins = PINS.slice();
+  var activeGeneratedAt = null;
+  var usingLiveData = false;
+
+  function normalizePins(list){
+    return list.map(function(p){
+      if (p && p.platform === 'Twitch IRL') {
+        var copy = {};
+        for (var k in p) { if (Object.prototype.hasOwnProperty.call(p, k)) copy[k] = p[k]; }
+        copy.platform = 'Twitch';
+        return copy;
+      }
+      return p;
+    });
+  }
+  function formatUpdatedTime(iso){
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return '';
+    try {
+      return d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+    } catch (e) {
+      return d.toLocaleTimeString();
+    }
+  }
+  function updateHeaderFreshness(){
+    if (!headerInfoEl) return;
+    if (usingLiveData && activeGeneratedAt) {
+      var t = formatUpdatedTime(activeGeneratedAt);
+      headerInfoEl.textContent = t ? (baseHeaderText + ' · Updated ' + t) : baseHeaderText;
+    } else {
+      headerInfoEl.textContent = baseHeaderText;
+    }
+  }
+  function applyLivePins(newPins, generatedAt){
+    activePins = normalizePins(newPins);
+    activeGeneratedAt = generatedAt || null;
+    usingLiveData = true;
+    updateHeaderFreshness();
+    updateCount();
+    renderDrawer();
+    if (window.__eotgRefresh) window.__eotgRefresh();
+  }
+  function fetchPinsJson(){
+    if (typeof fetch !== 'function') return;
+    fetch('pins.json', { cache: 'no-store' }).then(function(res){
+      if (!res || !res.ok) throw new Error('pins.json not available');
+      return res.json();
+    }).then(function(data){
+      if (!data || !Array.isArray(data.pins) || data.pins.length === 0) return;
+      var gen = data.generated_at || null;
+      if (usingLiveData && gen && activeGeneratedAt && gen === activeGeneratedAt) return;
+      if (usingLiveData && !gen && activeGeneratedAt) {
+        // No timestamp to compare — still apply if count/content may have changed,
+        // but avoid churn when we already have live data and no new timestamp.
+        // Treat as changed only on first live load, handled above.
+        return;
+      }
+      applyLivePins(data.pins, gen);
+    }).catch(function(){ /* silently fall back to embedded PINS */ });
+  }
+
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+  function isYouTube(p){ return p.platform === 'YouTube'; }
+  function visiblePins(){
+    var highOnly = highOnlyEl && highOnlyEl.checked;
+    return activePins.filter(function(p){ return !highOnly || p.level === 'high'; });
+  }
+  function updateCount(){
+    var v = visiblePins();
+    countEl.innerHTML = '<strong>' + v.length + '</strong> of ' + activePins.length + ' pins shown';
+  }
+
+  /* ---- List drawer (also the no-map fallback content) ---- */
+  function renderDrawer(focusPin){
+    var v = visiblePins();
+    drawerList.innerHTML = '';
+    v.forEach(function(p, i){
+      var li = document.createElement('li');
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.innerHTML =
+        '<span class="t">' + esc(p.title) + '</span>' +
+        '<span class="m" style="display:block">' + esc(p.platform) + (p.channel ? ' · @' + esc(p.channel) : '') + ' · placed at ' + esc(p.place) +
+        ' · ' + esc(p.level) + ' confidence (location from title, unverified)</span>';
+      btn.addEventListener('click', function(){
+        if (window.__eotgFocusPin) window.__eotgFocusPin(p);
+      });
+      li.appendChild(btn);
+      drawerList.appendChild(li);
+    });
+    document.getElementById('drawerTitle').textContent =
+      'Streams in this sample (' + v.length + ' shown)';
+  }
+  listToggle.addEventListener('click', function(){
+    var open = drawer.classList.toggle('open');
+    listToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    listToggle.textContent = open ? 'Hide list' : 'List streams';
+  });
+
+  highOnlyEl.addEventListener('change', function(){
+    updateCount(); renderDrawer();
+    if (window.__eotgRefresh) window.__eotgRefresh();
+  });
+
+  updateCount(); renderDrawer();
+
+  // Data-driven live pins: try pins.json on load and every 5 minutes.
+  // Inside Muse (no pins.json alongside) this silently keeps the embedded fallback.
+  fetchPinsJson();
+  setInterval(fetchPinsJson, 5 * 60 * 1000);
+
+  /* ---- Map ---- */
+  if (typeof L === 'undefined') {
+    document.getElementById('mapFallback').style.display = 'block';
+    drawer.classList.add('open');
+    return;
+  }
+
+  var worldBounds = L.latLngBounds(L.latLng(-85, -180), L.latLng(85, 180));
+  var map = L.map('map', {
+    worldCopyJump: false,
+    maxBounds: worldBounds,
+    maxBoundsViscosity: 1.0,
+    minZoom: 2,
+    maxZoom: 18,
+    zoomControl: true,
+    attributionControl: true
+  }).setView([28, 8], 2);
+
+  var imagery = L.tileLayer(
+    'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+    { noWrap: true, bounds: worldBounds, maxZoom: 18,
+      attribution: 'Imagery © Esri, Maxar, Earthstar Geographics' }
+  ).addTo(map);
+
+  var labels = L.tileLayer(
+    'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+    { noWrap: true, bounds: worldBounds, maxZoom: 18,
+      attribution: 'Labels © Esri' }
+  ).addTo(map);
+  // Keep labels above imagery but below markers/popups: move to overlay pane order via z-index on tile panes
+  imagery.setZIndex(1); labels.setZIndex(2);
+
+  var cluster = L.markerClusterGroup({
+    showCoverageOnHover: false,
+    spiderfyOnMaxZoom: true,
+    maxClusterRadius: 55,
+    disableClusteringAtZoom: 9
+  });
+  map.addLayer(cluster);
+
+  var markerByKey = {};
+  function pinKey(p){ return p.platform + '|' + (p.videoId || p.channel || '') + '|' + p.lat + '|' + p.lon; }
+
+  function iconFor(p){
+    return L.divIcon({
+      className: '',
+      html: '<div class="eotg-pin ' + (isYouTube(p) ? 'yt' : 'tw') + (p.level === 'medium' ? ' med' : '') + '"></div>',
+      iconSize: [22, 22],
+      iconAnchor: [11, 20],
+      popupAnchor: [0, -18]
+    });
+  }
+
+  function popupHtml(p){
+    var conf = p.level === 'high' ? 'high confidence' : 'medium confidence';
+    var head =
+      '<p class="pop-title">' + esc(p.title) + '</p>' +
+      '<p class="pop-meta"><span class="badge ' + (isYouTube(p) ? 'yt' : 'tw') + '">' + esc(p.platform) + '</span> ' +
+      '<span class="badge ' + esc(p.level) + '">' + esc(conf) + '</span><br>' +
+      'Placed at ' + esc(p.place) + ' · location from title (unverified)' +
+      (p.channel ? '<br>Channel @' + esc(p.channel) + (p.viewers ? ' · ' + Number(p.viewers).toLocaleString('en-US') + ' watching when sampled' : '') : '') + '</p>';
+    if (isYouTube(p) && p.videoId) {
+      var vid = encodeURIComponent(p.videoId);
+      var watch = 'https://www.youtube.com/watch?v=' + vid;
+      var thumb = 'https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg';
+      var thumbFallback = 'https://i.ytimg.com/vi/' + vid + '/mqdefault.jpg';
+      // Click-to-play facade: the popup itself never hosts the player.
+      // Tapping the facade opens the player dock (outside Leaflet's DOM)
+      // and builds the YouTube iframe there — see openPlayer below.
+      return head +
+        '<div class="player"><button type="button" class="yt-facade" data-kind="yt" data-id="' + vid + '" ' +
+        'data-title="' + esc(p.title) + '" ' +
+        'aria-label="Play video: ' + esc(p.title) + '">' +
+        '<img src="' + thumb + '" alt="" loading="lazy" ' +
+        'onerror="this.onerror=null;this.src=\'' + thumbFallback + '\'">' +
+        '<span class="playbtn" aria-hidden="true"></span>' +
+        '<span class="taplabel">Tap to play</span></button></div>' +
+        '<a class="pop-link" href="' + watch + '" target="_blank" rel="noopener">Watch on YouTube</a>' +
+        '<span style="font-size:.76rem;color:#9fb0c3"> — use this if the creator disabled embedding</span>';
+    }
+    if (p.channel) {
+      var ch = encodeURIComponent(p.channel);
+      var preview = 'https://static-cdn.jtvnw.net/previews-ttv/live_user_' + ch + '-640x360.jpg';
+      // Same click-to-play pattern as YouTube: the facade lives in the
+      // popup, the player itself is built in the dock on tap.
+      return head +
+        '<div class="player"><button type="button" class="yt-facade tw-facade" data-kind="tw" data-id="' + ch + '" ' +
+        'data-title="' + esc(p.title) + '" ' +
+        'aria-label="Play stream: ' + esc(p.title) + '">' +
+        '<img src="' + preview + '" alt="" loading="lazy" ' +
+        'onerror="this.onerror=null;this.remove()">' +
+        '<span class="playbtn tw" aria-hidden="true"></span>' +
+        '<span class="taplabel">Tap to play</span></button></div>' +
+        '<a class="pop-link" href="https://www.twitch.tv/' + ch + '" target="_blank" rel="noopener">Watch on Twitch</a>';
+    }
+    return head +
+      '<p class="pop-note">No channel was recorded for this Twitch pin, so there is nothing to embed for it.</p>';
+  }
+
+  function buildMarkers(){
+    cluster.clearLayers();
+    markerByKey = {};
+    visiblePins().forEach(function(p){
+      var m = L.marker([p.lat, p.lon], { icon: iconFor(p), title: p.title });
+      m.bindPopup(function(){ return popupHtml(p); }, { maxWidth: 340, closeButton: true });
+      markerByKey[pinKey(p)] = m;
+      cluster.addLayer(m);
+    });
+  }
+  buildMarkers();
+
+  /* ---- Player dock — plain embed, no API ----
+     Playback lives in #playerDock, a sibling of #map that Leaflet never
+     touches. Tapping a pin's thumbnail facade calls openPlayer() directly
+     from that tap handler, which builds ONE plain embed iframe (YouTube or Twitch) —
+     no IFrame Player API, no nocookie retry, no poster/timeout state
+     machine, no lazy loading. The iframe is the player; its own controls
+     receive all taps once it is in the dock. */
+  var dock = document.getElementById('playerDock');
+  var dockTitle = document.getElementById('dockTitle');
+  var dockWatch = document.getElementById('dockWatch');
+  var dockWatchNote = document.getElementById('dockWatchNote');
+  var dockFrame = document.getElementById('dockFrame');
+  var currentVid = null;
+
+  function closePlayer(){
+    currentVid = null;
+    dockFrame.innerHTML = '';
+    dock.classList.remove('open');
+    dock.setAttribute('aria-hidden', 'true');
+  }
+  document.getElementById('dockClose').addEventListener('click', closePlayer);
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && dock.classList.contains('open')) closePlayer();
+  });
+
+  function openPlayer(kind, id, title){
+    currentVid = id;
+    dockTitle.textContent = title || 'Video';
+    dockFrame.innerHTML = '';
+    var iframe = document.createElement('iframe');
+    if (kind === 'tw') {
+      // Twitch refuses the embed unless every hosting domain in the frame
+      // chain is declared via parent=. Declare muse.ai, this page's own
+      // hostname, AND the hostname of every ancestor origin reported by
+      // location.ancestorOrigins — all read at runtime and deduped, so
+      // the embed self-adjusts to whatever hosts actually frame the app.
+      dockWatch.href = 'https://www.twitch.tv/' + encodeURIComponent(id);
+      dockWatch.textContent = 'Watch on Twitch';
+      dockWatchNote.textContent = ' — opens in Twitch if the embed is blocked';
+      var parents = twitchParentHosts().map(function(h){
+        return '&parent=' + encodeURIComponent(h);
+      }).join('');
+      iframe.src = 'https://player.twitch.tv/?channel=' + encodeURIComponent(id) +
+        parents + '&autoplay=true';
+      iframe.title = 'Twitch video player';
+      iframe.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
+    } else {
+      dockWatch.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(id);
+      dockWatch.textContent = 'Watch on YouTube';
+      dockWatchNote.textContent = ' — opens in YouTube if the embed is blocked';
+      iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(id) + '?autoplay=1&playsinline=1&rel=0';
+      iframe.title = 'YouTube video player';
+      iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+      iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    }
+    iframe.setAttribute('allowfullscreen', '');
+    dockFrame.appendChild(iframe);
+    dock.classList.add('open');
+    dock.setAttribute('aria-hidden', 'false');
+  }
+
+  // Wire the click-to-play facade each time a popup opens: the tap opens
+  // the dock player, then the popup closes on purpose — the video keeps
+  // playing in the dock, which stays put until the viewer closes it.
+  map.on('popupopen', function(e){
+    var root = e.popup && e.popup.getElement ? e.popup.getElement() : null;
+    if (!root) return;
+    var facade = root.querySelector('.yt-facade');
+    if (!facade || facade.dataset.wired) return;
+    facade.dataset.wired = '1';
+    facade.addEventListener('click', function(ev){
+      if (ev) { ev.preventDefault(); ev.stopPropagation(); }
+      var id = facade.getAttribute('data-id');
+      if (!id) return;
+      openPlayer(facade.getAttribute('data-kind') || 'yt', id, facade.getAttribute('data-title') || '');
+      map.closePopup();
+    });
+  });
+
+  window.__eotgRefresh = buildMarkers;
+  window.__eotgFocusPin = function(p){
+    var m = markerByKey[pinKey(p)];
+    drawer.classList.remove('open');
+    listToggle.setAttribute('aria-expanded','false');
+    listToggle.textContent = 'List streams';
+    if (!m) return;
+    map.setView([p.lat, p.lon], Math.max(map.getZoom(), 6), { animate: true });
+    cluster.zoomToShowLayer(m, function(){ m.openPopup(); });
+  };
+
+  // Leaflet sometimes measures the container before flex layout settles.
+  setTimeout(function(){ map.invalidateSize(); }, 60);
+  setTimeout(function(){ map.invalidateSize(); }, 400);
+  window.addEventListener('resize', function(){ map.invalidateSize(); });
+})();
+</script>
+</body>
+</html>
