@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T03:03:51.615992+00:00",
- "count": 327,
+ "generated_at": "2026-12-19T04:03:35.200003+00:00",
+ "count": 331,
  "pins": [
   {
    "lat": 26.21591,
@@ -9,7 +9,7 @@
    "level": "high",
    "platform": "Twitch",
    "title": "\ud83c\udde8\ud83c\uddf3 Die VERR\u00dcCKTESTE Mission bisher - 3100 Meter Berg mit 50.000 Treppenstufen und bis zu -18\u00b0C in 24h? - 100H China !yt",
-   "viewers": 1104,
+   "viewers": 1192,
    "channel": "benjamool"
   },
   {
@@ -19,28 +19,8 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "\ud83d\udd34 Japan \ud83c\uddef\ud83c\uddf5 IRL | A Crispy Cold Day of GAME HUNTING \u2744\ufe0f",
-   "viewers": 329,
+   "viewers": 302,
    "channel": "4amlaundry"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "DAY 3 IN NEW YORK",
-   "viewers": 208,
-   "channel": "ilikehaskell"
-  },
-  {
-   "lat": 35.6762,
-   "lon": 139.6503,
-   "place": "Japan",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "IRL JAPAN\ud83d\uddfe\ud83d\ude9aTRUCKER chauffeur de camiontor\ud83d\ude9b",
-   "viewers": 193,
-   "channel": "zikesan"
   },
   {
    "lat": 46.18299,
@@ -49,18 +29,18 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "LA\ud83d\udccdBaja Blast Nativity w/ @Lychee\ud83d\udccdTrying New Taco Bell items\ud83d\udccdChristmass-Maxxing\ud83d\udccd#!tip !blerp",
-   "viewers": 169,
+   "viewers": 217,
    "channel": "nezst"
   },
   {
-   "lat": 41.64366,
-   "lon": -83.48688,
-   "place": "Oregon, US",
+   "lat": 37.566,
+   "lon": 126.9784,
+   "place": "Seoul, KR",
    "level": "high",
    "platform": "Twitch",
-   "title": "Day 2 - Going to the King Tides!! Oregon Coast or Bust!!  !App !Cat5",
-   "viewers": 154,
-   "channel": "stormchaserirl"
+   "title": "Long time no see! \u26f8\ufe0f IRL w/ Jay in Seoul | Podcast on @hyoandjay (go follow)",
+   "viewers": 187,
+   "channel": "mhyochi"
   },
   {
    "lat": 35.6,
@@ -69,28 +49,38 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "IRL \ud83d\udea8 NARUTO x GAARA BEACH EPISODE \ud83c\udf65\u23f3 FIRST TIME DRIVING ON STREAM \ud83d\udede NEW SUBURB \ud83d\udd13: PALM BEACH \ud83c\udfdd\ufe0f w/ @okmilky",
-   "viewers": 133,
+   "viewers": 164,
    "channel": "nessalpaca"
   },
   {
-   "lat": 36.16589,
-   "lon": -86.78444,
-   "place": "Nashville, US",
-   "level": "high",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "place": "Japan",
+   "level": "medium",
    "platform": "Twitch",
-   "title": "Out and About: Holiday Light Tour in Nashville, TN \ud83c\udf84\ud83c\udf81\ud83c\udf85\ud83e\udd36Merry and Bright!  Come along for the ride! !location !hopetrain",
-   "viewers": 108,
-   "channel": "lala_carpediem"
+   "title": "IRL JAPAN\ud83d\uddfe\ud83d\ude9aTRUCKER chauffeur de camiontor\ud83d\ude9b",
+   "viewers": 158,
+   "channel": "zikesan"
   },
   {
-   "lat": 36.17497,
-   "lon": -115.13722,
-   "place": "Las Vegas, US",
+   "lat": 37.566,
+   "lon": 126.9784,
+   "place": "Seoul, KR",
    "level": "high",
    "platform": "Twitch",
-   "title": "03.07.2026 | Knossi World Tour: Las Vegas \ud83c\uddfa\ud83c\uddf8 Tag 3 | Knossi Content 24/7 | !next",
-   "viewers": 71,
-   "channel": "therealknossi24"
+   "title": "IRL STREAM \u26f8\ufe0f Ice Skating \u2192 Christmas Market \u2192 KBBQ \ud83e\udd94 NEW P.O. BOX !PO\ud83e\udd94 SEOUL, SOUTH KOREA\ud83e\udd94 HYO AND JAY",
+   "viewers": 158,
+   "channel": "hyoandjay"
+  },
+  {
+   "lat": 41.64366,
+   "lon": -83.48688,
+   "place": "Oregon, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Day 2 - Going to the King Tides!! Oregon Coast or Bust!!  !App !Cat5",
+   "viewers": 140,
+   "channel": "stormchaserirl"
   },
   {
    "lat": 37.5665,
@@ -99,268 +89,18 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "\ud83c\uddf0\ud83c\uddf7\u041a\u043e\u0440\u0435\u044f \u043d\u0430 \u0420\u0443\u0441\u0441\u043a\u043e\u043c (1.000.000 \u043f\u043e\u0434\u043f\u0438\u0441\u0447\u0438\u043a\u043e\u0432) \u0431\u0443\u0434\u0435\u0442 \u0440\u043e\u0437\u044b\u0433\u0440\u044b\u0448 (Kia morning)",
-   "viewers": 70,
+   "viewers": 117,
    "channel": "drummerfm"
   },
   {
-   "lat": 53.55073,
-   "lon": 9.99302,
-   "place": "Hamburg, DE",
+   "lat": 34.0195,
+   "lon": -118.4912,
+   "place": "Santa Monica, California",
    "level": "high",
    "platform": "Twitch",
-   "title": "Zisternenfahrer unterwegs Hamburg und Umgebung !gps",
-   "viewers": 69,
-   "channel": "toace"
-  },
-  {
-   "lat": 48.8566,
-   "lon": 2.3522,
-   "place": "France",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Survie au sommet d'une montagne ! | Jour 79 \u2013 Live 24/7 \u2013 Road 1M TikTok \ud83c\udf1f| Record de FRANCE | !don = + de temps !discord !tiktok !youtube",
-   "viewers": 57,
-   "channel": "kinoah2k"
-  },
-  {
-   "lat": 35.6895,
-   "lon": 139.69171,
-   "place": "Tokyo, JP",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "IRL - My Birthday Adventure in Tokyo!",
-   "viewers": 45,
-   "channel": "yuka_piyo_tokyo"
-  },
-  {
-   "lat": 32.71571,
-   "lon": -117.16472,
-   "place": "San Diego, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "TOP O THE MORNIN TO YA SAN DIEGO 10/10 \ud83c\udfdd\ufe0f \ud83e\udeea !discord \ud83d\udc40 VANLIFE DAY 1140",
-   "viewers": 41,
-   "channel": "potentialbliss"
-  },
-  {
-   "lat": -16.5,
-   "lon": -68.15,
-   "place": "La Paz, BO",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "BOLIVIA \ud83c\udde7\ud83c\uddf4 IRL \ud83c\udde7\ud83c\uddf4 | LA PAZ VIEW/HIKE 1# STREAMER IN BOLIVIA \ud83c\udde7\ud83c\uddf4",
-   "viewers": 40,
-   "channel": "33arnol"
-  },
-  {
-   "lat": 41.1485,
-   "lon": -8.61097,
-   "place": "Porto, PT",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "(18+)  Sex 18.  Selecionar broas. Algu\u00e9m vai!   Uma ponte de ferro, um barquinho a passar\u2026  Oporto Invictus Vice City - Fake RP",
-   "viewers": 39,
-   "channel": "rucapitao"
-  },
-  {
-   "lat": 29.36273,
-   "lon": -100.89676,
-   "place": "Del Rio, US",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\ud83d\uded1LIVE \ud83c\udf9e\ufe0f\ud83c\udfa5| Valle del Rio Grio | Sierra de Algair\u00e9n y Vicort | Controla la c\u00e1mara con puntos del canal | Multic\u00e1mara | (24h. \ud83d\udcfa)",
-   "viewers": 34,
-   "channel": "truenaturevideos"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "IRL | NYC | Meeting with streamers and viewers | @HenTie_Lord @CM_NYC @kanzennyc",
-   "viewers": 33,
-   "channel": "iamvtor"
-  },
-  {
-   "lat": 36.17497,
-   "lon": -115.13722,
-   "place": "Las Vegas, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "FOR THE STREETS: Live in Las Vegas ft. DabbinCO | Feliz NaviDAB |    !Spotify |  !Discord | 18+",
-   "viewers": 31,
-   "channel": "dabbinco"
-  },
-  {
-   "lat": 50.93333,
-   "lon": 6.95,
-   "place": "K\u00f6ln, DE",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "H\u00e4ngematte, Meeresrauschen und dicke static Keulen\ud83c\udf34\ud83d\udca8",
-   "viewers": 29,
-   "channel": "eko_420"
-  },
-  {
-   "lat": 10.39817,
-   "lon": -75.49328,
-   "place": "Cartagena, CO",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "IRL EN LA CASITA DE CARTAGENA EN SUNSET PARCHE CTG",
-   "viewers": 29,
-   "channel": "majjoma"
-  },
-  {
-   "lat": 23.11667,
-   "lon": 113.25,
-   "place": "Guangzhou, CN",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "[HK/EN] \u59c6\u6e38\u5ee3\u5dde 18DEC | Guangzhou City Walk IRL",
-   "viewers": 26,
-   "channel": "kamostore"
-  },
-  {
-   "lat": 33.44838,
-   "lon": -112.07404,
-   "place": "Phoenix, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83c\udf03IRL IN PHOENIX ALONE CAUSE IM A CHUD\ud83c\udf03MEETING MR DOOM LATER\ud83c\udf03 !discord !sub !socials",
-   "viewers": 24,
-   "channel": "kadenem_"
-  },
-  {
-   "lat": 47.60621,
-   "lon": -122.33207,
-   "place": "Seattle, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83c\udfa1\ud83d\udc9a THE SEATTLE GREAT WHEEL IS TURNING GREEN! \ud83d\udc9a\ud83c\udfa1",
-   "viewers": 23,
-   "channel": "shahsotweaky"
-  },
-  {
-   "lat": -23.5475,
-   "lon": -46.63611,
-   "place": "S\u00e3o Paulo, BR",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "SAINDO DO SEDENTARISMO FAZENDO ENTREGAS DE BICICLETA EM S\u00c3O PAULO (IRL)\ud83d\udeb4",
-   "viewers": 23,
-   "channel": "matheus0onzee"
-  },
-  {
-   "lat": 38.8951,
-   "lon": -77.0363,
-   "place": "United States",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "#1238 #togetherforgood St. Judes Charity. Team Trucking USA America's Heartland Interstates..",
-   "viewers": 22,
-   "channel": "heartlandtruckingusa"
-  },
-  {
-   "lat": 10.16153,
-   "lon": -68.00044,
-   "place": "Valencia, VE",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83d\udd3424/7 Konygebony Content \ud83d\udd34 Miami \ud83d\udd34 Valencia \ud83d\udd34 Thailand \ud83d\udd34",
-   "viewers": 22,
-   "channel": "konygebony_tv"
-  },
-  {
-   "lat": 7.06222,
-   "lon": -73.08644,
-   "place": "Floridablanca, CO",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "DIAMONDS CHUD2CHAD 72 HOUR \ud83d\udfe3IM THE BEST FLORIDA STREAMER",
-   "viewers": 21,
-   "channel": "ballermarcoslive"
-  },
-  {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 | DON'T BE UPSET | NEED SOME REST? COME HERE AND RECOVER | discord.gg/seal | !epicseal, !friends, !commands",
-   "viewers": 21,
-   "channel": "flexingseal"
-  },
-  {
-   "lat": 34.0522,
-   "lon": -118.2437,
-   "place": "California",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "California\ud83c\udf34 \ud83c\udf19 Uber Deliveries  \ud83c\udf5c\ud83d\ude98 Happy Friday *new puppy \ud83d\udc36",
-   "viewers": 20,
-   "channel": "rellim"
-  },
-  {
-   "lat": 1.28967,
-   "lon": 103.85007,
-   "place": "Singapore, SG",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "explore Singapore day for 6 days. join the live and let's have fun! SINGAPORE ZOO",
-   "viewers": 17,
-   "channel": "jemappellebukky"
-  },
-  {
-   "lat": 13.7563,
-   "lon": 100.5018,
-   "place": "Thailand",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Das echte Thailand! RERUN \"@MyRealThailand\"",
-   "viewers": 17,
-   "channel": "myrealthailandtv"
-  },
-  {
-   "lat": 35.6762,
-   "lon": 139.6503,
-   "place": "Japan",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 Walking Around Japan - Chill Beats Radio",
-   "viewers": 16,
-   "channel": "virtualjapan"
-  },
-  {
-   "lat": 35.6895,
-   "lon": 139.69171,
-   "place": "Tokyo, JP",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "TOKYO JAPAN \ud83c\uddef\ud83c\uddf5 LIVE CAMERA with Lo-Fi Beats to Study / Relax | Real-Time Japan City Ambience",
-   "viewers": 15,
-   "channel": "tokyoviewsontwitch"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83c\udf84 DAY 17: 10K STEPS BEFORE DOOMSDAY \ud83d\udc80 \ud83c\udf84 2:40AM MOVIE MISSION \ud83c\udf84 NYC \ud83c\udf84 12/17/26 \ud83c\udf84 !me",
-   "viewers": 14,
-   "channel": "kanzennyc"
-  },
-  {
-   "lat": 33.50921,
-   "lon": -111.89903,
-   "place": "Scottsdale, US",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "TWFL NIGHT OUT IN SCOTTSDALE AZ / CELBERATING EP 3 Album Release + My Birthday \ud83d\udd25",
-   "viewers": 13,
-   "channel": "jeremyreytv"
+   "title": "CHRISTMAS SOLO DATE AT THE SANTA MONICA PIER !discord !socials",
+   "viewers": 88,
+   "channel": "aozami"
   },
   {
    "lat": 13.7563,
@@ -369,8 +109,288 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "THAILAND LIVE\ud83c\uddf9\ud83c\uddedMit dem KK-Team zum Ko Samet Pier, mit Christoph zum Wat Tha Makok & zur\u00fcck ins Suwangarden! \ud83c\udf34\ud83d\uded5",
-   "viewers": 13,
+   "viewers": 87,
    "channel": "auswandernthailand_kkteam"
+  },
+  {
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "place": "France",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Survie au sommet d'une montagne ! | Jour 79 \u2013 Live 24/7 \u2013 Road 1M TikTok \ud83c\udf1f| Record de FRANCE | !don = + de temps !discord !tiktok !youtube",
+   "viewers": 86,
+   "channel": "kinoah2k"
+  },
+  {
+   "lat": 36.17497,
+   "lon": -115.13722,
+   "place": "Las Vegas, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "04.07.2026 | Knossi World Tour: Las Vegas \ud83c\uddfa\ud83c\uddf8 Tag 4 | Knossi Content 24/7 | !next",
+   "viewers": 84,
+   "channel": "therealknossi24"
+  },
+  {
+   "lat": 36.16589,
+   "lon": -86.78444,
+   "place": "Nashville, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Out and About: Holiday Light Tour in Nashville, TN \ud83c\udf84\ud83c\udf81\ud83c\udf85\ud83e\udd36Merry and Bright!  Come along for the ride! !location !hopetrain",
+   "viewers": 80,
+   "channel": "lala_carpediem"
+  },
+  {
+   "lat": 23.11667,
+   "lon": 113.25,
+   "place": "Guangzhou, CN",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "[HK/EN] \u59c6\u6e38\u5ee3\u5dde 18DEC | Guangzhou City Walk IRL",
+   "viewers": 74,
+   "channel": "kamostore"
+  },
+  {
+   "lat": 50.93333,
+   "lon": 6.95,
+   "place": "K\u00f6ln, DE",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Meeresrauschen und dicke Keulen in Thailand \ud83c\udf34\ud83d\udca8 !insta !rezept !dc !dry !mj !time",
+   "viewers": 68,
+   "channel": "eko_420"
+  },
+  {
+   "lat": 53.55073,
+   "lon": 9.99302,
+   "place": "Hamburg, DE",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Zisternenfahrer unterwegs Hamburg und Umgebung !gps",
+   "viewers": 68,
+   "channel": "toace"
+  },
+  {
+   "lat": 41.1485,
+   "lon": -8.61097,
+   "place": "Porto, PT",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "(18+)  Sex 18.  Selecionar broas. Algu\u00e9m vai!   Uma ponte de ferro, um barquinho a passar\u2026  Oporto Invictus Vice City - Fake RP",
+   "viewers": 42,
+   "channel": "rucapitao"
+  },
+  {
+   "lat": 36.17497,
+   "lon": -115.13722,
+   "place": "Las Vegas, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "FOR THE STREETS: Live in Las Vegas ft. DabbinCO | Feliz NaviDAB |    !Spotify |  !Discord | 18+",
+   "viewers": 39,
+   "channel": "dabbinco"
+  },
+  {
+   "lat": 25.033,
+   "lon": 121.5654,
+   "place": "Taiwan",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83c\uddf9\ud83c\uddfc IRLW v2 alpha 28 RIST 0.2.21 test \u8cb7\u7684\u5230\u6e6f\u5305\u55ce @tar00nijima",
+   "viewers": 38,
+   "channel": "tar00nijima"
+  },
+  {
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "place": "New York City, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "IRL | NYC | Meeting with streamers and viewers | @HenTie_Lord @CM_NYC @kanzennyc",
+   "viewers": 36,
+   "channel": "iamvtor"
+  },
+  {
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "place": "Tokyo, JP",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "IRL - My Birthday Adventure in Tokyo!",
+   "viewers": 35,
+   "channel": "yuka_piyo_tokyo"
+  },
+  {
+   "lat": -23.5475,
+   "lon": -46.63611,
+   "place": "S\u00e3o Paulo, BR",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "SAINDO DO SEDENTARISMO FAZENDO ENTREGAS DE BICICLETA EM S\u00c3O PAULO (IRL)\ud83d\udeb4",
+   "viewers": 33,
+   "channel": "matheus0onzee"
+  },
+  {
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "place": "Tokyo, JP",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\u3010 IRL\u3011\ud83c\uddef\ud83c\uddf5 Tokyo Stroll;) | JP/EN",
+   "viewers": 32,
+   "channel": "f_umi__"
+  },
+  {
+   "lat": 38.8951,
+   "lon": -77.0363,
+   "place": "United States",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "#1238 #togetherforgood St. Judes Charity. Team Trucking USA America's Heartland Interstates..",
+   "viewers": 30,
+   "channel": "heartlandtruckingusa"
+  },
+  {
+   "lat": 35.6,
+   "lon": 140.11667,
+   "place": "Chiba, JP",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\u3010\ud83c\uddef\ud83c\uddf5 Japan / Chiba\u3011\u0442\u0443\u0442 \u0441\u043a\u0443\u0447\u043d\u043e !map",
+   "viewers": 27,
+   "channel": "klychtv"
+  },
+  {
+   "lat": 10.39817,
+   "lon": -75.49328,
+   "place": "Cartagena, CO",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "IRL EN LA CASITA DE CARTAGENA EN SUNSET PARCHE CTG",
+   "viewers": 25,
+   "channel": "majjoma"
+  },
+  {
+   "lat": 10.16153,
+   "lon": -68.00044,
+   "place": "Valencia, VE",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\ud83d\udd3424/7 Konygebony Content \ud83d\udd34 Miami \ud83d\udd34 Valencia \ud83d\udd34 Thailand \ud83d\udd34",
+   "viewers": 25,
+   "channel": "konygebony_tv"
+  },
+  {
+   "lat": 13.7563,
+   "lon": 100.5018,
+   "place": "Thailand",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Das echte Thailand! RERUN \"@MyRealThailand\"",
+   "viewers": 22,
+   "channel": "myrealthailandtv"
+  },
+  {
+   "lat": 47.60621,
+   "lon": -122.33207,
+   "place": "Seattle, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\ud83c\udfa1\ud83d\udc9a THE SEATTLE GREAT WHEEL IS TURNING GREEN! \ud83d\udc9a\ud83c\udfa1",
+   "viewers": 21,
+   "channel": "shahsotweaky"
+  },
+  {
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "place": "California",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "California\ud83c\udf34 \ud83c\udf19 Uber Deliveries  \ud83c\udf5c\ud83d\ude98 Happy Friday *new puppy \ud83d\udc36",
+   "viewers": 19,
+   "channel": "rellim"
+  },
+  {
+   "lat": 7.06222,
+   "lon": -73.08644,
+   "place": "Floridablanca, CO",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "DIAMONDS CHUD2CHAD 72 HOUR \ud83d\udfe3IM THE BEST FLORIDA STREAMER",
+   "viewers": 18,
+   "channel": "ballermarcoslive"
+  },
+  {
+   "lat": 32.31232,
+   "lon": -106.77834,
+   "place": "Las Cruces, US",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83c\udf84 (IRL Las Cruces TONIGHT) CRAZYLEGZMAS Day 18 \ud83c\udf84\ud83c\udf85\ud83c\udffd (Subscribe for NO ads)",
+   "viewers": 15,
+   "channel": "crazylegznickirl"
+  },
+  {
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "place": "Chicago, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "IRL \ud83e\uddc3\ud83e\uddc3 CHICAGO wassup yall",
+   "viewers": 15,
+   "channel": "juiceredf"
+  },
+  {
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "24/7 | DON'T BE UPSET | NEED SOME REST? COME HERE AND RECOVER | discord.gg/seal | !epicseal, !friends, !commands",
+   "viewers": 13,
+   "channel": "flexingseal"
+  },
+  {
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "place": "New York City, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\ud83c\udf84 DAY 17: 10K STEPS BEFORE DOOMSDAY \ud83d\udc80 \ud83c\udf84 2:40AM MOVIE MISSION \ud83c\udf84 NYC \ud83c\udf84 12/17/26 \ud83c\udf84 !me",
+   "viewers": 13,
+   "channel": "kanzennyc"
+  },
+  {
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "place": "Japan",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "24/7 Walking Around Japan - Chill Beats Radio",
+   "viewers": 13,
+   "channel": "virtualjapan"
+  },
+  {
+   "lat": 29.90059,
+   "lon": 107.0229,
+   "place": "Bake, CN",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "WATCH US BAKE COOKIES AND TALK ABOUT ANY AND EVERYTHING!!",
+   "viewers": 12,
+   "channel": "itzjustgamer"
+  },
+  {
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "place": "Tokyo, JP",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "TOKYO JAPAN \ud83c\uddef\ud83c\uddf5 LIVE CAMERA with Lo-Fi Beats to Study / Relax | Real-Time Japan City Ambience",
+   "viewers": 11,
+   "channel": "tokyoviewsontwitch"
   },
   {
    "lat": 36.26417,
@@ -379,28 +399,58 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "\u2111\ud835\udd31\ud835\udd30 \ud835\udd1c\ud835\udd2c\ud835\udd32. \u263d \u25ef  \u263e !voices !media !wishlist",
-   "viewers": 12,
+   "viewers": 10,
    "channel": "1unicorngoddess"
   },
   {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
-   "level": "medium",
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "place": "Tokyo, JP",
+   "level": "high",
    "platform": "Twitch",
-   "title": "\ud83c\udf84 COME BUILD GINGERBREAD HOUSES W/ VODKA & OAT\u2744\ufe0f HO HO HOS EVERYWHERE \u2603\ufe0f !dihcord",
-   "viewers": 9,
-   "channel": "witeboicarl"
+   "title": "TOKYO FIRST SNOWDAY \ud83d\udd25/CashMeow OFFICIAL- GO TO 2K DUAL FORMAT HEVC MAIN CHANNEL\ud83d\udd25!tip !prime !discord !prime !socials",
+   "viewers": 10,
+   "channel": "woemhsac"
   },
   {
-   "lat": 35.6762,
-   "lon": 139.6503,
-   "place": "Japan",
+   "lat": 25.77427,
+   "lon": -80.19366,
+   "place": "Miami, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "YURNBOI \ud83c\udf84BACK IN LA\ud83c\udf84NEW YORK & MIAMI RECAP\ud83c\udf84\ud83c\udf84 |watch party|",
+   "viewers": 9,
+   "channel": "vibes21s"
+  },
+  {
+   "lat": 33.50921,
+   "lon": -111.89903,
+   "place": "Scottsdale, US",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\ud83c\udf38\ud83c\udf5c Discovering Japan | Street Audio | A Virtual Tour of Tradition & Modern Life \ud83d\ude84\ud83c\udf63",
+   "title": "TWFL NIGHT OUT IN SCOTTSDALE AZ / CELBERATING EP 3 Album Release + My Birthday \ud83d\udd25",
+   "viewers": 9,
+   "channel": "jeremyreytv"
+  },
+  {
+   "lat": 32.06167,
+   "lon": 118.77778,
+   "place": "Nanjing, CN",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "9 MONTHS ON THE ROAD! PERSONAL TOUR GUIDE! NANJING \u5357\u4eac, CHINA TRAVEL IRL [EN/DE/CN] <3",
+   "viewers": 9,
+   "channel": "jiali"
+  },
+  {
+   "lat": 12.68095,
+   "lon": 101.25798,
+   "place": "Rayong, TH",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Rayong, Thailand \ud83c\uddf9\ud83c\udded - Do you miss cooking stream with me? - ENG/\u0e44\u0e17\u0e22",
    "viewers": 8,
-   "channel": "discoveringjapan"
+   "channel": "missypla"
   },
   {
    "lat": 27.18027,
@@ -409,18 +459,18 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "Puppies Milo Newfie and Mehar Husky hanging out and GTA6",
-   "viewers": 7,
+   "viewers": 8,
    "channel": "kartar007"
   },
   {
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "place": "Ukraine",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "place": "Japan",
    "level": "medium",
    "platform": "Twitch",
-   "title": "It's the weekend. Almost end of 2026. Here is looking towards 2027! Love From Ukraine!",
+   "title": "\ud83c\udf38\ud83c\udf5c Discovering Japan | Street Audio | A Virtual Tour of Tradition & Modern Life \ud83d\ude84\ud83c\udf63",
    "viewers": 7,
-   "channel": "bobuubi"
+   "channel": "discoveringjapan"
   },
   {
    "lat": 35.6762,
@@ -433,64 +483,44 @@
    "channel": "milkypoof"
   },
   {
-   "lat": 51.05,
-   "lon": 3.71667,
-   "place": "Gent, BE",
-   "level": "medium",
+   "lat": 38.49457,
+   "lon": 43.38323,
+   "place": "Van, TR",
+   "level": "high",
    "platform": "Twitch",
-   "title": "Vlog#6 Mi Gente.  tamo en japon \ud83e\udd77\ud83c\udfff",
-   "viewers": 7,
-   "channel": "canbumbo"
+   "title": "\ud83d\udcfa Van final machen f\u00fcr die erste Tour - VOD - 23.05.2025 |  \ud83d\udd5b bis 14:41:51 by @smtxlost  |  !webtropia | !wunschvod",
+   "viewers": 6,
+   "channel": "smtxlosttv"
   },
   {
-   "lat": 14.93152,
-   "lon": -23.51254,
-   "place": "Praia, CV",
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\ud83c\udfd6CONVERSANDO com voc\u00eas na PRAIA!!! !comandos",
-   "viewers": 7,
-   "channel": "noxliveon"
-  },
-  {
-   "lat": 38.8951,
-   "lon": -77.0363,
-   "place": "United States",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 Driving Around the USA",
+   "title": "\ud83c\udf84 COME BUILD GINGERBREAD HOUSES W/ VODKA & OAT\u2744\ufe0f HO HO HOS EVERYWHERE \u2603\ufe0f !dihcord",
    "viewers": 5,
-   "channel": "adanalife_"
+   "channel": "witeboicarl"
   },
   {
-   "lat": 46.948,
-   "lon": 7.4474,
-   "place": "Switzerland",
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\ud83c\udde8\ud83c\udded Eisfeld in Lachen SZ am See - G\u00e4ste auf dem Eis!",
-   "viewers": 4,
-   "channel": "ricola71"
+   "title": "Christmas Spacial  Come & say hello folks!",
+   "viewers": 5,
+   "channel": "slothlounge"
   },
   {
-   "lat": 39.72849,
-   "lon": -121.83748,
-   "place": "Chico, US",
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Quick Stream W Chico \ud83c\udf85\ud83c\udffd ^_^ \ud83c\udf84!discord| Road To 1k| Tabs :) |!commands|",
+   "title": "24/7 Stream of plants | Come grow with Growmie",
    "viewers": 4,
-   "channel": "playboi_hardyy"
-  },
-  {
-   "lat": 45.49428,
-   "lon": -122.86705,
-   "place": "Aloha, US",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Aloha Friday Pokemon",
-   "viewers": 4,
-   "channel": "islandvibez__"
+   "channel": "chaosgrow"
   },
   {
    "lat": 25.033,
@@ -503,6 +533,36 @@
    "channel": "gorrak"
   },
   {
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "place": "Ukraine",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "It's the weekend. Almost end of 2026. Here is looking towards 2027! Love From Ukraine!",
+   "viewers": 4,
+   "channel": "bobuubi"
+  },
+  {
+   "lat": 45.49428,
+   "lon": -122.86705,
+   "place": "Aloha, US",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Aloha Friday Pokemon",
+   "viewers": 4,
+   "channel": "islandvibez__"
+  },
+  {
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "place": "Philadelphia, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "THE 12 DAYS OF DJ SEGA-MAS: DAY SIX- LIVE FROM PARTY MUSIC NIGHT IN PHILLY",
+   "viewers": 4,
+   "channel": "djsegatheblackknight"
+  },
+  {
    "lat": -33.32711,
    "lon": 115.64137,
    "place": "Bunbury, AU",
@@ -513,34 +573,64 @@
    "channel": "airwavebywaveco"
   },
   {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 Stream of plants | Come grow with Growmie",
-   "viewers": 3,
-   "channel": "chaosgrow"
-  },
-  {
-   "lat": 43.65333,
-   "lon": -79.38389,
-   "place": "Toronto, CA",
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "place": "Tokyo, JP",
    "level": "high",
    "platform": "Twitch",
-   "title": "Ice skating under a highway Toronto",
+   "title": "Akihabara! Tokyo! vamos a ver Avengers Doomsday!",
    "viewers": 3,
-   "channel": "alexeimorita"
+   "channel": "hisagi_182"
   },
   {
-   "lat": 35.6762,
-   "lon": 139.6503,
-   "place": "Japan",
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "place": "Tokyo, JP",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Tokyo Japan Live Camera | Traffic, Weather & Occasional Mobile Streams | 24/7",
+   "viewers": 3,
+   "channel": "hmtv_japan"
+  },
+  {
+   "lat": 46.948,
+   "lon": 7.4474,
+   "place": "Switzerland",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\ud83c\uddef\ud83c\uddf5 Tkyo! \ud83c\udf06\ud83c\udf2e Burrito Time! \ud83d\udd25\ud83c\udf8c Exploring",
+   "title": "\ud83c\udde8\ud83c\udded Eisfeld in Lachen SZ am See - G\u00e4ste auf dem Eis!",
    "viewers": 3,
-   "channel": "kind_nezz"
+   "channel": "ricola71"
+  },
+  {
+   "lat": 53.90019,
+   "lon": 27.56653,
+   "place": "Minsk, BY",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "17.12.2026 Belarus. Minsk. Taxi.",
+   "viewers": 3,
+   "channel": "unkle_murda"
+  },
+  {
+   "lat": 38.8951,
+   "lon": -77.0363,
+   "place": "United States",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "24/7 Driving Around the USA",
+   "viewers": 3,
+   "channel": "adanalife_"
+  },
+  {
+   "lat": -28.10391,
+   "lon": 26.86593,
+   "place": "Virginia, ZA",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Virginia IRL (tts $2 /$3 media)",
+   "viewers": 3,
+   "channel": "kat_the_vat"
   },
   {
    "lat": 8.03424,
@@ -553,34 +643,24 @@
    "channel": "njbotkin"
   },
   {
-   "lat": 47.33004,
-   "lon": 17.4674,
-   "place": "P\u00e1pa, HU",
+   "lat": 50.81678,
+   "lon": 4.32775,
+   "place": "Forest, BE",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\ud83d\udd25 S203/19-12-26 | IRL - Papa Taxi Olten 03:30h - [CH|A|D] \ud83d\udd25",
-   "viewers": 2,
-   "channel": "papachnorz"
+   "title": "The Forest 3",
+   "viewers": 3,
+   "channel": "doragonbr"
   },
   {
-   "lat": 40.46438,
-   "lon": 17.24707,
-   "place": "Taranto, IT",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "place": "Japan",
    "level": "medium",
    "platform": "Twitch",
-   "title": "IRL - INDO PRA ACADEMIA + TARDE JOGOS ONLINE = 24HRS ON = DIA 12",
-   "viewers": 2,
-   "channel": "aladimrp_"
-  },
-  {
-   "lat": 37.566,
-   "lon": 126.9784,
-   "place": "Seoul, KR",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\u2764\ufe0f LOST IN KOREA \u2764\ufe0f | \ud83c\uddf0\ud83c\uddf7 Seoul nights, street sounds & city walks",
-   "viewers": 2,
-   "channel": "koreawalk"
+   "title": "\ud83c\uddef\ud83c\uddf5 Tkyo! \ud83c\udf06\ud83c\udf2e Burrito Time! \ud83d\udd25\ud83c\udf8c Exploring",
+   "viewers": 3,
+   "channel": "kind_nezz"
   },
   {
    "lat": 49.47593,
@@ -593,14 +673,44 @@
    "channel": "news5channel2"
   },
   {
-   "lat": 53.36199,
-   "lon": 83.72786,
-   "place": "Barnaul, RU",
+   "lat": 3.43054,
+   "lon": -76.5199,
+   "place": "Cali, CO",
    "level": "high",
    "platform": "Twitch",
-   "title": "\u041a\u0430\u043c\u0435\u0440\u0430 \u0411\u0430\u0440\u043d\u0430\u0443\u043b / Camera Barnaul / test",
+   "title": "\ud83d\udd34  going back to cali cali cali | o7 | bb s1e30 | 148 \u26a0\ufe0f DANGER ZONE LABS \u26a0\ufe0f RUNPC \u26a0\ufe0f Olos R\u0177n  zer0 to 0ne \u26a0\ufe0f s3e148 [0261215-348]",
    "viewers": 2,
-   "channel": "yandrey0"
+   "channel": "drdangerzone"
+  },
+  {
+   "lat": 37.566,
+   "lon": 126.9784,
+   "place": "Seoul, KR",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\u2764\ufe0f LOST IN KOREA \u2764\ufe0f | \ud83c\uddf0\ud83c\uddf7 Seoul nights, street sounds & city walks",
+   "viewers": 2,
+   "channel": "koreawalk"
+  },
+  {
+   "lat": 7.85367,
+   "lon": 3.93235,
+   "place": "Oyo, NG",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "SOLI x DJ OYO DEMO",
+   "viewers": 2,
+   "channel": "ondatpak"
+  },
+  {
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "place": "Los Angeles, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\ud83d\udd34 Downtown Los Angeles Live Cam - Fri Dec 18, 2026 PM",
+   "viewers": 2,
+   "channel": "dclineone"
   },
   {
    "lat": 51.5074,
@@ -613,94 +723,54 @@
    "channel": "cmalcoll"
   },
   {
-   "lat": 33.63664,
-   "lon": 42.82768,
-   "place": "H\u012bt, IQ",
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Lets Make A Hit !!",
+   "title": "I gotta come p with 50,000 for the family 90 day grind",
    "viewers": 2,
-   "channel": "bzyfbaby"
+   "channel": "sadboykuzzzi"
   },
   {
-   "lat": -28.10391,
-   "lon": 26.86593,
-   "place": "Virginia, ZA",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Virginia IRL (tts $2 /$3 media)",
-   "viewers": 2,
-   "channel": "kat_the_vat"
-  },
-  {
-   "lat": 3.43054,
-   "lon": -76.5199,
-   "place": "Cali, CO",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83d\udd34  going back to cali cali cali | o7 | bb s1e30 | 148 \u26a0\ufe0f DANGER ZONE LABS \u26a0\ufe0f RUNPC \u26a0\ufe0f Olos R\u0177n  zer0 to 0ne \u26a0\ufe0f s3e148 [0261215-348]",
-   "viewers": 2,
-   "channel": "drdangerzone"
-  },
-  {
-   "lat": 7.06222,
-   "lon": -73.08644,
-   "place": "Floridablanca, CO",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Florida Views",
-   "viewers": 2,
-   "channel": "trustoryl"
-  },
-  {
-   "lat": 28.1272,
-   "lon": -15.4314,
-   "place": "Centro, ES",
+   "lat": 40.46438,
+   "lon": 17.24707,
+   "place": "Taranto, IT",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Camera ao vivo - Centro de Quatro Pontes",
+   "title": "Fontinnelerj - EMBALOS DE SEXTA-FEIRA A NOITE \ud83c\udf03 JANTAR COM MINHA VIZINHA MAIS TARDE",
    "viewers": 2,
-   "channel": "tropicalfmqp"
+   "channel": "bdj_vods"
   },
   {
-   "lat": 53.90019,
-   "lon": 27.56653,
-   "place": "Minsk, BY",
+   "lat": -3.10194,
+   "lon": -60.025,
+   "place": "Manaus, BR",
    "level": "high",
    "platform": "Twitch",
-   "title": "17.12.2026 Belarus. Minsk. Taxi.",
+   "title": "REACCIONANDO A PARENSE DE MANOS\ud83e\udd4a",
    "viewers": 2,
-   "channel": "unkle_murda"
+   "channel": "leandroculasso"
   },
   {
-   "lat": 42.63342,
-   "lon": -71.31617,
-   "place": "Lowell, US",
+   "lat": 40.46438,
+   "lon": 17.24707,
+   "place": "Taranto, IT",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\u2728IRL STREAM \u2728| Short Stream at Showcase Cinemas Lowell Before Seeing Dune: Part 3 !dangerousalbum !nextstream !ctmm",
+   "title": "IRL - INDO PRA ACADEMIA + TARDE JOGOS ONLINE = 24HRS ON = DIA 12",
    "viewers": 2,
-   "channel": "chan_the_magic_man"
+   "channel": "aladimrp_"
   },
   {
-   "lat": 19.49392,
-   "lon": -99.11075,
-   "place": "Gustavo Adolfo Madero, MX",
-   "level": "high",
+   "lat": 7.89059,
+   "lon": 98.3981,
+   "place": "Phuket, TH",
+   "level": "medium",
    "platform": "Twitch",
-   "title": "\u00bfY esa rosa?\ud83c\udfae La rosa de guadalupe \ud83c\udfae / Las par de Nerds / La nerd menor",
+   "title": "\u0443\u0442\u0440\u043e \u043f\u0443\u0442\u044c \u043d\u0430 \u043f\u0438\u0440\u0441 \u043a \u044f\u0445\u0442\u0435 / phuket LIVE",
    "viewers": 2,
-   "channel": "laspardenerds"
-  },
-  {
-   "lat": 53.55073,
-   "lon": 9.99302,
-   "place": "Hamburg, DE",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Hamburg -> Brocken (Harz) Sonnenaufgang auf 1142m let's Go!",
-   "viewers": 1,
-   "channel": "ben_photoholic"
+   "channel": "sos_chef"
   },
   {
    "lat": 33.04623,
@@ -713,6 +783,46 @@
    "channel": "gatsplattx"
   },
   {
+   "lat": 36.74773,
+   "lon": -119.77237,
+   "place": "Fresno, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Friday Night Police Calls Fresno CA - December 18th",
+   "viewers": 1,
+   "channel": "oreoexpress"
+  },
+  {
+   "lat": 53.55073,
+   "lon": 9.99302,
+   "place": "Hamburg, DE",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Hamburg -> Brocken (Harz) Sonnenaufgang auf 1142m let's Go!",
+   "viewers": 1,
+   "channel": "ben_photoholic"
+  },
+  {
+   "lat": 22.89088,
+   "lon": -109.91238,
+   "place": "Cabo San Lucas, MX",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "UBER MOTO CABO SAN LUCAS",
+   "viewers": 1,
+   "channel": "alexvirrey"
+  },
+  {
+   "lat": 29.36273,
+   "lon": -100.89676,
+   "place": "Del Rio, US",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83d\uded1LIVE \ud83c\udf9e\ufe0f\ud83c\udfa5| Valle del Rio Grio | Sierra de Algair\u00e9n y Vicort | Controla la c\u00e1mara con puntos del canal | Multic\u00e1mara | (24h. \ud83d\udcfa)",
+   "viewers": 1,
+   "channel": "truenaturevideos"
+  },
+  {
    "lat": 45.04534,
    "lon": 38.98178,
    "place": "Krasnodar, RU",
@@ -721,6 +831,16 @@
    "title": "\u041a\u0440\u0430\u0441\u043d\u043e\u0434\u0430\u0440, \u041e\u0437\u0435\u0440\u043e \"\u0421\u0442\u0430\u0440\u0430\u044f \u041a\u0443\u0431\u0430\u043d\u044c\",    2K Video\n                            \n\n___ Russia, Krasnodar city, Lake \"Staraya Kuban\" ____",
    "viewers": 1,
    "channel": "okoshki"
+  },
+  {
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "place": "Louisville, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Live in Louisville kKY. USA.",
+   "viewers": 1,
+   "channel": "spanishmustang"
   },
   {
    "lat": 46.94809,
@@ -741,6 +861,16 @@
    "title": "\u279c\ud83c\uddfa\ud83c\uddf8 \ud83c\uddf5\ud83c\udded Americano and filipino wife just chillin  main gaming  channel> twitch.tv/ricklivenh",
    "viewers": 1,
    "channel": "ricklivenhirl"
+  },
+  {
+   "lat": 28.6139,
+   "lon": 77.209,
+   "place": "India",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Driving in India With Zero Honking (Impossible Challenge)",
+   "viewers": 1,
+   "channel": "lokipokeyy"
   },
   {
    "lat": 34.06334,
@@ -773,6 +903,36 @@
    "channel": "scottmannionirl"
   },
   {
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "place": "Philadelphia, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Downtown Philly wit Reem",
+   "viewers": 1,
+   "channel": "quadiediesel"
+  },
+  {
+   "lat": 33.63664,
+   "lon": 42.82768,
+   "place": "H\u012bt, IQ",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Lets Make A Hit !!",
+   "viewers": 1,
+   "channel": "bzyfbaby"
+  },
+  {
+   "lat": 36.16589,
+   "lon": -86.78444,
+   "place": "Nashville, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Nashville Tennessee",
+   "viewers": 1,
+   "channel": "zpierre_509"
+  },
+  {
    "lat": -32.88946,
    "lon": -68.84582,
    "place": "Mendoza, AR",
@@ -781,16 +941,6 @@
    "title": "RDC Radio Digital Cat\u00f3lica desde Mendoza al mundo!",
    "viewers": 1,
    "channel": "radiodigitalcatolica"
-  },
-  {
-   "lat": 35.6895,
-   "lon": 139.69171,
-   "place": "Tokyo, JP",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Tokyo Japan Live Camera | Traffic, Weather & Occasional Mobile Streams | 24/7",
-   "viewers": 1,
-   "channel": "hmtv_japan"
   },
   {
    "lat": -35.2809,
@@ -833,44 +983,14 @@
    "channel": "merida_spain_weather_cam"
   },
   {
-   "lat": 38.25424,
-   "lon": -85.75941,
-   "place": "Louisville, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Live in Louisville kKY. USA.",
-   "viewers": 1,
-   "channel": "spanishmustang"
-  },
-  {
-   "lat": 34.06334,
-   "lon": -117.65089,
-   "place": "Ontario, US",
+   "lat": 51.55306,
+   "lon": -0.3023,
+   "place": "Brent, GB",
    "level": "medium",
    "platform": "Twitch",
-   "title": "24/7 Live Tank & Ontario Lake Watch -  MAMMOTH TACKLE SUPPLY HQ",
+   "title": "Brent Spot live. Se ogs\u00e5 kanalen Valutakursen_LIVE_AEtv p\u00e5 Twitch",
    "viewers": 1,
-   "channel": "mammothtackle"
-  },
-  {
-   "lat": 25.90175,
-   "lon": -97.49748,
-   "place": "Brownsville, US",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Brownsville Sports Fest! | Various tournaments & family fun! | Brought to you by Dragonscale Media.",
-   "viewers": 1,
-   "channel": "zemidek"
-  },
-  {
-   "lat": 7.06222,
-   "lon": -73.08644,
-   "place": "Floridablanca, CO",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "GatorCam - a backyard webcam in Vero Beach, Florida. Watch wildlife, weather, and rocket launches from Cape Canaveral (weather permitting).",
-   "viewers": 1,
-   "channel": "capedata"
+   "channel": "oljeprisen_live_aetv"
   },
   {
    "lat": 37.88302,
@@ -881,16 +1001,6 @@
    "title": "\ud83d\udeb4 Kihoman LIVE | Deliver Food, Earn Money & Travel! \ud83c\udf5c\ud83c\uddf0\ud83c\uddf7 | Baemin Delivery Adventures #Kihoman #FoodDelivery #Baemin #Korea #Chuncheon",
    "viewers": 1,
    "channel": "kiho_man"
-  },
-  {
-   "lat": -0.03816,
-   "lon": -51.17476,
-   "place": "Santana, BR",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\ud83d\udd34 TSC STUDIO SESSIONS: Sammy Santana \u00d7 Viewski4 \u00d7 Big Fooli | First Stream on the Insta360 X5 \ud83c\udfa5 | Live From PG \ud83d\udd25",
-   "viewers": 1,
-   "channel": "theshinecompany"
   },
   {
    "lat": 36.11561,
@@ -923,16 +1033,6 @@
    "channel": "fjccattle"
   },
   {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Christmas Spacial  Come & say hello folks!",
-   "viewers": 1,
-   "channel": "slothlounge"
-  },
-  {
    "lat": 18.58182,
    "lon": -68.40431,
    "place": "Punta Cana, DO",
@@ -963,14 +1063,14 @@
    "channel": "betexion"
   },
   {
-   "lat": 51.55306,
-   "lon": -0.3023,
-   "place": "Brent, GB",
+   "lat": 34.06334,
+   "lon": -117.65089,
+   "place": "Ontario, US",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Brent Spot live. Se ogs\u00e5 kanalen Valutakursen_LIVE_AEtv p\u00e5 Twitch",
+   "title": "24/7 Live Tank & Ontario Lake Watch -  MAMMOTH TACKLE SUPPLY HQ",
    "viewers": 1,
-   "channel": "oljeprisen_live_aetv"
+   "channel": "mammothtackle"
   },
   {
    "lat": -41.2865,
@@ -1003,14 +1103,24 @@
    "channel": "lordnoirl"
   },
   {
-   "lat": -3.10194,
-   "lon": -60.025,
-   "place": "Manaus, BR",
+   "lat": 53.36199,
+   "lon": 83.72786,
+   "place": "Barnaul, RU",
    "level": "high",
    "platform": "Twitch",
-   "title": "REACCIONANDO A PARENSE DE MANOS\ud83e\udd4a",
+   "title": "\u041a\u0430\u043c\u0435\u0440\u0430 \u0411\u0430\u0440\u043d\u0430\u0443\u043b / Camera Barnaul / test",
    "viewers": 1,
-   "channel": "leandroculasso"
+   "channel": "yandrey0"
+  },
+  {
+   "lat": 38.8951,
+   "lon": -77.0363,
+   "place": "United States",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "16/365 RETOMANDO STREAM D\u00cdA A D\u00cdA\ud83e\udee1\ud83d\udc9a | !tts | !comandos | !whatsapp | \ud83c\uddfa\ud83c\uddf8 \ud83d\udccd",
+   "viewers": 1,
+   "channel": "carlossolivaress"
   },
   {
    "lat": 34.00071,
@@ -1073,16 +1183,6 @@
    "channel": "n8ville"
   },
   {
-   "lat": 53.55073,
-   "lon": 9.99302,
-   "place": "Hamburg, DE",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83d\udd34 HAMBURG \ud83d\udd34 AI WATCH \ud83d\udd34 LIVE AIS \ud83d\udd34 DROPS",
-   "viewers": 1,
-   "channel": "harbourcast"
-  },
-  {
    "lat": 38.19394,
    "lon": 15.55256,
    "place": "Messina, IT",
@@ -1091,16 +1191,6 @@
    "title": "Web Cam Live Duomo Messina - Safari Pub & Sponsor",
    "viewers": 1,
    "channel": "live_cattedrale_messina"
-  },
-  {
-   "lat": 34.05223,
-   "lon": -118.24368,
-   "place": "Los Angeles, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83d\udd34 Downtown Los Angeles Live Cam - Fri Dec 18, 2026 PM",
-   "viewers": 1,
-   "channel": "dclineone"
   },
   {
    "lat": 47.79941,
@@ -1113,16 +1203,6 @@
    "channel": "almsonne"
   },
   {
-   "lat": 19.52134,
-   "lon": 109.57895,
-   "place": "Nada, CN",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Slk, minha namorada decidiu cortar meu cabelo do nada",
-   "viewers": 1,
-   "channel": "mencewp"
-  },
-  {
    "lat": 30.44332,
    "lon": -91.18747,
    "place": "Baton Rouge, US",
@@ -1133,24 +1213,24 @@
    "channel": "wslweather"
   },
   {
-   "lat": 36.17497,
-   "lon": -115.13722,
-   "place": "Las Vegas, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "IRL por Las Calles de Las Vegas",
-   "viewers": 1,
-   "channel": "tcyanier"
-  },
-  {
-   "lat": 35.20944,
-   "lon": 127.46444,
-   "place": "Kurye, KR",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "place": "South Korea",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\ud83c\uddec\ud83c\udde7 \u0130ngiltere Sokaklar\u0131nda Bir Kurye G\u00fcn\u00fc!",
+   "title": "24/7 Korea High-Rise Construction - Now with sound!",
    "viewers": 1,
-   "channel": "mehmetfps"
+   "channel": "livekoreaconstruction"
+  },
+  {
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83c\udf0a Wake up, grab your board, and catch the waves! \ud83c\udfc4\u200d\u2640\ufe0f Sara Tides 24/7 stream is live: endless beach walks and surfing. Come chill with us",
+   "viewers": 1,
+   "channel": "saratides_surf"
   },
   {
    "lat": 35.6762,
@@ -1163,14 +1243,14 @@
    "channel": "tokyostreetview"
   },
   {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
-   "level": "medium",
+   "lat": 33.8121,
+   "lon": -117.919,
+   "place": "Disneyland, California",
+   "level": "high",
    "platform": "Twitch",
-   "title": "I gotta come p with 50,000 for the family 90 day grind",
+   "title": "\ud83d\udd34 Day At Disneyland - The Replay! 24/7 Ambiance \"Live\" Stream |  Atmosphere, Walking & Rides! Descriptive Tours",
    "viewers": 1,
-   "channel": "sadboykuzzzi"
+   "channel": "tradertaylor"
   },
   {
    "lat": 48.75955,
@@ -1181,6 +1261,16 @@
    "title": "Come \ud83d\ude80SPACE OUT\ud83d\udef0\ufe0f with us!  [24H Live view of Bellingham Bay, WA, USA] // !commands // !weather // Sunset ~1615",
    "viewers": 1,
    "channel": "theupperleft"
+  },
+  {
+   "lat": 38.8951,
+   "lon": -77.0363,
+   "place": "United States",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Homeless across the USA \ud83c\uddfa\ud83c\uddf8",
+   "viewers": 1,
+   "channel": "spiritofadonis"
   },
   {
    "lat": -26.25,
@@ -1213,6 +1303,16 @@
    "channel": "drawavillain"
   },
   {
+   "lat": 28.1272,
+   "lon": -15.4314,
+   "place": "Centro, ES",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Camera ao vivo - Centro de Quatro Pontes",
+   "viewers": 1,
+   "channel": "tropicalfmqp"
+  },
+  {
    "lat": 7.06222,
    "lon": -73.08644,
    "place": "Floridablanca, CO",
@@ -1223,24 +1323,14 @@
    "channel": "floridaambient"
   },
   {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
+   "lat": 37.4119,
+   "lon": 79.51429,
+   "place": "Yawa, CN",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Pokemon Cards Updating!! Come chill :)",
+   "title": "Konnichiwa Yawa: Learning Hiragana Again and Again",
    "viewers": 1,
-   "channel": "moonveilsanctum"
-  },
-  {
-   "lat": -36.84853,
-   "lon": 174.76349,
-   "place": "Auckland, NZ",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "A quiet stream from Hamilton to Auckland and Back again - A modern Hobbit's tale - Part 2: Escape!",
-   "viewers": 1,
-   "channel": "kiwi_quest"
+   "channel": "iamchopp3r"
   },
   {
    "lat": 33.78252,
@@ -1251,46 +1341,6 @@
    "title": "Welcome to The RC Parks located in Perris, CA! \ud83c\udfc124/7 LIVE TRACK VIEW BROUGHT TO YOU BY @THELAWLESS \ud83c\udfc1",
    "viewers": 1,
    "channel": "thercparks"
-  },
-  {
-   "lat": 33.8121,
-   "lon": -117.919,
-   "place": "Disneyland, California",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\ud83d\udd34 Day At Disneyland - The Replay! 24/7 Ambiance \"Live\" Stream |  Atmosphere, Walking & Rides! Descriptive Tours",
-   "viewers": 1,
-   "channel": "tradertaylor"
-  },
-  {
-   "lat": 36.81897,
-   "lon": 10.16579,
-   "place": "Tunis, TN",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "RESETING the 4x4 & Whipped Biscuits from DirtyBird in the 4x2!!! USE \"!sr\" TO PLAY THE LADIES SOME TUNES!\ud83d\ude19\ud83d\udca8 #AFK",
-   "viewers": 1,
-   "channel": "tommyturips"
-  },
-  {
-   "lat": 31.48104,
-   "lon": 74.32563,
-   "place": "Model Town, PK",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "LIVE \u2b50\ufe0f STREAM-MAS  \ud83c\udf84DAY 18 \u2b50\ufe0f MODEL CITIZEN \ud83c\udf84",
-   "viewers": 1,
-   "channel": "ctncerti"
-  },
-  {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\ud83c\udf0a Wake up, grab your board, and catch the waves! \ud83c\udfc4\u200d\u2640\ufe0f Sara Tides 24/7 stream is live: endless beach walks and surfing. Come chill with us",
-   "viewers": 1,
-   "channel": "saratides_surf"
   },
   {
    "lat": 47.09327,
@@ -1313,6 +1363,16 @@
    "channel": "breakoday"
   },
   {
+   "lat": 3.43054,
+   "lon": -76.5199,
+   "place": "Cali, CO",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Cali Auction Friday Night Auction LIVE!",
+   "viewers": 1,
+   "channel": "edsmarketing"
+  },
+  {
    "lat": 33.44838,
    "lon": -112.07404,
    "place": "Phoenix, US",
@@ -1323,14 +1383,14 @@
    "channel": "mrs_anxiety_yaya"
   },
   {
-   "lat": 51.51579,
-   "lon": -0.4234,
-   "place": "Hayes, GB",
-   "level": "medium",
+   "lat": 36.81897,
+   "lon": 10.16579,
+   "place": "Tunis, TN",
+   "level": "high",
    "platform": "Twitch",
-   "title": "\ud83c\udfc0ITS OFFICIALLY BASKETBALL SZN\ud83c\udfc0HAYES VS STEPINAC\ud83c\udfc0GAME OF THE YEAR\ud83c\udfc0GAME#4 OF THE SZN\ud83c\udfc0WATCH THE GET BACK",
+   "title": "RESETING the 4x4 & Whipped Biscuits from DirtyBird in the 4x2!!! USE \"!sr\" TO PLAY THE LADIES SOME TUNES!\ud83d\ude19\ud83d\udca8 #AFK",
    "viewers": 1,
-   "channel": "riqucs_"
+   "channel": "tommyturips"
   },
   {
    "lat": 28.46824,
@@ -1373,16 +1433,6 @@
    "channel": "thelawless"
   },
   {
-   "lat": 50.81678,
-   "lon": 4.32775,
-   "place": "Forest, BE",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "The Forest 3",
-   "viewers": 1,
-   "channel": "doragonbr"
-  },
-  {
    "lat": 49.22104,
    "lon": -123.09546,
    "place": "Sunset, CA",
@@ -1413,44 +1463,34 @@
    "channel": "meteotorrent"
   },
   {
-   "lat": 37.5665,
-   "lon": 126.978,
-   "place": "South Korea",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 Korea High-Rise Construction - Now with sound!",
-   "viewers": 1,
-   "channel": "livekoreaconstruction"
-  },
-  {
-   "lat": 36.74773,
-   "lon": -119.77237,
-   "place": "Fresno, US",
+   "lat": -31.40648,
+   "lon": -64.18853,
+   "place": "C\u00f3rdoba, AR",
    "level": "high",
    "platform": "Twitch",
-   "title": "Friday Night Police Calls Fresno CA - December 18th",
-   "viewers": 1,
-   "channel": "oreoexpress"
+   "title": "Perdidos en C\u00f3rdoba",
+   "viewers": 0,
+   "channel": "trixydou"
   },
   {
-   "lat": 35.7721,
-   "lon": -78.63861,
-   "place": "Raleigh, US",
-   "level": "medium",
+   "lat": 53.55073,
+   "lon": 9.99302,
+   "place": "Hamburg, DE",
+   "level": "high",
    "platform": "Twitch",
-   "title": "SERGIO BETTS REACTS | MYRON CLASHES WITH TRANS STUDENT OVER MARRIAGE, GENDER ROLES & TRADITION!",
+   "title": "\ud83d\udd34 HAMBURG \ud83d\udd34 AI WATCH \ud83d\udd34 LIVE AIS \ud83d\udd34 DROPS",
    "viewers": 0,
-   "channel": "sergiobelttoass"
+   "channel": "harbourcast"
   },
   {
-   "lat": 38.8951,
-   "lon": -77.0363,
-   "place": "United States",
-   "level": "medium",
+   "lat": 7.06222,
+   "lon": -73.08644,
+   "place": "Floridablanca, CO",
+   "level": "high",
    "platform": "Twitch",
-   "title": "16/365 RETOMANDO STREAM D\u00cdA A D\u00cdA\ud83e\udee1\ud83d\udc9a | !tts | !comandos | !whatsapp | \ud83c\uddfa\ud83c\uddf8 \ud83d\udccd",
+   "title": "Florida Views",
    "viewers": 0,
-   "channel": "carlossolivaress"
+   "channel": "trustoryl"
   },
   {
    "lat": 51.50853,
@@ -1481,6 +1521,16 @@
    "title": "Live Bangkok tour \ud83d\udd34 Walking tour Bangkok Hot places \u2764\ufe0f\u200d\ud83d\udd25 Night walks in Thailand \ubc29\ucf55 \ud0dc\uad6d \uc5ec\ud589 TV \u30bf\u30a4\u30e9\u30a4\u30d6",
    "viewers": null,
    "videoId": "OkQ0utdxwBY"
+  },
+  {
+   "lat": 37.566,
+   "lon": 126.9784,
+   "place": "Seoul, KR",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 LIVE | [South Korea] Seoul 4K Walking Tour | Myeongdong \u00b7 Gangnam \u00b7 Hongdae \u00b7 Seongsu, Night Walk",
+   "viewers": null,
+   "videoId": "eOb-AvTecH8"
   },
   {
    "lat": 41.89193,
@@ -1521,16 +1571,6 @@
    "title": "FREMONT STREET / Downtown Las VEGAS - Walking The Fremont Street Experience | 4K UHD (Replay)",
    "viewers": null,
    "videoId": "gDcfh-Wm0xE"
-  },
-  {
-   "lat": 37.566,
-   "lon": 126.9784,
-   "place": "Seoul, KR",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 LIVE | [South Korea] Seoul 4K Walking Tour | Myeongdong \u00b7 Gangnam \u00b7 Hongdae \u00b7 Seongsu, Night Walk",
-   "viewers": null,
-   "videoId": "eOb-AvTecH8"
   },
   {
    "lat": 48.13743,
@@ -1638,9 +1678,9 @@
    "place": "Italy",
    "level": "medium",
    "platform": "YouTube",
-   "title": "ITALY 24/7 \ud83c\uddee\ud83c\uddf9 | Walking Tours, Hidden Gems, Cities &amp; Beautiful Places",
+   "title": "\ud83d\udd34 LIVE 24/7  Ravello \ud83c\uddee\ud83c\uddf9 Walking Tour, Amalfi Coast, Italy | Relaxing Walk Through Beautiful Gardens",
    "viewers": null,
-   "videoId": "3JFRb5_hqt4"
+   "videoId": "56MxZNfSJD8"
   },
   {
    "lat": 41.9028,
@@ -1648,29 +1688,9 @@
    "place": "Italy",
    "level": "medium",
    "platform": "YouTube",
-   "title": "\ud83d\udd34 LIVE 24/7  Ravello \ud83c\uddee\ud83c\uddf9 Walking Tour, Amalfi Coast, Italy | Relaxing Walk Through Beautiful Gardens",
+   "title": "ITALY 24/7 \ud83c\uddee\ud83c\uddf9 | Walking Tours, Hidden Gems, Cities &amp; Beautiful Places",
    "viewers": null,
-   "videoId": "56MxZNfSJD8"
-  },
-  {
-   "lat": 25.07725,
-   "lon": 55.30927,
-   "place": "Dubai, AE",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Dubai Live 24/7 Grand Walking Tour With Lounge Music Compilation [ 4K ]",
-   "viewers": null,
-   "videoId": "kg0OHFDRyA8"
-  },
-  {
-   "lat": 40.758,
-   "lon": -73.9855,
-   "place": "Times Square, New York",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 24/7 NYC Live Cam | Times Square, skyline, streets, more",
-   "viewers": null,
-   "videoId": "VGnFLdQW39A"
+   "videoId": "3JFRb5_hqt4"
   },
   {
    "lat": 7.89059,
@@ -1681,6 +1701,16 @@
    "title": "BANGLA ROAD 24/7 \ud83d\udd25 Thailand\u2019s Most Iconic Street | Walking Tour 4K | Phuket",
    "viewers": null,
    "videoId": "VYfnrCqHx1g"
+  },
+  {
+   "lat": 25.07725,
+   "lon": 55.30927,
+   "place": "Dubai, AE",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Dubai Live 24/7 Grand Walking Tour With Lounge Music Compilation [ 4K ]",
+   "viewers": null,
+   "videoId": "kg0OHFDRyA8"
   },
   {
    "lat": 12.93333,
@@ -1703,6 +1733,16 @@
    "videoId": "RwgohsJnacU"
   },
   {
+   "lat": 40.758,
+   "lon": -73.9855,
+   "place": "Times Square, New York",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 24/7 NYC Live Cam | Times Square, skyline, streets, more",
+   "viewers": null,
+   "videoId": "VGnFLdQW39A"
+  },
+  {
    "lat": 28.4177,
    "lon": -81.5812,
    "place": "Magic Kingdom, Florida",
@@ -1721,36 +1761,6 @@
    "title": "\ud83d\udd34Tokyo season 24/7\ud83d\udc36Ikebukuro, Akihabara, Shinjuku, etc.",
    "viewers": null,
    "videoId": "r684Q3JIoyg"
-  },
-  {
-   "lat": 25.07725,
-   "lon": 55.30927,
-   "place": "Dubai, AE",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Dubai Live 24/7 \ud83c\udde6\ud83c\uddea Wonderful Evening City Center [ 4K ] Walking Tour",
-   "viewers": null,
-   "videoId": "ulfKolMOcrE"
-  },
-  {
-   "lat": 7.89059,
-   "lon": 98.3981,
-   "place": "Phuket, TH",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Phuket, Thailand \ud83c\uddf9\ud83c\udded NOW \ud83d\udd25 One Day in Tropical Paradise | Beach Walking Tour | 4K HDR Travel",
-   "viewers": null,
-   "videoId": "AHoCupE1tVU"
-  },
-  {
-   "lat": 66.49897,
-   "lon": 25.68867,
-   "place": "Rovaniemi, FI",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 Santa Claus Village Rovaniemi 24/7 \ud83c\udf85\u2744\ufe0f Magical Snow Walk in Lapland, Finland \ud83c\uddeb\ud83c\uddee Christmas Ambience",
-   "viewers": null,
-   "videoId": "wpUauQxCJ5s"
   },
   {
    "lat": 53.33306,
@@ -1773,14 +1783,34 @@
    "videoId": "OzGDz65i5Do"
   },
   {
-   "lat": 48.20849,
-   "lon": 16.37208,
-   "place": "Vienna, AT",
+   "lat": 66.49897,
+   "lon": 25.68867,
+   "place": "Rovaniemi, FI",
    "level": "high",
    "platform": "YouTube",
-   "title": "\ud83d\udd34 Vienna Christmas Market 2026 LIVE | Christmas Lights, Street Food &amp; Festive Atmosphere",
+   "title": "\ud83d\udd34 Santa Claus Village Rovaniemi 24/7 \ud83c\udf85\u2744\ufe0f Magical Snow Walk in Lapland, Finland \ud83c\uddeb\ud83c\uddee Christmas Ambience",
    "viewers": null,
-   "videoId": "TRCd7KtJ52E"
+   "videoId": "wpUauQxCJ5s"
+  },
+  {
+   "lat": 25.92907,
+   "lon": 92.94856,
+   "place": "Lanka, IN",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Hikkaduwa Beach, Sri Lanka \ud83d\udd25 One Day in Paradise | Beach Walking Tour | 4K HDR",
+   "viewers": null,
+   "videoId": "84erl8MTcV8"
+  },
+  {
+   "lat": 25.07725,
+   "lon": 55.30927,
+   "place": "Dubai, AE",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Dubai Live 24/7 \ud83c\udde6\ud83c\uddea Wonderful Evening City Center [ 4K ] Walking Tour",
+   "viewers": null,
+   "videoId": "ulfKolMOcrE"
   },
   {
    "lat": 39.75895,
@@ -1793,14 +1823,44 @@
    "videoId": "a1mcaV3Sf9U"
   },
   {
+   "lat": 48.20849,
+   "lon": 16.37208,
+   "place": "Vienna, AT",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 Vienna Christmas Market 2026 LIVE | Christmas Lights, Street Food &amp; Festive Atmosphere",
+   "viewers": null,
+   "videoId": "TRCd7KtJ52E"
+  },
+  {
    "lat": 7.89059,
    "lon": 98.3981,
    "place": "Phuket, TH",
-   "level": "medium",
+   "level": "high",
    "platform": "YouTube",
-   "title": "PHUKET \ud83c\uddf9\ud83c\udded These Beaches Look UNREAL! \ud83c\udf34 Paradise Found | 4K Walking Tour",
+   "title": "Phuket, Thailand \ud83c\uddf9\ud83c\udded NOW \ud83d\udd25 One Day in Tropical Paradise | Beach Walking Tour | 4K HDR Travel",
    "viewers": null,
-   "videoId": "lVkctuXXinE"
+   "videoId": "AHoCupE1tVU"
+  },
+  {
+   "lat": 36.16589,
+   "lon": -86.78444,
+   "place": "Nashville, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "NASHVILLE TN LIVE BROADWAY 12/18/26",
+   "viewers": null,
+   "videoId": "Iyz3ygqKZUM"
+  },
+  {
+   "lat": 37.566,
+   "lon": 126.9784,
+   "place": "Seoul, KR",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Seoul Live TV \u2764\ufe0f\u200d\ud83d\udd25 Hongdae Seoul Night walks \u2764\ufe0f\u200d\ud83d\udd25 Korea Hottest places Walking tour \uc80a\uc74c\uc774 \ub118\uce58\ub294 \ud64d\ub300\uac70\ub9ac \ub77c\uc774\ube0c",
+   "viewers": null,
+   "videoId": "4VQjhpSRIpE"
   },
   {
    "lat": 33.8121,
@@ -1813,14 +1873,14 @@
    "videoId": "XNt1GpS79m8"
   },
   {
-   "lat": 37.566,
-   "lon": 126.9784,
-   "place": "Seoul, KR",
+   "lat": 40.758,
+   "lon": -73.9855,
+   "place": "Times Square, New York",
    "level": "high",
    "platform": "YouTube",
-   "title": "Seoul Live TV \u2764\ufe0f\u200d\ud83d\udd25 Hongdae Seoul Night walks \u2764\ufe0f\u200d\ud83d\udd25 Korea Hottest places Walking tour \uc80a\uc74c\uc774 \ub118\uce58\ub294 \ud64d\ub300\uac70\ub9ac \ub77c\uc774\ube0c",
+   "title": "EarthCam Live:  Times Square North 4K",
    "viewers": null,
-   "videoId": "4VQjhpSRIpE"
+   "videoId": "ZxCeWQ3Lcig"
   },
   {
    "lat": 25.92907,
@@ -1863,14 +1923,14 @@
    "videoId": "wpydABlkeas"
   },
   {
-   "lat": 40.758,
-   "lon": -73.9855,
-   "place": "Times Square, New York",
+   "lat": 52.52437,
+   "lon": 13.41053,
+   "place": "Berlin, DE",
    "level": "high",
    "platform": "YouTube",
-   "title": "EarthCam Live:  Times Square North 4K",
+   "title": "\ud83d\udd34 LIVE: Berlin Alexanderplatz \u2013 Panorama-Webcam mit Blick \u00fcber die Hauptstadt",
    "viewers": null,
-   "videoId": "ZxCeWQ3Lcig"
+   "videoId": "IRqboacDNFg"
   },
   {
    "lat": 41.85003,
@@ -1881,86 +1941,6 @@
    "title": "LIVE NEWS: FOX LOCAL Chicago 24/7 Live Stream",
    "viewers": null,
    "videoId": "E2gGh3BEhEA"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 New York City Live Cam in 4K \u2014 New York Harbor, Brooklyn &amp; Manhattan Skyline, East River | 24/7",
-   "viewers": null,
-   "videoId": "obqnslJKrxc"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "New York City Harbor, Brooklyn, New York | StreamTime LIVE",
-   "viewers": null,
-   "videoId": "l7b5RFAkKhY"
-  },
-  {
-   "lat": 37.566,
-   "lon": 126.9784,
-   "place": "Seoul, KR",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Live Seoul Tour \u2764\ufe0f\u200d\ud83d\udd25 Christmas Night Walk Replay - Seoul hottest spots: Lotte World Tower \ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ub9c8\ucf13",
-   "viewers": null,
-   "videoId": "-bnvwu4CPj4"
-  },
-  {
-   "lat": 37.566,
-   "lon": 126.9784,
-   "place": "Seoul, KR",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Korea Live TV\ud83c\udf84 Seoul Lotte World Tower Christmas Market Tour | Jamsil Night Walk | \uc7a0\uc2e4 \ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \uba85\uc18c\ud0d0\ubc29 \ub77c\uc774\ube0c",
-   "viewers": null,
-   "videoId": "cjJMNl0oBOA"
-  },
-  {
-   "lat": 33.985,
-   "lon": -118.4695,
-   "place": "Venice Beach, California",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 Los Angeles Live Cam \u00b7 Venice Beach \u00b7 Venice V Hotel \u00b7 Live Camera Stream",
-   "viewers": null,
-   "videoId": "EO_1LWqsCNE"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "NYC LIVE: Christmas in Downtown Manhattan \ud83c\udf84 Wall Street &amp; South Street Seaport",
-   "viewers": null,
-   "videoId": "CLBjQ1YcUTg"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "IRL New York City Friday Evening Walk In Manhattan (18th December 2026)",
-   "viewers": null,
-   "videoId": "4nD5wDRX-WM"
-  },
-  {
-   "lat": 39.36415,
-   "lon": -74.42306,
-   "place": "Atlantic City, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "Atlantic City Live Cams - 24/7 Boardwalk, Marina &amp; Lighthouse Views, Beach, Casinos",
-   "viewers": null,
-   "videoId": "2WmTS_bBwyM"
   },
   {
    "lat": 60.16952,
@@ -1983,16 +1963,6 @@
    "videoId": "KHy_n-EMWY8"
   },
   {
-   "lat": 13.75398,
-   "lon": 100.50144,
-   "place": "Bangkok, TH",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 El Gaucho | Soi 11 | Sukhumvit Road | Bangkok | Thailand | Live Street Webcam | 2160p 4K",
-   "viewers": null,
-   "videoId": "UemFRPrl1hk"
-  },
-  {
    "lat": -37.814,
    "lon": 144.96332,
    "place": "Melbourne, AU",
@@ -2003,6 +1973,26 @@
    "videoId": "gEbrHdFRgpQ"
   },
   {
+   "lat": 33.985,
+   "lon": -118.4695,
+   "place": "Venice Beach, California",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 Los Angeles Live Cam \u00b7 Venice Beach \u00b7 Venice V Hotel \u00b7 Live Camera Stream",
+   "viewers": null,
+   "videoId": "EO_1LWqsCNE"
+  },
+  {
+   "lat": 13.75398,
+   "lon": 100.50144,
+   "place": "Bangkok, TH",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 El Gaucho | Soi 11 | Sukhumvit Road | Bangkok | Thailand | Live Street Webcam | 2160p 4K",
+   "viewers": null,
+   "videoId": "UemFRPrl1hk"
+  },
+  {
    "lat": 29.95465,
    "lon": -90.07507,
    "place": "New Orleans, US",
@@ -2011,6 +2001,26 @@
    "title": "EarthCam Live: New Orleans Street View",
    "viewers": null,
    "videoId": "xqdukYhcGEU"
+  },
+  {
+   "lat": 40.758,
+   "lon": -73.9855,
+   "place": "Times Square, New York",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 TIMES SQUARE LIVE CAM \u2013 New York City | LoFi Hip Hop Radio \u2013 Chill &amp; Relax | SkylineWebcams",
+   "viewers": null,
+   "videoId": "pnpJZF1x0YA"
+  },
+  {
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "place": "New York City, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "New York City Harbor, Brooklyn, New York | StreamTime LIVE",
+   "viewers": null,
+   "videoId": "l7b5RFAkKhY"
   },
   {
    "lat": 37.566,
@@ -2028,19 +2038,49 @@
    "place": "New York City, US",
    "level": "high",
    "platform": "YouTube",
+   "title": "EarthCam Live:  Coney Island (New York City)",
+   "viewers": null,
+   "videoId": "H67j7H-7QD0"
+  },
+  {
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "place": "New York City, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 New York City Live Cam in 4K \u2014 New York Harbor, Brooklyn &amp; Manhattan Skyline, East River | 24/7",
+   "viewers": null,
+   "videoId": "obqnslJKrxc"
+  },
+  {
+   "lat": 49.24966,
+   "lon": -123.11934,
+   "place": "Vancouver, CA",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34\ud83d\udea2 Vancouver LIVE Cam | Cruise Ship LiveStream 24/7 | City Views &amp; Canada Place | Alaska Season 2027",
+   "viewers": null,
+   "videoId": "rxyNjFKwzJA"
+  },
+  {
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "place": "London, GB",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "EarthCam Live:  Abbey Road Crossing (London, England)",
+   "viewers": null,
+   "videoId": "zMCea32gpmg"
+  },
+  {
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "place": "New York City, US",
+   "level": "high",
+   "platform": "YouTube",
    "title": "\ud83d\udd34 Bryant Park LIVE 24/7 \u26f8\ufe0f NYC Ice Skating Cam | Winter Village New York",
    "viewers": null,
    "videoId": "JkkMj6V2IJg"
-  },
-  {
-   "lat": 40.758,
-   "lon": -73.9855,
-   "place": "Times Square, New York",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 TIMES SQUARE LIVE CAM \u2013 New York City | LoFi Hip Hop Radio \u2013 Chill &amp; Relax | SkylineWebcams",
-   "viewers": null,
-   "videoId": "pnpJZF1x0YA"
   },
   {
    "lat": 40.6501,
@@ -2053,6 +2093,16 @@
    "videoId": "tErYxn2UM5Y"
   },
   {
+   "lat": 43.0389,
+   "lon": -87.90647,
+   "place": "Milwaukee, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "EarthCam Live:  Milwaukee, WI",
+   "viewers": null,
+   "videoId": "MT5Og9gOKuM"
+  },
+  {
    "lat": 51.50853,
    "lon": -0.12574,
    "place": "London, GB",
@@ -2063,24 +2113,14 @@
    "videoId": "xeQJBMx2abw"
   },
   {
-   "lat": 34.05223,
-   "lon": -118.24368,
-   "place": "Los Angeles, US",
+   "lat": 29.959,
+   "lon": -90.065,
+   "place": "Bourbon Street, New Orleans",
    "level": "high",
    "platform": "YouTube",
-   "title": "Skid Row Cam1 Los Angeles, CA.",
+   "title": "LIVE Bourbon Street Camera from New Orleans (no audio)",
    "viewers": null,
-   "videoId": "3aRsjJylNM8"
-  },
-  {
-   "lat": 32.29876,
-   "lon": -90.18481,
-   "place": "Jackson, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Jackson Hole Town Square Live Webcam | Jackson, Wyoming | SeeJH.ai",
-   "viewers": null,
-   "videoId": "J05gAbj2eBQ"
+   "videoId": "n9iRhP4-DP8"
   },
   {
    "lat": 44.8408,
@@ -2093,6 +2133,26 @@
    "videoId": "h1oeDxnOebM"
   },
   {
+   "lat": 32.29876,
+   "lon": -90.18481,
+   "place": "Jackson, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Jackson Hole Town Square Live Webcam | Jackson, Wyoming | SeeJH.ai",
+   "viewers": null,
+   "videoId": "J05gAbj2eBQ"
+  },
+  {
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "place": "Los Angeles, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Skid Row Cam1 Los Angeles, CA.",
+   "viewers": null,
+   "videoId": "3aRsjJylNM8"
+  },
+  {
    "lat": 7.06222,
    "lon": -73.08644,
    "place": "Floridablanca, CO",
@@ -2101,6 +2161,26 @@
    "title": "Destin Florida LIVE Cam \u2600\ufe0f HarborWalk Village &amp; Destin Harbor",
    "viewers": null,
    "videoId": "w_ol0TmMWKY"
+  },
+  {
+   "lat": 35.68463,
+   "lon": 138.50979,
+   "place": "Kai, JP",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Napili Kai Beach Resort Live Cam | Maui Beach Cam \u2013 Watch Paradise Live",
+   "viewers": null,
+   "videoId": "fwX04Gsb8W4"
+  },
+  {
+   "lat": 25.77427,
+   "lon": -80.19366,
+   "place": "Miami, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 Sunny Isles Beach - Miami, FL - Live Cam",
+   "viewers": null,
+   "videoId": "S6-nUA639zE"
   },
   {
    "lat": 43.69544,
@@ -2123,36 +2203,6 @@
    "videoId": "0IgjqQzibqE"
   },
   {
-   "lat": 25.77427,
-   "lon": -80.19366,
-   "place": "Miami, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 Sunny Isles Beach - Miami, FL - Live Cam",
-   "viewers": null,
-   "videoId": "S6-nUA639zE"
-  },
-  {
-   "lat": 30.55435,
-   "lon": -91.03677,
-   "place": "Central, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Bald Eagle Nest Cam LIVE 4K | Pepe &amp; Muhlady | Central Florida",
-   "viewers": null,
-   "videoId": "Xp5P15WnHX4"
-  },
-  {
-   "lat": 42.33143,
-   "lon": -83.04575,
-   "place": "Detroit, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Detroit River Live Cam Live from the Dossin Great Lakes Museum",
-   "viewers": null,
-   "videoId": "1KG2FbTdUAM"
-  },
-  {
    "lat": 34.1064,
    "lon": -117.37032,
    "place": "Rialto, US",
@@ -2161,16 +2211,6 @@
    "title": "\ud83d\udd34 4k Venice Italy Live Cam - Rialto Bridge Live Streaming from Palazzo Bembo - Live Webcam - \u30e9\u30a4\u30d6\u30ab\u30e1\u30e9",
    "viewers": null,
    "videoId": "nviU2HYj-Jc"
-  },
-  {
-   "lat": 37.61383,
-   "lon": -122.48692,
-   "place": "Pacifica, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "Mori Point, Pacifica CA 4K Live",
-   "viewers": null,
-   "videoId": "0NYS-pFW2Y0"
   },
   {
    "lat": 37.8199,
@@ -2183,54 +2223,14 @@
    "videoId": "MQEu33EtfbI"
   },
   {
-   "lat": 43.69544,
-   "lon": -116.35401,
-   "place": "Eagle, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "NEFL Cam 1 - Live Bald Eagle Cam",
-   "viewers": null,
-   "videoId": "UANvTm4J18M"
-  },
-  {
-   "lat": 38.72509,
-   "lon": -9.1498,
-   "place": "Lisbon, PT",
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "place": "Detroit, US",
    "level": "high",
    "platform": "YouTube",
-   "title": "\ud83d\udd34 LIVE 24/7 Lisbon Airport Live Cam 18.12.2026 \u2022 Plane Spotting \u2022 Direto Aeroporto Lisboa Ao Vivo",
+   "title": "Detroit River Live Cam Live from the Dossin Great Lakes Museum",
    "viewers": null,
-   "videoId": "Odw7s-tiugM"
-  },
-  {
-   "lat": 42.52787,
-   "lon": -70.92866,
-   "place": "Peabody, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Kansas Deer Cam Live \ud83c\udf3d\ud83e\udd8c | Peabody, KS | Farmer Derek",
-   "viewers": null,
-   "videoId": "WkSoyKIUgVk"
-  },
-  {
-   "lat": 37.61383,
-   "lon": -122.48692,
-   "place": "Pacifica, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "Pacifica Pier and Beach, Pacifica CA 4k Live",
-   "viewers": null,
-   "videoId": "4IxmhpXr8QI"
-  },
-  {
-   "lat": 42.88645,
-   "lon": -78.87837,
-   "place": "Buffalo, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "Buffalo Bills Highmark Stadium Live Cam - Buffalo Tailgaters",
-   "viewers": null,
-   "videoId": "0D8omDXBQyk"
+   "videoId": "1KG2FbTdUAM"
   },
   {
    "lat": 21.30694,
@@ -2243,34 +2243,44 @@
    "videoId": "kCPppYpcY_s"
   },
   {
-   "lat": 14.18368,
-   "lon": 121.28554,
-   "place": "Bay, PH",
+   "lat": 39.72943,
+   "lon": -104.83192,
+   "place": "Aurora, US",
    "level": "medium",
    "platform": "YouTube",
-   "title": "\ud83d\udea2 St Maarten LIVE Cam | Philipsburg Great Bay Beach &amp; Cruise Port",
+   "title": "Aurora Borealis &amp; Geminids Meteor Shower Live Cam - Batchawana Bay, Lake Superior Dec 18-19, 2026",
    "viewers": null,
-   "videoId": "s_UpggS3J9Y"
+   "videoId": "ojv9imC42Pk"
   },
   {
-   "lat": 37.77493,
-   "lon": -122.41942,
-   "place": "San Francisco, US",
+   "lat": 44.428,
+   "lon": -110.5885,
+   "place": "Yellowstone",
    "level": "high",
    "platform": "YouTube",
-   "title": "\ud83d\udd34Pier 39 - San Francisco, California - Live Cam",
+   "title": "LIVE: Yellowstone National Park 24/7 Cam | Old Faithful Geyser, Wildlife &amp; Live Winter Snow",
    "viewers": null,
-   "videoId": "UCQivLGCx9c"
+   "videoId": "_2DJ94GGUcg"
   },
   {
-   "lat": 42.24087,
-   "lon": -83.26965,
-   "place": "Taylor, US",
+   "lat": 30.55435,
+   "lon": -91.03677,
+   "place": "Central, US",
    "level": "high",
    "platform": "YouTube",
-   "title": "Fort Zachary Taylor Beach - Key West, Florida - Live Cam",
+   "title": "Bald Eagle Nest Cam LIVE 4K | Pepe &amp; Muhlady | Central Florida",
    "viewers": null,
-   "videoId": "lxaM_gmYz_o"
+   "videoId": "Xp5P15WnHX4"
+  },
+  {
+   "lat": 37.61383,
+   "lon": -122.48692,
+   "place": "Pacifica, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Mori Point, Pacifica CA 4K Live",
+   "viewers": null,
+   "videoId": "0NYS-pFW2Y0"
   },
   {
    "lat": 30.33218,
@@ -2283,16 +2293,6 @@
    "videoId": "EOTLy91Ycew"
   },
   {
-   "lat": 34.05223,
-   "lon": -118.24368,
-   "place": "Los Angeles, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 Skid Row - Los Angeles - Live Cam",
-   "viewers": null,
-   "videoId": "8ucy5a4oQ2g"
-  },
-  {
    "lat": 39.75895,
    "lon": -84.19161,
    "place": "Dayton, US",
@@ -2303,24 +2303,14 @@
    "videoId": "mt7uE-n0YPI"
   },
   {
-   "lat": 7.07306,
-   "lon": 125.61278,
-   "place": "Davao, PH",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34NightClub Entrance Live Cam, Downtown Davao City,  Illustre Street #philippines",
-   "viewers": null,
-   "videoId": "kSEetQAMiu8"
-  },
-  {
-   "lat": 42.97086,
-   "lon": -82.42491,
-   "place": "Port Huron, US",
+   "lat": 43.69544,
+   "lon": -116.35401,
+   "place": "Eagle, US",
    "level": "medium",
    "platform": "YouTube",
-   "title": "Port Huron Live Cam showing shipping traffic on the St. Clair River from BoatNerd.Com",
+   "title": "NEFL Cam 1 - Live Bald Eagle Cam",
    "viewers": null,
-   "videoId": "SrL74LPoXF8"
+   "videoId": "UANvTm4J18M"
   },
   {
    "lat": 37.61383,
@@ -2333,34 +2323,104 @@
    "videoId": "GBI9sDz71nY"
   },
   {
-   "lat": 39.72943,
-   "lon": -104.83192,
-   "place": "Aurora, US",
+   "lat": 37.61383,
+   "lon": -122.48692,
+   "place": "Pacifica, US",
    "level": "medium",
    "platform": "YouTube",
-   "title": "Apukka Resort Live Cam Rovaniemi, Lapland by Aurora Alert Realtime",
+   "title": "Pacifica Pier Closeup, Pacifica, CA 4k Live",
    "viewers": null,
-   "videoId": "wT8Zhh9MBEE"
+   "videoId": "sTn-Fc9cfBo"
   },
   {
-   "lat": 34.00071,
-   "lon": -81.03481,
-   "place": "Columbia, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "LIVE Sea Lion Beach - British Columbia | explore.org",
-   "viewers": null,
-   "videoId": "-uooI2satIQ"
-  },
-  {
-   "lat": 51.50853,
-   "lon": -0.12574,
-   "place": "London, GB",
+   "lat": 38.72509,
+   "lon": -9.1498,
+   "place": "Lisbon, PT",
    "level": "high",
    "platform": "YouTube",
-   "title": "EarthCam Live:  Abbey Road Crossing (London, England)",
+   "title": "\ud83d\udd34 LIVE 24/7 Lisbon Airport Live Cam 18.12.2026 \u2022 Plane Spotting \u2022 Direto Aeroporto Lisboa Ao Vivo",
    "viewers": null,
-   "videoId": "zMCea32gpmg"
+   "videoId": "Odw7s-tiugM"
+  },
+  {
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "place": "Los Angeles, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 Skid Row - Los Angeles - Live Cam",
+   "viewers": null,
+   "videoId": "8ucy5a4oQ2g"
+  },
+  {
+   "lat": 14.18368,
+   "lon": 121.28554,
+   "place": "Bay, PH",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\ud83d\udea2 St Maarten LIVE Cam | Philipsburg Great Bay Beach &amp; Cruise Port",
+   "viewers": null,
+   "videoId": "s_UpggS3J9Y"
+  },
+  {
+   "lat": 37.61383,
+   "lon": -122.48692,
+   "place": "Pacifica, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Pacifica Pier and Beach, Pacifica CA 4k Live",
+   "viewers": null,
+   "videoId": "4IxmhpXr8QI"
+  },
+  {
+   "lat": 35.43333,
+   "lon": 139.65,
+   "place": "Yokohama, JP",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34Live Cam Yokohama Japan :\u6a2a\u6d5c\u6c7d\u8eca\u9053\u30e9\u30a4\u30d6\u30ab\u30e1\u30e9",
+   "viewers": null,
+   "videoId": "M33p76aXBdc"
+  },
+  {
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "place": "San Francisco, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34Pier 39 - San Francisco, California - Live Cam",
+   "viewers": null,
+   "videoId": "UCQivLGCx9c"
+  },
+  {
+   "lat": 42.97086,
+   "lon": -82.42491,
+   "place": "Port Huron, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Port Huron Live Cam showing shipping traffic on the St. Clair River from BoatNerd.Com",
+   "viewers": null,
+   "videoId": "SrL74LPoXF8"
+  },
+  {
+   "lat": 7.07306,
+   "lon": 125.61278,
+   "place": "Davao, PH",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34NightClub Entrance Live Cam, Downtown Davao City,  Illustre Street #philippines",
+   "viewers": null,
+   "videoId": "kSEetQAMiu8"
+  },
+  {
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "place": "Buffalo, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Buffalo Bills Highmark Stadium Live Cam - Buffalo Tailgaters",
+   "viewers": null,
+   "videoId": "0D8omDXBQyk"
   },
   {
    "lat": 31.76904,
@@ -2393,16 +2453,6 @@
    "videoId": "hWcg3CuCEYA"
   },
   {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "EarthCam Live:  Coney Island (New York City)",
-   "viewers": null,
-   "videoId": "H67j7H-7QD0"
-  },
-  {
    "lat": 43.0962,
    "lon": -79.0377,
    "place": "Niagara Falls",
@@ -2411,16 +2461,6 @@
    "title": "EarthCam Live:  Niagara Falls",
    "viewers": null,
    "videoId": "qx7gry390YA"
-  },
-  {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)",
-   "viewers": null,
-   "videoId": "2_PDaUJbfuI"
   },
   {
    "lat": 29.95465,
@@ -2443,6 +2483,16 @@
    "videoId": "o5Ie_LpZ9uk"
   },
   {
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "place": "New York City, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)",
+   "viewers": null,
+   "videoId": "2_PDaUJbfuI"
+  },
+  {
    "lat": 41.85003,
    "lon": -87.65005,
    "place": "Chicago, US",
@@ -2451,16 +2501,6 @@
    "title": "EarthCam Live:  Midway Airport (Chicago, IL)",
    "viewers": null,
    "videoId": "EiUyBIcG4fQ"
-  },
-  {
-   "lat": 39.95238,
-   "lon": -75.16362,
-   "place": "Philadelphia, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "EarthCam Live: Philadelphia, PA",
-   "viewers": null,
-   "videoId": "EE0L-iPdoeU"
   },
   {
    "lat": 34.0928,
@@ -2481,6 +2521,16 @@
    "title": "EarthCam Live: Pigeon River Cam (Hartford, TN)",
    "viewers": null,
    "videoId": "6tq8S2pp8PQ"
+  },
+  {
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "place": "Philadelphia, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "EarthCam Live: Philadelphia, PA",
+   "viewers": null,
+   "videoId": "EE0L-iPdoeU"
   },
   {
    "lat": 36.61107,
@@ -2543,16 +2593,6 @@
    "videoId": "R2jNOtYEwdI"
   },
   {
-   "lat": 38.58283,
-   "lon": -90.6629,
-   "place": "Wildwood, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
-   "viewers": null,
-   "videoId": "-Y7U1t8iTgk"
-  },
-  {
    "lat": 26.12231,
    "lon": -80.14338,
    "place": "Fort Lauderdale, US",
@@ -2563,14 +2603,14 @@
    "videoId": "wVNt3l657X0"
   },
   {
-   "lat": 21.3399,
-   "lon": -157.92845,
-   "place": "Airport, US",
+   "lat": 38.58283,
+   "lon": -90.6629,
+   "place": "Wildwood, US",
    "level": "medium",
    "platform": "YouTube",
-   "title": "\ud83d\udd34LIVE 24/7 LAX Airport Action Runways 24L &amp; 24R | LIVE Plane Spotting with ATC!",
+   "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
    "viewers": null,
-   "videoId": "n4I0d44oBEs"
+   "videoId": "-Y7U1t8iTgk"
   },
   {
    "lat": 35.61266,
@@ -2581,6 +2621,26 @@
    "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC",
    "viewers": null,
    "videoId": "3P3238M9rtA"
+  },
+  {
+   "lat": -22.8375,
+   "lon": -51.97306,
+   "place": "Colorado, BR",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 LIVE: Ultimate Colorado Webcam Tour | Ski Resorts, Pikes Peak &amp; Scenic Cams NOW!",
+   "viewers": null,
+   "videoId": "V9Vy0pEMeGk"
+  },
+  {
+   "lat": 12.93333,
+   "lon": 100.88333,
+   "place": "Pattaya, TH",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "How Is Thailand Now? \ud83c\uddf9\ud83c\udded Pattaya Walking Street Nightlife &amp; Street Walk Tour | Thailand 2026",
+   "viewers": null,
+   "videoId": "Yq0Zi7vVETI"
   },
   {
    "lat": 36.17497,
@@ -2653,26 +2713,6 @@
    "videoId": "YWs0HMRVCBY"
   },
   {
-   "lat": 37.566,
-   "lon": 126.9784,
-   "place": "Seoul, KR",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\uc11c\uc6b8\uc2e4\uc2dc\uac04 \uc11c\uc6b8\uc5ed\uad11\uc7a5 Live Cam I &quot;Seoul Station Plaza&quot;. Seoul,Korea I \uc11c\uc6b8\uc5ed \uc11c\uc6b8\uc5ec\ud589 \uc11c\uc6b8\uad11\uc7a5 \uc11c\uc6b8\uc2dc SeoulStation \u30bd\u30a6\u30eb\u99c5\u5e83\u5834",
-   "viewers": null,
-   "videoId": "C3hW1VrwmNc"
-  },
-  {
-   "lat": 42.37093,
-   "lon": -71.18283,
-   "place": "Watertown, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "Live Stream \u2014 Public Square, Watertown NY \u2014 Jake Johnson Properties",
-   "viewers": null,
-   "videoId": "Zz9hMrxl20I"
-  },
-  {
    "lat": 40.758,
    "lon": -73.9855,
    "place": "Times Square, New York",
@@ -2681,6 +2721,16 @@
    "title": "\ud83d\udd34 NYC Live Stream 24/7  New York City Live Cams | Times Square, Brooklyn Bridge Sunrises and Sunsets",
    "viewers": null,
    "videoId": "dD5BV_lH-0w"
+  },
+  {
+   "lat": 39.36415,
+   "lon": -74.42306,
+   "place": "Atlantic City, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Atlantic City Live Cams - 24/7 Boardwalk, Marina &amp; Lighthouse Views, Beach, Casinos",
+   "viewers": null,
+   "videoId": "2WmTS_bBwyM"
   },
   {
    "lat": 41.85003,
@@ -2703,14 +2753,14 @@
    "videoId": "B2ZwgThxJYg"
   },
   {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "place": "Houston, US",
    "level": "high",
    "platform": "YouTube",
-   "title": "New York City 4K LIVE Brooklyn Dyker Heights Christmas Lights 2026 (December 18, 2026)",
+   "title": "Houston, Texas | 24/7 Live City Camera",
    "viewers": null,
-   "videoId": "cP1J0MexYxg"
+   "videoId": "SDK_m1_BVJ4"
   },
   {
    "lat": 42.35843,
@@ -2733,16 +2783,6 @@
    "videoId": "_k-5U7IeK8g"
   },
   {
-   "lat": 49.24966,
-   "lon": -123.11934,
-   "place": "Vancouver, CA",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34\ud83d\udea2 Vancouver LIVE Cam | Cruise Ship LiveStream 24/7 | City Views &amp; Canada Place | Alaska Season 2027",
-   "viewers": null,
-   "videoId": "rxyNjFKwzJA"
-  },
-  {
    "lat": 43.69544,
    "lon": -116.35401,
    "place": "Eagle, US",
@@ -2753,14 +2793,14 @@
    "videoId": "KQ3YxUYxe5Y"
   },
   {
-   "lat": 40.71427,
-   "lon": -74.00597,
-   "place": "New York City, US",
+   "lat": 53.48095,
+   "lon": -2.23743,
+   "place": "Manchester, GB",
    "level": "high",
    "platform": "YouTube",
-   "title": "LIVE: ABC 7 New York Eyewitness News",
+   "title": "Arsenal vs Manchester City LIVE |Premier League Live Match Today | live football updates |watchalong",
    "viewers": null,
-   "videoId": "VrhYz4CL70I"
+   "videoId": "yLWzl5MjBXI"
   },
   {
    "lat": 47.60621,
@@ -2771,16 +2811,6 @@
    "title": "LIVE NEWS: FOX LOCAL Seattle 24/7 Live Stream",
    "viewers": null,
    "videoId": "BZ2eIuu0m_k"
-  },
-  {
-   "lat": 53.48095,
-   "lon": -2.23743,
-   "place": "Manchester, GB",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Arsenal vs Manchester City LIVE |Premier League Live Match Today | live football updates |watchalong",
-   "viewers": null,
-   "videoId": "yLWzl5MjBXI"
   },
   {
    "lat": 43.69544,
@@ -2803,16 +2833,6 @@
    "videoId": "gukQaU1SIaA"
   },
   {
-   "lat": 28.01888,
-   "lon": -82.11469,
-   "place": "Plant City, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Plant City, Florida, USA | LIVE Train Camera (PTZ)",
-   "viewers": null,
-   "videoId": "IVSoVgGXDoU"
-  },
-  {
    "lat": 46.78327,
    "lon": -92.10658,
    "place": "Duluth, US",
@@ -2823,16 +2843,6 @@
    "videoId": "HPS48TMmNag"
   },
   {
-   "lat": 25.77427,
-   "lon": -80.19366,
-   "place": "Miami, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 LIVE Port Miami Cruise Ship Departures and Arrivals | ICON of the Seas",
-   "viewers": null,
-   "videoId": "m1R-LmvVt30"
-  },
-  {
    "lat": 32.71571,
    "lon": -117.16472,
    "place": "San Diego, US",
@@ -2841,6 +2851,16 @@
    "title": "San Diego Harbor Island Live Web Cam 4K",
    "viewers": null,
    "videoId": "iaBfYxbmwXA"
+  },
+  {
+   "lat": 25.77427,
+   "lon": -80.19366,
+   "place": "Miami, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 LIVE Port Miami Cruise Ship Departures and Arrivals | ICON of the Seas",
+   "viewers": null,
+   "videoId": "m1R-LmvVt30"
   },
   {
    "lat": 40.71427,
@@ -2863,6 +2883,16 @@
    "videoId": "OAk3giBu5_k"
   },
   {
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "place": "Baltimore, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Baltimore Shipping Channel | Baltimore, MD USA | StreamTime LIVE  in 4K",
+   "viewers": null,
+   "videoId": "t_VfYNtprYE"
+  },
+  {
    "lat": 24.55524,
    "lon": -81.78163,
    "place": "Key West, US",
@@ -2883,16 +2913,6 @@
    "videoId": "05WivhRmKq4"
   },
   {
-   "lat": 39.29038,
-   "lon": -76.61219,
-   "place": "Baltimore, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Baltimore Shipping Channel | Baltimore, MD USA | StreamTime LIVE  in 4K",
-   "viewers": null,
-   "videoId": "t_VfYNtprYE"
-  },
-  {
    "lat": 32.71571,
    "lon": -117.16472,
    "place": "San Diego, US",
@@ -2901,16 +2921,6 @@
    "title": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
    "viewers": null,
    "videoId": "edz0ux7JClE"
-  },
-  {
-   "lat": 7.06222,
-   "lon": -73.08644,
-   "place": "Floridablanca, CO",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "LIVE - Scenic Cameras - Florida, Bahamas, Caribbean Islands and more. Even Alaska!",
-   "viewers": null,
-   "videoId": "y0XPkjM9-P4"
   },
   {
    "lat": 38.46449,
@@ -2941,6 +2951,16 @@
    "title": "CRUISE CAM: Live from the Galveston Cruise Terminals",
    "viewers": null,
    "videoId": "Mnj84qrUbXc"
+  },
+  {
+   "lat": 7.06222,
+   "lon": -73.08644,
+   "place": "Floridablanca, CO",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "LIVE - Scenic Cameras - Florida, Bahamas, Caribbean Islands and more. Even Alaska!",
+   "viewers": null,
+   "videoId": "y0XPkjM9-P4"
   },
   {
    "lat": 25.77427,
@@ -3023,6 +3043,16 @@
    "videoId": "grbbhP82JyI"
   },
   {
+   "lat": 34.1975,
+   "lon": -119.17705,
+   "place": "Oxnard, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Channel Islands Harbor, Oxnard, California Live Cam | Boat Launch &amp; Ocean View | Coastal Caf\u00e9",
+   "viewers": null,
+   "videoId": "6K7K_SBS2O8"
+  },
+  {
    "lat": 32.71571,
    "lon": -117.16472,
    "place": "San Diego, US",
@@ -3031,6 +3061,16 @@
    "title": "San Diego Harbor Island (S) Live Web Cam 4K",
    "viewers": null,
    "videoId": "fc58f5x18-w"
+  },
+  {
+   "lat": 48.38202,
+   "lon": -89.25018,
+   "place": "Thunder Bay, CA",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "LIVE | Alpena, MI | Thunder Bay Harbor Camera |",
+   "viewers": null,
+   "videoId": "cTL6RHF3WDs"
   },
   {
    "lat": 32.71571,
@@ -3053,16 +3093,6 @@
    "videoId": "u13ItW40TDw"
   },
   {
-   "lat": 34.1975,
-   "lon": -119.17705,
-   "place": "Oxnard, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Channel Islands Harbor, Oxnard, California Live Cam | Boat Launch &amp; Ocean View | Coastal Caf\u00e9",
-   "viewers": null,
-   "videoId": "t-8BR1G1iEs"
-  },
-  {
    "lat": 42.97086,
    "lon": -82.42491,
    "place": "Port Huron, US",
@@ -3071,36 +3101,6 @@
    "title": "Port Huron, Michigan USA | StreamTime LIVE",
    "viewers": null,
    "videoId": "AwP_Q6IGwFs"
-  },
-  {
-   "lat": 33.68906,
-   "lon": -78.88669,
-   "place": "Myrtle Beach, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "Myrtle Beach Boardwalk Cam",
-   "viewers": null,
-   "videoId": "UKtfCDXhCq0"
-  },
-  {
-   "lat": 14.18368,
-   "lon": 121.28554,
-   "place": "Bay, PH",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "The Beach Bar Panorama 180\u00ba Cruz Bay Beach Cam",
-   "viewers": null,
-   "videoId": "ZQ5OqjssArE"
-  },
-  {
-   "lat": 8.9936,
-   "lon": -79.51973,
-   "place": "Panama City, PA",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34Sharky&#39;s Beachfront Restaurant - Panama City Beach,  Florida - Live Cam",
-   "viewers": null,
-   "videoId": "EYs8y8gOwf0"
   },
   {
    "lat": 34.0928,
@@ -3113,76 +3113,6 @@
    "videoId": "cmkAbDUEoyA"
   },
   {
-   "lat": 14.18368,
-   "lon": 121.28554,
-   "place": "Bay, PH",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 Crystal Bay Beach Resort | Lamai | Koh Samui | Thailand | Live Beach Webcam | 2160p 4K",
-   "viewers": null,
-   "videoId": "Fw9hgttWzIg"
-  },
-  {
-   "lat": 21.3399,
-   "lon": -157.92845,
-   "place": "Airport, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "\u2708\ufe0f  Maho Beach St Maarten | Princess Juliana Airport Beach 24/7 | Tortuga Cam",
-   "viewers": null,
-   "videoId": "iSeH45R-8R0"
-  },
-  {
-   "lat": 40.69149,
-   "lon": -73.80569,
-   "place": "Jamaica, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 Rick&#39;s Cafe - Negril, Jamaica - Live Cam",
-   "viewers": null,
-   "videoId": "tnw2Jjz3KDw"
-  },
-  {
-   "lat": 28.92313,
-   "lon": -13.66579,
-   "place": "Puerto del Carmen, ES",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34 LIVE WEBCAM from LANZAROTE BEACH - Puerto del Carmen, Canary Islands",
-   "viewers": null,
-   "videoId": "EUkmKa47U7I"
-  },
-  {
-   "lat": 43.69544,
-   "lon": -116.35401,
-   "place": "Eagle, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "\ud83c\udf34 Eagle Beach | Costa Linda Beach Resort | Aruba | LIVE Cam",
-   "viewers": null,
-   "videoId": "_ZXMjk5K0_s"
-  },
-  {
-   "lat": 32.71571,
-   "lon": -117.16472,
-   "place": "San Diego, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
-   "viewers": null,
-   "videoId": "cvP_F-c2Upw"
-  },
-  {
-   "lat": 30.33218,
-   "lon": -81.65565,
-   "place": "Jacksonville, US",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "Live Cam From The Best Western In Jacksonville Beach, Fl.",
-   "viewers": null,
-   "videoId": "bZ4uxyLqV-E"
-  },
-  {
    "lat": 38.49457,
    "lon": 43.38323,
    "place": "Van, TR",
@@ -3191,36 +3121,6 @@
    "title": "LIVE \ud83c\udfdd\ufe0f White Bay Beach Cam \u2014 Soggy Dollar and Sandcastle Hotel, Jost Van Dyke, BVI",
    "viewers": null,
    "videoId": "V_I168MM-ik"
-  },
-  {
-   "lat": 35.68463,
-   "lon": 138.50979,
-   "place": "Kai, JP",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "Napili Kai Beach Resort Live Cam | Maui Beach Cam \u2013 Watch Paradise Live",
-   "viewers": null,
-   "videoId": "fwX04Gsb8W4"
-  },
-  {
-   "lat": 27.96585,
-   "lon": -82.8001,
-   "place": "Clearwater, US",
-   "level": "medium",
-   "platform": "YouTube",
-   "title": "The Edge Hotel Clearwater Beach",
-   "viewers": null,
-   "videoId": "V7sUbjD_e3I"
-  },
-  {
-   "lat": 7.06222,
-   "lon": -73.08644,
-   "place": "Floridablanca, CO",
-   "level": "high",
-   "platform": "YouTube",
-   "title": "\ud83d\udd34Sandestin Beach - Sandestin, Florida - Live Cam",
-   "viewers": null,
-   "videoId": "JiOF837gWss"
   },
   {
    "lat": 14.18368,
@@ -3233,24 +3133,94 @@
    "videoId": "3N3ZwIB_X4Y"
   },
   {
-   "lat": 37.8199,
-   "lon": -122.4783,
-   "place": "Golden Gate, San Francisco",
+   "lat": 7.06222,
+   "lon": -73.08644,
+   "place": "Floridablanca, CO",
    "level": "high",
    "platform": "YouTube",
-   "title": "\ud83d\udd34 Mersea Restaurant LIVE Bay View \u00b7 San Francisco Skyline, Golden Gate &amp; Luxury Waterfront \ud83c\udf09",
+   "title": "\ud83d\udd34Sandestin Beach - Sandestin, Florida - Live Cam",
    "viewers": null,
-   "videoId": "BSWhGNXxT9A"
+   "videoId": "JiOF837gWss"
   },
   {
-   "lat": 22.8275,
-   "lon": 86.21639,
-   "place": "Mango, IN",
+   "lat": 21.3399,
+   "lon": -157.92845,
+   "place": "Airport, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\u2708\ufe0f  Maho Beach St Maarten | Princess Juliana Airport Beach 24/7 | Tortuga Cam",
+   "viewers": null,
+   "videoId": "iSeH45R-8R0"
+  },
+  {
+   "lat": 42.24087,
+   "lon": -83.26965,
+   "place": "Taylor, US",
    "level": "high",
    "platform": "YouTube",
-   "title": "\ud83d\udd34 Live Camera Stream | Henry Africa&#39;s Bar &amp; Caf\u00e9 | Soi Green Mango | Koh Samui | Thailand | 2160p 4K",
+   "title": "Fort Zachary Taylor Beach - Key West, Florida - Live Cam",
    "viewers": null,
-   "videoId": "Ajo0iFkX3EY"
+   "videoId": "lxaM_gmYz_o"
+  },
+  {
+   "lat": 43.69544,
+   "lon": -116.35401,
+   "place": "Eagle, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\ud83c\udf34 Eagle Beach | Costa Linda Beach Resort | Aruba | LIVE Cam",
+   "viewers": null,
+   "videoId": "_ZXMjk5K0_s"
+  },
+  {
+   "lat": 14.18368,
+   "lon": 121.28554,
+   "place": "Bay, PH",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 Crystal Bay Beach Resort | Lamai | Koh Samui | Thailand | Live Beach Webcam | 2160p 4K",
+   "viewers": null,
+   "videoId": "Fw9hgttWzIg"
+  },
+  {
+   "lat": 28.92313,
+   "lon": -13.66579,
+   "place": "Puerto del Carmen, ES",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 LIVE WEBCAM from LANZAROTE BEACH - Puerto del Carmen, Canary Islands",
+   "viewers": null,
+   "videoId": "EUkmKa47U7I"
+  },
+  {
+   "lat": 30.33218,
+   "lon": -81.65565,
+   "place": "Jacksonville, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Live Cam From The Best Western In Jacksonville Beach, Fl.",
+   "viewers": null,
+   "videoId": "bZ4uxyLqV-E"
+  },
+  {
+   "lat": 33.68906,
+   "lon": -78.88669,
+   "place": "Myrtle Beach, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Myrtle Beach Boardwalk Cam",
+   "viewers": null,
+   "videoId": "UKtfCDXhCq0"
+  },
+  {
+   "lat": 19.79537,
+   "lon": 94.04791,
+   "place": "Ann, MM",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\ud83c\udfdd\ufe0f Klein Cura\u00e7ao Live Beach Cam (Miss Ann Boat Trips)",
+   "viewers": null,
+   "videoId": "_P3fgFEG55E"
   },
   {
    "lat": 26.12231,
@@ -3263,14 +3233,84 @@
    "videoId": "bM0GplM_vPY"
   },
   {
-   "lat": 42.22093,
-   "lon": -70.93977,
-   "place": "Weymouth, US",
+   "lat": 14.18368,
+   "lon": 121.28554,
+   "place": "Bay, PH",
    "level": "medium",
    "platform": "YouTube",
-   "title": "Weymouth Beach (UK) Live Webcam @ Cactus Tearooms (4k)",
+   "title": "The Beach Bar Panorama 180\u00ba Cruz Bay Beach Cam",
    "viewers": null,
-   "videoId": "oKHp1joZDMU"
+   "videoId": "ZQ5OqjssArE"
+  },
+  {
+   "lat": 37.61383,
+   "lon": -122.48692,
+   "place": "Pacifica, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Linda Mar Beach Cam \u2014 Live Pacifica, California",
+   "viewers": null,
+   "videoId": "TDcKozRHlKs"
+  },
+  {
+   "lat": 40.69149,
+   "lon": -73.80569,
+   "place": "Jamaica, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 Rick&#39;s Cafe - Negril, Jamaica - Live Cam",
+   "viewers": null,
+   "videoId": "tnw2Jjz3KDw"
+  },
+  {
+   "lat": 37.02987,
+   "lon": -76.34522,
+   "place": "Hampton, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Hamptons.com - LIVE! Tiana Beach, Hampton Bays, New York",
+   "viewers": null,
+   "videoId": "iGTvyIVB8ys"
+  },
+  {
+   "lat": 7.06222,
+   "lon": -73.08644,
+   "place": "Floridablanca, CO",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "\ud83d\udd34 LIVE Florida Webcams: Relaxing Canal Views, Sky Views and Sounds 24/7",
+   "viewers": null,
+   "videoId": "6B3Dpn1TuNQ"
+  },
+  {
+   "lat": 7.06222,
+   "lon": -73.08644,
+   "place": "Floridablanca, CO",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "Destin, Florida - live beach camera",
+   "viewers": null,
+   "videoId": "f4HUbpVqnjY"
+  },
+  {
+   "lat": 32.71571,
+   "lon": -117.16472,
+   "place": "San Diego, US",
+   "level": "high",
+   "platform": "YouTube",
+   "title": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
+   "viewers": null,
+   "videoId": "cvP_F-c2Upw"
+  },
+  {
+   "lat": 33.88474,
+   "lon": -118.41091,
+   "place": "Manhattan Beach, US",
+   "level": "medium",
+   "platform": "YouTube",
+   "title": "Manhattan Beach Cam and Surf Report",
+   "viewers": null,
+   "videoId": "tBEIYdw1HeM"
   }
  ]
 }
