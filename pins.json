@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-25T19:33:01.411241+00:00",
- "count": 296,
+ "generated_at": "2026-12-25T20:24:54.819424+00:00",
+ "count": 293,
  "pins": [
+  {
+   "lat": 51.48158,
+   "lon": 11.97947,
+   "place": "Halle (Saale), DE",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "MEINE NEUE HALLE PLANEN! \u2022 !g\u00f6nrgy !haase",
+   "viewers": 896,
+   "channel": "eisteelepeach_1"
+  },
   {
    "lat": -34.6037,
    "lon": -58.3816,
@@ -9,18 +19,8 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "\ud83c\udde6\ud83c\uddf7 INTO THE WILD Day 74 !pme \u1d42\u1d31\u1d3f\u1d2e\u1d41\u1d3a\u1d33",
-   "viewers": 882,
+   "viewers": 780,
    "channel": "autdany"
-  },
-  {
-   "lat": 51.48158,
-   "lon": 11.97947,
-   "place": "Halle (Saale), DE",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "MEINE NEUE HALLE RENOVIEREN! \u2022 !g\u00f6nrgy !haase",
-   "viewers": 818,
-   "channel": "eisteelepeach_1"
   },
   {
    "lat": 40.71427,
@@ -29,7 +29,7 @@
    "level": "high",
    "platform": "Twitch",
    "title": "Christmas Day NYC - Chinatown, Good Cheer, and More - Merry Christmas!",
-   "viewers": 625,
+   "viewers": 627,
    "channel": "kumamonster"
   },
   {
@@ -39,8 +39,28 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "Wintercamping-Tour Schweden \ud83c\uddf8\ud83c\uddea Tag 4: Polarlicht und Elchsuche | !event !subathon",
-   "viewers": 501,
+   "viewers": 603,
    "channel": "friesencamper"
+  },
+  {
+   "lat": 43.41285,
+   "lon": 23.22174,
+   "place": "Montana, BG",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\u0418\u0420\u041b \u041c\u041e\u0421\u041a\u0412\u0410. \u0447\u0435 \u0441\u0442\u0430\u043b\u043e  w/ @yaa_montana",
+   "viewers": 363,
+   "channel": "abbasoov"
+  },
+  {
+   "lat": -5.795,
+   "lon": -35.20944,
+   "place": "Natal, BR",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "livezinha de natal (+18 ) BWINNER vamooooo",
+   "viewers": 235,
+   "channel": "flushzintc"
   },
   {
    "lat": -37.814,
@@ -49,78 +69,8 @@
    "level": "high",
    "platform": "Twitch",
    "title": "Road Trip!  Nashville, TN to Melbourne, FL! Snowbird migration for 6 weeks! Merry Christmas!\ud83c\udf84\ud83c\udf81\ud83c\udf85\ud83e\udd36 !location !hopetrain",
-   "viewers": 141,
+   "viewers": 134,
    "channel": "lala_carpediem"
-  },
-  {
-   "lat": 22.64859,
-   "lon": 88.34115,
-   "place": "B\u0101li, IN",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\u2764\ufe0f \uc5ec\uc790\uce5c\uad6c\ub791 \uce5c\uad6c\ub791 \uc218\uc601\uc7a5\uc5d0\uc11c \ubcf4\ub0b4\ub294 \ub0a0 \u2764\ufe0f ALAS HARUM BALI \u2764\ufe0f 2\uc77c\ucc28 \ud83c\udf85\ud83c\udffb \uba54\ub9ac \ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ud83c\udf85\ud83c\udffb",
-   "viewers": 47,
-   "channel": "kdancet"
-  },
-  {
-   "lat": 45.80819,
-   "lon": 9.0832,
-   "place": "Como, IT",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Se eu cozinho eu como? !CINEFOX 17H",
-   "viewers": 44,
-   "channel": "foxjonz"
-  },
-  {
-   "lat": -5.795,
-   "lon": -35.20944,
-   "place": "Natal, BR",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "FELIZ NATAAAAL meu natal foi p\u00e9ssimo \ud83e\udd72",
-   "viewers": 43,
-   "channel": "srtanamy"
-  },
-  {
-   "lat": 41.85003,
-   "lon": -87.65005,
-   "place": "Chicago, US",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Windy City Wing Man Wed Dec 25th Merry Christmas",
-   "viewers": 41,
-   "channel": "tyrone_shoelacez"
-  },
-  {
-   "lat": 52.3676,
-   "lon": 4.9041,
-   "place": "Netherlands",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "IRL \ud83d\ude9b Dutch Flower Transport \ud83c\udf39 Starlink \ud83d\udef0\ufe0f \ud83c\uddf3\ud83c\uddf1 \ud83c\udde7\ud83c\uddea \ud83c\uddeb\ud83c\uddf7",
-   "viewers": 40,
-   "channel": "parijsexpress"
-  },
-  {
-   "lat": -15.7939,
-   "lon": -47.8828,
-   "place": "Brazil",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "IRL AUS BRASILIEN\ud83c\udde7\ud83c\uddf7| !discord !pokeblindbox",
-   "viewers": 37,
-   "channel": "ginaumbelina"
-  },
-  {
-   "lat": 35.6895,
-   "lon": 139.69171,
-   "place": "Tokyo, JP",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "TOKYO JAPAN \ud83c\uddef\ud83c\uddf5 LIVE CAMERA with Lo-Fi Beats to Study / Relax | Real-Time Japan City Ambience",
-   "viewers": 33,
-   "channel": "tokyoviewsontwitch"
   },
   {
    "lat": 40.4165,
@@ -129,8 +79,38 @@
    "level": "high",
    "platform": "Twitch",
    "title": "IRL | DE MADRID AL CIELO | NAVIDAD Y TAL",
-   "viewers": 32,
+   "viewers": 87,
    "channel": "imchrispy_"
+  },
+  {
+   "lat": 47.33004,
+   "lon": 17.4674,
+   "place": "P\u00e1pa, HU",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83c\udf81REGALOS\ud83c\udf84NAVIDAD DIA 9\ud83c\udf84ESSIIR FIESTA\ud83e\udea9\ud83d\ude80 LA DUPLA PRIME\ud83d\ude80IRL\ud83c\udf84ELFO Y PAPA NOEL\ud83c\udf84GOD IS GOOD\ud83d\ude80!clip !discord !ig",
+   "viewers": 81,
+   "channel": "aaronbrawn"
+  },
+  {
+   "lat": 22.64859,
+   "lon": 88.34115,
+   "place": "B\u0101li, IN",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\u2764\ufe0f \uc5ec\uc790\uce5c\uad6c\ub791 \uce5c\uad6c\ub791 \uc218\uc601\uc7a5\uc5d0\uc11c \ubcf4\ub0b4\ub294 \ub0a0 \u2764\ufe0f ALAS HARUM BALI \u2764\ufe0f 2\uc77c\ucc28 \ud83c\udf85\ud83c\udffb \uba54\ub9ac \ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ud83c\udf85\ud83c\udffb",
+   "viewers": 73,
+   "channel": "kdancet"
+  },
+  {
+   "lat": 52.3676,
+   "lon": 4.9041,
+   "place": "Netherlands",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "IRL \ud83d\ude9b Dutch Flower Transport \ud83c\udf39 Starlink \ud83d\udef0\ufe0f \ud83c\uddf3\ud83c\uddf1 \ud83c\udde7\ud83c\uddea \ud83c\uddeb\ud83c\uddf7",
+   "viewers": 44,
+   "channel": "parijsexpress"
   },
   {
    "lat": 19.4326,
@@ -139,7 +119,7 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "MERRY CHRISTMAS. X MAS GOLF \ud83c\uddf2\ud83c\uddfd\ud83c\udfcc\ud83c\udffe\u200d\u2642\ufe0f| HeadlinerRP | JOOSE | PACA |",
-   "viewers": 32,
+   "viewers": 42,
    "channel": "thejooseman"
   },
   {
@@ -149,8 +129,48 @@
    "level": "high",
    "platform": "Twitch",
    "title": "Reparto de Viernes 25 de diciembre. Hoy es Navidad,Fun Fun Fun De 19 a 23, Me acompa\u00f1as!!!! Valencia,Espa\u00f1a",
-   "viewers": 31,
+   "viewers": 37,
    "channel": "elomab76"
+  },
+  {
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "place": "Chicago, US",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Windy City Wing Man Wed Dec 25th Merry Christmas",
+   "viewers": 36,
+   "channel": "tyrone_shoelacez"
+  },
+  {
+   "lat": -15.7939,
+   "lon": -47.8828,
+   "place": "Brazil",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "IRL AUS BRASILIEN\ud83c\udde7\ud83c\uddf7| !discord !pokeblindbox",
+   "viewers": 35,
+   "channel": "ginaumbelina"
+  },
+  {
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "place": "Tokyo, JP",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "TOKYO JAPAN \ud83c\uddef\ud83c\uddf5 LIVE CAMERA with Lo-Fi Beats to Study / Relax | Real-Time Japan City Ambience",
+   "viewers": 32,
+   "channel": "tokyoviewsontwitch"
+  },
+  {
+   "lat": 52.37403,
+   "lon": 4.88969,
+   "place": "Amsterdam, NL",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Are you Lonely or Escaping This Christmas? with me? #420Friendly #Amsterdam #TheNetherlands",
+   "viewers": 29,
+   "channel": "synian_tv"
   },
   {
    "lat": 6.40764,
@@ -159,7 +179,7 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "24/7 | DON'T BE UPSET | NEED SOME REST? COME HERE AND RECOVER | discord.gg/seal | !epicseal, !friends, !commands",
-   "viewers": 28,
+   "viewers": 27,
    "channel": "flexingseal"
   },
   {
@@ -169,18 +189,8 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "24/7 Walking Around Japan - Chill Beats Radio",
-   "viewers": 24,
+   "viewers": 26,
    "channel": "virtualjapan"
-  },
-  {
-   "lat": 13.7563,
-   "lon": 100.5018,
-   "place": "Thailand",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Das echte Thailand! RERUN \"@MyRealThailand\"",
-   "viewers": 22,
-   "channel": "myrealthailandtv"
   },
   {
    "lat": 35.6762,
@@ -189,48 +199,18 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "\u3010IRL JAPAN \u3011  \u4eca\u5e74\u6700\u5f8c\u306eIRL\u3002\u5348\u524d\u4e2d\u307e\u3067\u4e00\u65e5\u4e09\u5584\ud83d\ude9a\ud83d\ude97\ud83d\ude99",
-   "viewers": 22,
+   "viewers": 25,
    "channel": "lunabot310"
   },
   {
-   "lat": 48.2082,
-   "lon": 16.3738,
-   "place": "Austria",
+   "lat": 29.36273,
+   "lon": -100.89676,
+   "place": "Del Rio, US",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\u00d6sterreich ist unser Studio \ud83c\udde6\ud83c\uddf9 Viel Quatsch, gute Laune & Party mit euch \u2013 live f\u00fcr die ganze Welt!",
-   "viewers": 17,
-   "channel": "kaiserfranz1848"
-  },
-  {
-   "lat": 52.37403,
-   "lon": 4.88969,
-   "place": "Amsterdam, NL",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Are you Lonely or Escaping This Christmas? with me? #420Friendly #Amsterdam #TheNetherlands",
-   "viewers": 16,
-   "channel": "synian_tv"
-  },
-  {
-   "lat": 49.22104,
-   "lon": -123.09546,
-   "place": "Sunset, CA",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Merry Christmas!!!! Sunset and Dinner with me",
-   "viewers": 16,
-   "channel": "slimthicctravels"
-  },
-  {
-   "lat": 13.7563,
-   "lon": 100.5018,
-   "place": "Thailand",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\ud83d\udcfa XXL Thailand Subathon mit Tobi - Tag 41 - VOD - 09.01.2026 |  \ud83d\udd5b bis 10:28:04 by @smtxlost  |  !webtropia | !wunschvod",
-   "viewers": 16,
-   "channel": "smtxlosttv"
+   "title": "\ud83d\uded1LIVE \ud83c\udf9e\ufe0f\ud83c\udfa5| Valle del Rio Grio | Sierra de Algair\u00e9n y Vicort | Controla la c\u00e1mara con puntos del canal | Multic\u00e1mara | (24h. \ud83d\udcfa)",
+   "viewers": 20,
+   "channel": "truenaturevideos"
   },
   {
    "lat": 35.6762,
@@ -239,8 +219,18 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "\ud83c\udf38\ud83c\udf5c Discovering Japan | Street Audio | A Virtual Tour of Tradition & Modern Life \ud83d\ude84\ud83c\udf63",
-   "viewers": 15,
+   "viewers": 19,
    "channel": "discoveringjapan"
+  },
+  {
+   "lat": 13.7563,
+   "lon": 100.5018,
+   "place": "Thailand",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Das echte Thailand! RERUN \"@MyRealThailand\"",
+   "viewers": 19,
+   "channel": "myrealthailandtv"
   },
   {
    "lat": -22.90642,
@@ -249,8 +239,38 @@
    "level": "high",
    "platform": "Twitch",
    "title": "\u2705\ud83d\udea8 ENTRAMOS NA FAVELA DO VIDIGAL! \ud83d\ude31 AO VIVO NO RIO DE JANEIRO! O QUE VAMOS ENCONTRAR POR AQUI?",
-   "viewers": 14,
+   "viewers": 19,
    "channel": "vlogdocarioca"
+  },
+  {
+   "lat": 35.08834,
+   "lon": 139.05325,
+   "place": "Atami, JP",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "ATAMI XMAS FAMILY VACATION!\ud83d\udd25/CashMeow OFFICIAL- GO TO 2K DUAL FORMAT HEVC MAIN CHANNEL\ud83d\udd25!tip !prime !discord !prime !socials",
+   "viewers": 18,
+   "channel": "woemhsac"
+  },
+  {
+   "lat": 47.33004,
+   "lon": 17.4674,
+   "place": "P\u00e1pa, HU",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83c\udf81REGALOS\ud83c\udf84NAVIDAD DIA 9\ud83c\udf84ESSIIR FIESTA\ud83e\udea9\ud83d\ude80 LA DUPLA PRIME\ud83d\ude80IRL\ud83c\udf84ELFO Y PAPA NOEL\ud83c\udf84GOD IS GOOD\ud83d\ude80!clip !discord !ig",
+   "viewers": 15,
+   "channel": "caamsu"
+  },
+  {
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "place": "Japan",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\u6771\u4eac JAPAN!!!!  \ud83c\uddef\ud83c\uddf5 \ud83c\uddef\ud83c\uddf5 \ud83c\uddef\ud83c\uddf5 my first day as a tourist!!!! UWU \ud83e\udd70 24/7 stream - catch me live on @milkypuff \ud83d\udc96 MORE at milkypuff.com",
+   "viewers": 15,
+   "channel": "milkypoof"
   },
   {
    "lat": 40.71427,
@@ -263,54 +283,34 @@
    "channel": "daymnbertoo"
   },
   {
+   "lat": 13.7563,
+   "lon": 100.5018,
+   "place": "Thailand",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83d\udcfa XXL Thailand Subathon mit Tobi - Tag 41 - VOD - 09.01.2026 |  \ud83d\udd5b bis 10:28:04 by @smtxlost  |  !webtropia | !wunschvod",
+   "viewers": 13,
+   "channel": "smtxlosttv"
+  },
+  {
+   "lat": 48.2082,
+   "lon": 16.3738,
+   "place": "Austria",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\u00d6sterreich ist unser Studio \ud83c\udde6\ud83c\uddf9 Viel Quatsch, gute Laune & Party mit euch \u2013 live f\u00fcr die ganze Welt!",
+   "viewers": 12,
+   "channel": "kaiserfranz1848"
+  },
+  {
    "lat": 10.16153,
    "lon": -68.00044,
    "place": "Valencia, VE",
    "level": "high",
    "platform": "Twitch",
    "title": "\ud83d\udd3424/7 Konygebony Content \ud83d\udd34 Miami \ud83d\udd34 Valencia \ud83d\udd34 Thailand \ud83d\udd34",
-   "viewers": 13,
+   "viewers": 11,
    "channel": "konygebony_tv"
-  },
-  {
-   "lat": 29.36273,
-   "lon": -100.89676,
-   "place": "Del Rio, US",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\ud83d\uded1LIVE \ud83c\udf9e\ufe0f\ud83c\udfa5| Valle del Rio Grio | Sierra de Algair\u00e9n y Vicort | Controla la c\u00e1mara con puntos del canal | Multic\u00e1mara | (24h. \ud83d\udcfa)",
-   "viewers": 12,
-   "channel": "truenaturevideos"
-  },
-  {
-   "lat": 26.13421,
-   "lon": -80.23184,
-   "place": "Plantation, US",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\ud83c\udf84 Merry Christmas!\ud83c\udf84Live@The Plantation \ud83d\ude0e",
-   "viewers": 12,
-   "channel": "djmenotyou"
-  },
-  {
-   "lat": 35.6762,
-   "lon": 139.6503,
-   "place": "Japan",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\u6771\u4eac JAPAN!!!!  \ud83c\uddef\ud83c\uddf5 \ud83c\uddef\ud83c\uddf5 \ud83c\uddef\ud83c\uddf5 my first day as a tourist!!!! UWU \ud83e\udd70 24/7 stream - catch me live on @milkypuff \ud83d\udc96 MORE at milkypuff.com",
-   "viewers": 12,
-   "channel": "milkypoof"
-  },
-  {
-   "lat": 45.4215,
-   "lon": -75.6972,
-   "place": "Canada",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 Looped Hiking Trails in Canada! ASMR with Nature/Hiking Sounds !map",
-   "viewers": 7,
-   "channel": "hikervibes"
   },
   {
    "lat": 49.47593,
@@ -319,28 +319,68 @@
    "level": "medium",
    "platform": "Twitch",
    "title": "LIVE: F\u00fcrther Rathausturm \u2013 NEWS5-Webcam F\u00fcrth",
-   "viewers": 6,
+   "viewers": 7,
    "channel": "news5channel2"
   },
   {
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "place": "Ukraine",
-   "level": "medium",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "place": "New York City, US",
+   "level": "high",
    "platform": "Twitch",
-   "title": "Have a Merry Christmas from the mods and bobbi family! Send prayers for bobbi while he recovers in the Hospital! Love From Ukraine!",
-   "viewers": 5,
-   "channel": "bobuubi"
+   "title": "BACK FROM NYC \ud83d\udc94\ud83d\udfe3JOIN\ud83d\udfe3!discord",
+   "viewers": 7,
+   "channel": "mordecai_him"
   },
   {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
+   "lat": 27.18027,
+   "lon": 67.82051,
+   "place": "Mehar, PK",
    "level": "medium",
    "platform": "Twitch",
-   "title": "why are you so stiff? come here\ud83d\ude34\ud83c\udf05 LIVE YOGA",
-   "viewers": 5,
-   "channel": "flowwithadee"
+   "title": "Puppies Milo Newfie and Mehar Husky hanging out",
+   "viewers": 6,
+   "channel": "kartar007"
+  },
+  {
+   "lat": -8.05389,
+   "lon": -34.88111,
+   "place": "Recife, BR",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\ud83d\udc9a\ud83d\udc9b\u2764\ufe0f IRL PERNAMBUCO - NATALIS",
+   "viewers": 6,
+   "channel": "periclaumsuado"
+  },
+  {
+   "lat": 38.8951,
+   "lon": -77.0363,
+   "place": "United States",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "24/7 Driving Around the USA",
+   "viewers": 6,
+   "channel": "adanalife_"
+  },
+  {
+   "lat": 49.22104,
+   "lon": -123.09546,
+   "place": "Sunset, CA",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Merry Christmas!!!! Sunset and Dinner with me",
+   "viewers": 6,
+   "channel": "slimthicctravels"
+  },
+  {
+   "lat": 45.4215,
+   "lon": -75.6972,
+   "place": "Canada",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "24/7 Looped Hiking Trails in Canada! ASMR with Nature/Hiking Sounds !map",
+   "viewers": 6,
+   "channel": "hikervibes"
   },
   {
    "lat": 7.2,
@@ -353,54 +393,14 @@
    "channel": "m4ketech"
   },
   {
-   "lat": 3.52494,
-   "lon": 16.04583,
-   "place": "Nola, CF",
+   "lat": 39.9334,
+   "lon": 32.8597,
+   "place": "Turkey",
    "level": "medium",
    "platform": "Twitch",
-   "title": "MO' HOLIDAYS DAY 25 IN NOLA|  MERRY CHRISTMAS \u2744\ufe0f\ud83c\udf38 CONTENT RUNZ\u2744\ufe0f\ud83c\udf38| HAPPY HOLIDAYSSSS !!DISCORD !!SOCIALS",
+   "title": "Side \ud83c\udf34 echtes Leben in der T\u00fcrkei \ud83c\uddf9\ud83c\uddf7 LIVE  \u2013 komm rein!\u2728\u2728\u2728 heute Spezial live Frohe Weihnachten,Sevgi, huzur ve \u0131\u015f\u0131k dolu bir Noel di\ud83c\udf1f\u2728",
    "viewers": 5,
-   "channel": "moreofsemone"
-  },
-  {
-   "lat": 46.948,
-   "lon": 7.4474,
-   "place": "Switzerland",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\ud83c\udde8\ud83c\udded Eisfeld in Lachen SZ am See - G\u00e4ste auf dem Eis!",
-   "viewers": 4,
-   "channel": "ricola71"
-  },
-  {
-   "lat": -16.33333,
-   "lon": -55.93333,
-   "place": "Lucas, BR",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "MR. HAU DEN LUCAS KOCHT & TALKT",
-   "viewers": 4,
-   "channel": "luceroxtv"
-  },
-  {
-   "lat": 38.8951,
-   "lon": -77.0363,
-   "place": "United States",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 Driving Around the USA",
-   "viewers": 4,
-   "channel": "adanalife_"
-  },
-  {
-   "lat": 7.89059,
-   "lon": 98.3981,
-   "place": "Phuket, TH",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "fontinnelerj - DOMINATHON - DIA 6 \u2600\ufe0f DESBRAVANDO PHUKET \ud83c\udfd6\ufe0f \u00daLTIMO DIA? \ud83e\udee0 Ft. @jhowrj @kosky",
-   "viewers": 4,
-   "channel": "bdj_vods"
+   "channel": "rosessrealife"
   },
   {
    "lat": 35.6895,
@@ -409,28 +409,108 @@
    "level": "high",
    "platform": "Twitch",
    "title": "Tokyo Japan Live Camera | Traffic, Weather & Occasional Mobile Streams | 24/7",
-   "viewers": 3,
+   "viewers": 4,
    "channel": "hmtv_japan"
   },
   {
-   "lat": 39.9334,
-   "lon": 32.8597,
-   "place": "Turkey",
-   "level": "medium",
+   "lat": 55.75204,
+   "lon": 37.61781,
+   "place": "Moscow, RU",
+   "level": "high",
    "platform": "Twitch",
-   "title": "Turkey\ud83c\uddf9\ud83c\uddf7\ud83c\uddf9\ud83c\uddf7",
-   "viewers": 3,
-   "channel": "max1zkk"
+   "title": "\u041c\u043e\u0441\u043a\u0432\u0430 \u0442\u0430\u043a\u0441\u0438 \u0440\u0430\u0431\u043e\u0442\u0430/Work Taxi driver in Moscow",
+   "viewers": 4,
+   "channel": "mukavozzz"
   },
   {
-   "lat": 39.9334,
-   "lon": 32.8597,
-   "place": "Turkey",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "place": "Ukraine",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Side \ud83c\udf34 echtes Leben in der T\u00fcrkei \ud83c\uddf9\ud83c\uddf7 LIVE  \u2013 komm rein!\u2728\u2728\u2728 heute Spezial live Frohe Weihnachten,Sevgi, huzur ve \u0131\u015f\u0131k dolu bir Noel di\ud83c\udf1f\u2728",
+   "title": "Have a Merry Christmas from the mods and bobbi family! Send prayers for bobbi while he recovers in the Hospital! Love From Ukraine!",
+   "viewers": 4,
+   "channel": "bobuubi"
+  },
+  {
+   "lat": 46.948,
+   "lon": 7.4474,
+   "place": "Switzerland",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83c\udde8\ud83c\udded Eisfeld in Lachen SZ am See - G\u00e4ste auf dem Eis!",
    "viewers": 3,
-   "channel": "rosessrealife"
+   "channel": "ricola71"
+  },
+  {
+   "lat": -5.795,
+   "lon": -35.20944,
+   "place": "Natal, BR",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Bora pescar? Feliz natal!",
+   "viewers": 3,
+   "channel": "takandre"
+  },
+  {
+   "lat": -5.795,
+   "lon": -35.20944,
+   "place": "Natal, BR",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "IRL NA CIDADE | FELIZ NATAL \ud83d\udea8",
+   "viewers": 3,
+   "channel": "dhollyraizz"
+  },
+  {
+   "lat": 7.89059,
+   "lon": 98.3981,
+   "place": "Phuket, TH",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "fontinnelerj - DOMINATHON - DIA 6 \u2600\ufe0f DESBRAVANDO PHUKET \ud83c\udfd6\ufe0f \u00daLTIMO DIA? \ud83e\udee0 Ft. @jhowrj @kosky",
+   "viewers": 3,
+   "channel": "bdj_vods"
+  },
+  {
+   "lat": 40.4165,
+   "lon": -3.70256,
+   "place": "Madrid, ES",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "TAXI EN LA CIUDAD DE MADRID #IRL #MADRID #TAXI #TAXIDRIVER #LIVE",
+   "viewers": 3,
+   "channel": "alexdriver2294"
+  },
+  {
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "24/7 Stream of plants | Come grow with Growmie",
+   "viewers": 3,
+   "channel": "chaosgrow"
+  },
+  {
+   "lat": 17.06025,
+   "lon": -96.72544,
+   "place": "Oaxaca, MX",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "RAPITUDO NAVIDE\u00d1O Repartiendo en Oaxaca",
+   "viewers": 3,
+   "channel": "emilioirl"
+  },
+  {
+   "lat": 48.20849,
+   "lon": 16.37208,
+   "place": "Vienna, AT",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\u2728 \ud83c\udf85\ud83c\udde6\ud83c\uddf9IRL, GIVING OUT TO THE PEOPLE IN VIENNA, DONT MISS OUT\ud83c\udf85\ud83c\udde6\ud83c\uddf9\u2728",
+   "viewers": 3,
+   "channel": "leftzy11"
   },
   {
    "lat": 46.94809,
@@ -443,34 +523,14 @@
    "channel": "1337hium"
   },
   {
-   "lat": -5.795,
-   "lon": -35.20944,
-   "place": "Natal, BR",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "FELIZ NATAL - PEIXE E PURE DE BATATA",
-   "viewers": 2,
-   "channel": "brthzada"
-  },
-  {
-   "lat": 32.93457,
-   "lon": -97.25168,
-   "place": "Keller, US",
+   "lat": 4.17521,
+   "lon": 73.50916,
+   "place": "Male, MV",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Endlich Gaming Keller Wir Bauen Lego PS1 !Logitech !Corsair !G\u00f6nrgy !MSI ! ASUS",
+   "title": "Boa Imp\u00e9rator Sunset male de 5 ans NC. Nourrissage chaque premier dimanche du mois",
    "viewers": 2,
-   "channel": "br4iny91"
-  },
-  {
-   "lat": 40.4165,
-   "lon": -3.70256,
-   "place": "Madrid, ES",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "IRL PAPA NOEL CENTRO MADRID",
-   "viewers": 2,
-   "channel": "dure1212"
+   "channel": "reptileetcompagnie"
   },
   {
    "lat": 46.81228,
@@ -493,14 +553,24 @@
    "channel": "gdunand"
   },
   {
-   "lat": 36.81897,
-   "lon": 10.16579,
-   "place": "Tunis, TN",
-   "level": "high",
+   "lat": 38.19394,
+   "lon": 15.55256,
+   "place": "Messina, IT",
+   "level": "medium",
    "platform": "Twitch",
-   "title": "Xmas Day Garage Tunes and Tokes.... Around the House Somewhere....",
+   "title": "Web Cam Live Duomo Messina - Safari Pub & Sponsor",
    "viewers": 2,
-   "channel": "logarithmancy"
+   "channel": "live_cattedrale_messina"
+  },
+  {
+   "lat": 47.79941,
+   "lon": 13.04399,
+   "place": "Salzburg, AT",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Urlaub auf 1.740m \u00d6sterreich - Salzburg - Thomatal - Herzlich Willkommen - Ferienwohnungen Almsonne die Webcam!",
+   "viewers": 2,
+   "channel": "almsonne"
   },
   {
    "lat": 35.6762,
@@ -513,6 +583,36 @@
    "channel": "tokyostreetview"
   },
   {
+   "lat": -26.25,
+   "lon": 28.4,
+   "place": "Springs, ZA",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "1000 Springs Snow Camera",
+   "viewers": 2,
+   "channel": "roguesnowmobilers"
+  },
+  {
+   "lat": -16.33333,
+   "lon": -55.93333,
+   "place": "Lucas, BR",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "\ud83c\udfc8\ud83c\udfc8Bears vs Packers Watch Party \ud83d\udc3b\u2b07\ufe0f + \ud83c\udfc0NBA Christmas Watch Party w/Lucas + Elite Reacts!",
+   "viewers": 2,
+   "channel": "coreytheevoice"
+  },
+  {
+   "lat": 37.566,
+   "lon": 126.9784,
+   "place": "Seoul, KR",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "\u2764\ufe0f LOST IN KOREA \u2764\ufe0f | \ud83c\uddf0\ud83c\uddf7 Seoul nights, street sounds & city walks",
+   "viewers": 2,
+   "channel": "koreawalk"
+  },
+  {
    "lat": 45.04534,
    "lon": 38.98178,
    "place": "Krasnodar, RU",
@@ -521,26 +621,6 @@
    "title": "\u041a\u0440\u0430\u0441\u043d\u043e\u0434\u0430\u0440, \u041e\u0437\u0435\u0440\u043e \"\u0421\u0442\u0430\u0440\u0430\u044f \u041a\u0443\u0431\u0430\u043d\u044c\",    2K Video\n                            \n\n___ Russia, Krasnodar city, Lake \"Staraya Kuban\" ____",
    "viewers": 1,
    "channel": "okoshki"
-  },
-  {
-   "lat": 27.18027,
-   "lon": 67.82051,
-   "place": "Mehar, PK",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Puppies Milo Newfie and Mehar Husky hanging out",
-   "viewers": 1,
-   "channel": "kartar007"
-  },
-  {
-   "lat": 38.8951,
-   "lon": -77.0363,
-   "place": "United States",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "\u279c\ud83c\uddfa\ud83c\uddf8 \ud83c\uddf5\ud83c\udded Americano and filipino wife just chillin  main gaming  channel> twitch.tv/ricklivenh",
-   "viewers": 1,
-   "channel": "ricklivenhirl"
   },
   {
    "lat": 34.06334,
@@ -558,7 +638,7 @@
    "place": "Boston, US",
    "level": "high",
    "platform": "Twitch",
-   "title": "Christmas on the Common \ud83c\udf84 | Boston Common LIVE 24/7 \u00b7 40\u00b0F \u2601\ufe0f",
+   "title": "Christmas on the Common \ud83c\udf84 | Boston Common LIVE 24/7 \u00b7 39\u00b0F \u2600\ufe0f",
    "viewers": 1,
    "channel": "thirdpolararch"
   },
@@ -571,16 +651,6 @@
    "title": "RDC Radio Digital Cat\u00f3lica desde Mendoza al mundo!",
    "viewers": 1,
    "channel": "radiodigitalcatolica"
-  },
-  {
-   "lat": 4.17521,
-   "lon": 73.50916,
-   "place": "Male, MV",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Boa Imp\u00e9rator Sunset male de 5 ans NC. Nourrissage chaque premier dimanche du mois",
-   "viewers": 1,
-   "channel": "reptileetcompagnie"
   },
   {
    "lat": -32.94682,
@@ -613,24 +683,14 @@
    "channel": "spanishmustang"
   },
   {
-   "lat": 34.06334,
-   "lon": -117.65089,
-   "place": "Ontario, US",
+   "lat": 38.8951,
+   "lon": -77.0363,
+   "place": "United States",
    "level": "medium",
    "platform": "Twitch",
-   "title": "24/7 Live Tank & Ontario Lake Watch -  MAMMOTH TACKLE SUPPLY HQ",
+   "title": "\u279c\ud83c\uddfa\ud83c\uddf8 \ud83c\uddf5\ud83c\udded Americano and filipino wife just chillin  main gaming  channel> twitch.tv/ricklivenh",
    "viewers": 1,
-   "channel": "mammothtackle"
-  },
-  {
-   "lat": 55.75204,
-   "lon": 37.61781,
-   "place": "Moscow, RU",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\u041c\u043e\u0441\u043a\u0432\u0430 \u0442\u0430\u043a\u0441\u0438 \u0440\u0430\u0431\u043e\u0442\u0430/Work Taxi driver in Moscow",
-   "viewers": 1,
-   "channel": "mukavozzz"
+   "channel": "ricklivenhirl"
   },
   {
    "lat": 7.06222,
@@ -653,6 +713,16 @@
    "channel": "centralok"
   },
   {
+   "lat": 34.06334,
+   "lon": -117.65089,
+   "place": "Ontario, US",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "24/7 Live Tank & Ontario Lake Watch -  MAMMOTH TACKLE SUPPLY HQ",
+   "viewers": 1,
+   "channel": "mammothtackle"
+  },
+  {
    "lat": -3.71722,
    "lon": -38.54306,
    "place": "Fortaleza, BR",
@@ -663,6 +733,16 @@
    "channel": "leanmarss"
   },
   {
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "happy Christmas everybody come and join the live let's have fun",
+   "viewers": 1,
+   "channel": "wpuisky"
+  },
+  {
    "lat": 18.58182,
    "lon": -68.40431,
    "place": "Punta Cana, DO",
@@ -671,6 +751,16 @@
    "title": "24/7 Live Walking Tours & Slow TV 4K | Spain Costa del Sol & Punta Cana Beaches \ud83c\udf0a No Talking, Ambient Sounds",
    "viewers": 1,
    "channel": "luminawalks"
+  },
+  {
+   "lat": 28.1272,
+   "lon": -15.4314,
+   "place": "Centro, ES",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Itau da madrugada | IRL AO VIVO \ud83c\udf19\ud83e\udd89 | Entregas + Turismo Virtual Centro de SP | !pix",
+   "viewers": 1,
+   "channel": "itaudamadrugada"
   },
   {
    "lat": 13.7563,
@@ -773,16 +863,6 @@
    "channel": "mstvnica"
   },
   {
-   "lat": 16.25705,
-   "lon": -3.40126,
-   "place": "Dir\u00e9, ML",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "It's Chrismas viens dire allo Rencaii\ud83c\udf84",
-   "viewers": 1,
-   "channel": "kaderl_12"
-  },
-  {
    "lat": 40.4168,
    "lon": -3.7038,
    "place": "Spain",
@@ -813,16 +893,6 @@
    "channel": "spacecitylivecam"
   },
   {
-   "lat": 14.18368,
-   "lon": 121.28554,
-   "place": "Bay, PH",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Put In Bay, OH West Shore Web Cam",
-   "viewers": 1,
-   "channel": "westshorewebcam"
-  },
-  {
    "lat": 53.55073,
    "lon": 9.99302,
    "place": "Hamburg, DE",
@@ -831,16 +901,6 @@
    "title": "\ud83d\udd34 HAMBURG \ud83d\udd34 AI WATCH \ud83d\udd34 LIVE AIS \ud83d\udd34 DROPS",
    "viewers": 1,
    "channel": "harbourcast"
-  },
-  {
-   "lat": 38.19394,
-   "lon": 15.55256,
-   "place": "Messina, IT",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Web Cam Live Duomo Messina - Safari Pub & Sponsor",
-   "viewers": 1,
-   "channel": "live_cattedrale_messina"
   },
   {
    "lat": 34.05223,
@@ -853,24 +913,14 @@
    "channel": "dclineone"
   },
   {
-   "lat": 19.70078,
-   "lon": -101.18443,
-   "place": "Morelia, MX",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Morelia\ud83c\uddf2\ud83c\uddfd",
-   "viewers": 1,
-   "channel": "solovoygrabando"
-  },
-  {
-   "lat": 36.62364,
-   "lon": -6.35997,
-   "place": "Rota, ES",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "place": "United Kingdom",
    "level": "medium",
    "platform": "Twitch",
-   "title": "LIVE ON \ud83d\udd34  ROTA VERSO",
+   "title": "Live from Arinagour, Isle of Coll, Hebrides, Scotland",
    "viewers": 1,
-   "channel": "jeanethalitaporai"
+   "channel": "cmalcoll"
   },
   {
    "lat": 30.44332,
@@ -893,14 +943,34 @@
    "channel": "livekoreaconstruction"
   },
   {
-   "lat": 33.78252,
-   "lon": -117.22865,
-   "place": "Perris, US",
+   "lat": 36.81897,
+   "lon": 10.16579,
+   "place": "Tunis, TN",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Xmas Day Garage Tunes and Tokes.... Around the House Somewhere....",
+   "viewers": 1,
+   "channel": "logarithmancy"
+  },
+  {
+   "lat": 19.70078,
+   "lon": -101.18443,
+   "place": "Morelia, MX",
+   "level": "high",
+   "platform": "Twitch",
+   "title": "Morelia\ud83c\uddf2\ud83c\uddfd",
+   "viewers": 1,
+   "channel": "solovoygrabando"
+  },
+  {
+   "lat": 47.09327,
+   "lon": 17.91149,
+   "place": "Veszpr\u00e9m, HU",
    "level": "medium",
    "platform": "Twitch",
-   "title": "Welcome to The RC Parks located in Perris, CA! \ud83c\udfc124/7 LIVE TRACK VIEW BROUGHT TO YOU BY @THELAWLESS \ud83c\udfc1",
+   "title": "Veszpr\u00e9m \u00e9szaknyugat 0-24",
    "viewers": 1,
-   "channel": "thercparks"
+   "channel": "vpmeteo"
   },
   {
    "lat": 6.40764,
@@ -913,16 +983,6 @@
    "channel": "sadboykuzzzi"
   },
   {
-   "lat": 35.08834,
-   "lon": 139.05325,
-   "place": "Atami, JP",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "ATAMI XMAS FAMILY VACATION!\ud83d\udd25/CashMeow OFFICIAL- GO TO 2K DUAL FORMAT HEVC MAIN CHANNEL\ud83d\udd25!tip !prime !discord !prime !socials",
-   "viewers": 1,
-   "channel": "woemhsac"
-  },
-  {
    "lat": 48.75955,
    "lon": -122.48822,
    "place": "Bellingham, US",
@@ -931,16 +991,6 @@
    "title": "Come \ud83d\ude80SPACE OUT\ud83d\udef0\ufe0f with us!  [24H Live view of Bellingham Bay, WA, USA] // !commands // !weather // Sunset ~1618",
    "viewers": 1,
    "channel": "theupperleft"
-  },
-  {
-   "lat": -26.25,
-   "lon": 28.4,
-   "place": "Springs, ZA",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "1000 Springs Snow Camera",
-   "viewers": 1,
-   "channel": "roguesnowmobilers"
   },
   {
    "lat": 28.1272,
@@ -953,16 +1003,6 @@
    "channel": "tropicalfmqp"
   },
   {
-   "lat": 6.40764,
-   "lon": 1.88198,
-   "place": "Com\u00e9, BJ",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "24/7 Stream of plants | Come grow with Growmie",
-   "viewers": 1,
-   "channel": "chaosgrow"
-  },
-  {
    "lat": 7.06222,
    "lon": -73.08644,
    "place": "Floridablanca, CO",
@@ -973,6 +1013,16 @@
    "channel": "floridaambient"
   },
   {
+   "lat": 33.78252,
+   "lon": -117.22865,
+   "place": "Perris, US",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "Welcome to The RC Parks located in Perris, CA! \ud83c\udfc124/7 LIVE TRACK VIEW BROUGHT TO YOU BY @THELAWLESS \ud83c\udfc1",
+   "viewers": 1,
+   "channel": "thercparks"
+  },
+  {
    "lat": 33.8121,
    "lon": -117.919,
    "place": "Disneyland, California",
@@ -981,16 +1031,6 @@
    "title": "\ud83d\udd34 Day At Disneyland - The Replay! 24/7 Ambiance \"Live\" Stream |  Atmosphere, Walking & Rides! Descriptive Tours",
    "viewers": 1,
    "channel": "tradertaylor"
-  },
-  {
-   "lat": 47.09327,
-   "lon": 17.91149,
-   "place": "Veszpr\u00e9m, HU",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Veszpr\u00e9m \u00e9szaknyugat 0-24",
-   "viewers": 1,
-   "channel": "vpmeteo"
   },
   {
    "lat": 14.18368,
@@ -1013,6 +1053,16 @@
    "channel": "mrs_anxiety_yaya"
   },
   {
+   "lat": 3.52494,
+   "lon": 16.04583,
+   "place": "Nola, CF",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "MO' HOLIDAYS DAY 25 IN NOLA|  MERRY CHRISTMAS \u2744\ufe0f\ud83c\udf38 CONTENT RUNZ\u2744\ufe0f\ud83c\udf38| HAPPY HOLIDAYSSSS !!DISCORD !!SOCIALS",
+   "viewers": 1,
+   "channel": "moreofsemone"
+  },
+  {
    "lat": 8.03424,
    "lon": 2.4866,
    "place": "Sav\u00e9, BJ",
@@ -1023,104 +1073,24 @@
    "channel": "njbotkin"
   },
   {
-   "lat": 50.11552,
-   "lon": 8.68417,
-   "place": "Frankfurt am Main, DE",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "[VOD] Planespotting Frankfurt Flughafen \u2013 29.09.2023 | 24/7 Wiederholung",
-   "viewers": 1,
-   "channel": "piratotv"
-  },
-  {
-   "lat": -22.29639,
-   "lon": -48.55778,
-   "place": "Ja\u00fa, BR",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Ja\u00fa ao vivo Live - C\u00e2mera 1 - Jau/SP - Brasil - Weathercam",
-   "viewers": 1,
-   "channel": "jaucam"
-  },
-  {
-   "lat": 49.24966,
-   "lon": -123.11934,
-   "place": "Vancouver, CA",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\u6eab\u54e5\u83ef\u76f4\u64ad\uff1a \u2615\ufe0f \uff08 YT\u5e6b\u624b\u8a02\u95b1\u885d500\uff01Indigo, Superstore, Walmart Vancouver IRL !tip",
-   "viewers": 1,
-   "channel": "kiki168tv"
-  },
-  {
-   "lat": -33.32711,
-   "lon": 115.64137,
-   "place": "Bunbury, AU",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "Live Surf Cam - Bunbury, WA, Australia - Airwave by Waveco",
-   "viewers": 1,
-   "channel": "airwavebywaveco"
-  },
-  {
-   "lat": 33.78252,
-   "lon": -117.22865,
-   "place": "Perris, US",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "LIVE FROM @thercparks IN PERRIS, CA! RC PARK IN-PROGRESS!\ud83d\ude0e\ud83d\udd34LONGEST SOLO 24/7 STREAMER ON TWITCH, SINCE AUG 2021\ud83d\udd34",
-   "viewers": 1,
-   "channel": "thelawless"
-  },
-  {
-   "lat": 20.967,
-   "lon": -89.62318,
-   "place": "M\u00e9rida, MX",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "M\u00e9rida, Spain",
-   "viewers": 1,
-   "channel": "merida_spain_aetv"
-  },
-  {
-   "lat": 10.16153,
-   "lon": -68.00044,
-   "place": "Valencia, VE",
-   "level": "high",
-   "platform": "Twitch",
-   "title": "\u2b50\u2b50 \ud83c\udf26\ufe0f Tiempo en Torrent (Valencia) 24 H EN DIRECTO | Webcam + Datos Meteorol\u00f3gicos en Vivo",
-   "viewers": 1,
-   "channel": "meteotorrent"
-  },
-  {
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "place": "United Kingdom",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Live from Arinagour, Isle of Coll, Hebrides, Scotland",
-   "viewers": 1,
-   "channel": "cmalcoll"
-  },
-  {
-   "lat": 47.79941,
-   "lon": 13.04399,
-   "place": "Salzburg, AT",
-   "level": "medium",
-   "platform": "Twitch",
-   "title": "Urlaub auf 1.740m \u00d6sterreich - Salzburg - Thomatal - Herzlich Willkommen - Ferienwohnungen Almsonne die Webcam!",
-   "viewers": 1,
-   "channel": "almsonne"
-  },
-  {
    "lat": -16.33333,
    "lon": -55.93333,
    "place": "Lucas, BR",
    "level": "medium",
    "platform": "Twitch",
-   "title": "\ud83c\udfc8\ud83c\udfc8Bears vs Packers Watch Party \ud83d\udc3b\u2b07\ufe0f + \ud83c\udfc0NBA Christmas Watch Party w/Lucas + Elite Reacts!",
+   "title": "MR. HAU DEN LUCAS KOCHT & TALKT",
    "viewers": 1,
-   "channel": "coreytheevoice"
+   "channel": "luceroxtv"
+  },
+  {
+   "lat": 6.40764,
+   "lon": 1.88198,
+   "place": "Com\u00e9, BJ",
+   "level": "medium",
+   "platform": "Twitch",
+   "title": "why are you so stiff? come here\ud83d\ude34\ud83c\udf05 LIVE YOGA",
+   "viewers": 1,
+   "channel": "flowwithadee"
   },
   {
    "lat": 41.38879,
@@ -1133,14 +1103,14 @@
    "channel": "visjoxy"
   },
   {
-   "lat": 37.566,
-   "lon": 126.9784,
-   "place": "Seoul, KR",
+   "lat": 50.11552,
+   "lon": 8.68417,
+   "place": "Frankfurt am Main, DE",
    "level": "high",
    "platform": "Twitch",
-   "title": "\u2764\ufe0f LOST IN KOREA \u2764\ufe0f | \ud83c\uddf0\ud83c\uddf7 Seoul nights, street sounds & city walks",
+   "title": "[VOD] Planespotting Frankfurt Flughafen \u2013 29.09.2023 | 24/7 Wiederholung",
    "viewers": 1,
-   "channel": "koreawalk"
+   "channel": "piratotv"
   },
   {
    "lat": 51.50853,
